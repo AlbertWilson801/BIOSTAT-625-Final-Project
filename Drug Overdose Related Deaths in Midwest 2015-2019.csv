@@ -1,0 +1,682 @@
+Notes,Census Region,Census Region Code,State,State Code,County,County Code,Deaths,Population,Crude Rate,Age Adjusted Rate,Age Adjusted Rate Lower 95% Confidence Interval,Age Adjusted Rate Upper 95% Confidence Interval,% of Total Deaths
+,Census Region 2: Midwest,CENS-R2,Illinois,17,"Adams County, IL",17001,55,330951,17,19,14,24,0%
+,Census Region 2: Midwest,CENS-R2,Illinois,17,"Bond County, IL",17005,23,83778,27,28,18,43,0%
+,Census Region 2: Midwest,CENS-R2,Illinois,17,"Boone County, IL",17007,45,267722,17,19,13,25,0%
+,Census Region 2: Midwest,CENS-R2,Illinois,17,"Bureau County, IL",17011,28,165810,17,20,13,29,0%
+,Census Region 2: Midwest,CENS-R2,Illinois,17,"Champaign County, IL",17019,191,1046351,18,20,17,23,0%
+,Census Region 2: Midwest,CENS-R2,Illinois,17,"Christian County, IL",17021,33,165018,20,22,15,32,0%
+,Census Region 2: Midwest,CENS-R2,Illinois,17,"Clark County, IL",17023,11,78721,Unreliable,Unreliable,7,29,0%
+,Census Region 2: Midwest,CENS-R2,Illinois,17,"Clinton County, IL",17027,22,188330,12,12,8,19,0%
+,Census Region 2: Midwest,CENS-R2,Illinois,17,"Coles County, IL",17029,34,258349,13,14,10,21,0%
+,Census Region 2: Midwest,CENS-R2,Illinois,17,"Cook County, IL",17031,5979,25983704,23,22,22,23,7%
+,Census Region 2: Midwest,CENS-R2,Illinois,17,"Crawford County, IL",17033,11,95157,Unreliable,Unreliable,5,20,0%
+,Census Region 2: Midwest,CENS-R2,Illinois,17,"DeKalb County, IL",17037,84,522653,16,18,14,23,0%
+,Census Region 2: Midwest,CENS-R2,Illinois,17,"De Witt County, IL",17039,20,79822,25,29,17,44,0%
+,Census Region 2: Midwest,CENS-R2,Illinois,17,"Douglas County, IL",17041,15,98145,Unreliable,Unreliable,9,27,0%
+,Census Region 2: Midwest,CENS-R2,Illinois,17,"DuPage County, IL",17043,730,4644742,16,16,15,18,1%
+,Census Region 2: Midwest,CENS-R2,Illinois,17,"Edgar County, IL",17045,12,87079,Unreliable,Unreliable,7,24,0%
+,Census Region 2: Midwest,CENS-R2,Illinois,17,"Effingham County, IL",17049,28,171105,16,17,11,25,0%
+,Census Region 2: Midwest,CENS-R2,Illinois,17,"Fayette County, IL",17051,21,108368,19,19,12,30,0%
+,Census Region 2: Midwest,CENS-R2,Illinois,17,"Franklin County, IL",17055,58,194852,30,31,23,40,0%
+,Census Region 2: Midwest,CENS-R2,Illinois,17,"Fulton County, IL",17057,29,175529,17,18,12,25,0%
+,Census Region 2: Midwest,CENS-R2,Illinois,17,"Greene County, IL",17061,16,65521,Unreliable,Unreliable,15,45,0%
+,Census Region 2: Midwest,CENS-R2,Illinois,17,"Grundy County, IL",17063,57,253590,22,23,17,30,0%
+,Census Region 2: Midwest,CENS-R2,Illinois,17,"Henry County, IL",17073,29,246100,12,12,8,18,0%
+,Census Region 2: Midwest,CENS-R2,Illinois,17,"Iroquois County, IL",17075,36,139600,26,30,21,42,0%
+,Census Region 2: Midwest,CENS-R2,Illinois,17,"Jackson County, IL",17077,63,290685,22,23,18,30,0%
+,Census Region 2: Midwest,CENS-R2,Illinois,17,"Jefferson County, IL",17081,46,190496,24,25,18,34,0%
+,Census Region 2: Midwest,CENS-R2,Illinois,17,"Jersey County, IL",17083,45,109958,41,46,33,62,0%
+,Census Region 2: Midwest,CENS-R2,Illinois,17,"Jo Daviess County, IL",17085,13,108051,Unreliable,Unreliable,7,24,0%
+,Census Region 2: Midwest,CENS-R2,Illinois,17,"Kane County, IL",17089,377,2663848,14,15,13,16,0%
+,Census Region 2: Midwest,CENS-R2,Illinois,17,"Kankakee County, IL",17091,131,550378,24,26,22,31,0%
+,Census Region 2: Midwest,CENS-R2,Illinois,17,"Kendall County, IL",17093,98,631173,16,15,13,19,0%
+,Census Region 2: Midwest,CENS-R2,Illinois,17,"Knox County, IL",17095,35,252828,14,14,10,20,0%
+,Census Region 2: Midwest,CENS-R2,Illinois,17,"Lake County, IL",17097,518,3507844,15,16,14,17,1%
+,Census Region 2: Midwest,CENS-R2,Illinois,17,"LaSalle County, IL",17099,168,550141,31,33,28,38,0%
+,Census Region 2: Midwest,CENS-R2,Illinois,17,"Lawrence County, IL",17101,14,80479,Unreliable,Unreliable,9,29,0%
+,Census Region 2: Midwest,CENS-R2,Illinois,17,"Lee County, IL",17103,32,171560,19,18,12,25,0%
+,Census Region 2: Midwest,CENS-R2,Illinois,17,"Livingston County, IL",17105,51,181124,28,28,21,38,0%
+,Census Region 2: Midwest,CENS-R2,Illinois,17,"Logan County, IL",17107,32,145809,22,23,15,32,0%
+,Census Region 2: Midwest,CENS-R2,Illinois,17,"McDonough County, IL",17109,12,152789,Unreliable,Unreliable,4,16,0%
+,Census Region 2: Midwest,CENS-R2,Illinois,17,"McHenry County, IL",17111,307,1539813,20,21,19,24,0%
+,Census Region 2: Midwest,CENS-R2,Illinois,17,"McLean County, IL",17113,154,862219,18,19,16,23,0%
+,Census Region 2: Midwest,CENS-R2,Illinois,17,"Macon County, IL",17115,112,528375,21,22,18,27,0%
+,Census Region 2: Midwest,CENS-R2,Illinois,17,"Macoupin County, IL",17117,49,227638,22,24,17,31,0%
+,Census Region 2: Midwest,CENS-R2,Illinois,17,"Madison County, IL",17119,475,1324823,36,37,34,41,1%
+,Census Region 2: Midwest,CENS-R2,Illinois,17,"Marion County, IL",17121,55,189206,29,33,25,44,0%
+,Census Region 2: Midwest,CENS-R2,Illinois,17,"Massac County, IL",17127,15,71620,Unreliable,Unreliable,12,36,0%
+,Census Region 2: Midwest,CENS-R2,Illinois,17,"Menard County, IL",17129,12,61689,Unreliable,Unreliable,11,38,0%
+,Census Region 2: Midwest,CENS-R2,Illinois,17,"Mercer County, IL",17131,14,78244,Unreliable,Unreliable,10,32,0%
+,Census Region 2: Midwest,CENS-R2,Illinois,17,"Monroe County, IL",17133,20,171016,12,13,8,21,0%
+,Census Region 2: Midwest,CENS-R2,Illinois,17,"Montgomery County, IL",17135,35,143655,24,24,17,34,0%
+,Census Region 2: Midwest,CENS-R2,Illinois,17,"Morgan County, IL",17137,24,170537,14,14,9,21,0%
+,Census Region 2: Midwest,CENS-R2,Illinois,17,"Ogle County, IL",17141,42,255561,16,19,14,26,0%
+,Census Region 2: Midwest,CENS-R2,Illinois,17,"Peoria County, IL",17143,247,914038,27,28,24,31,0%
+,Census Region 2: Midwest,CENS-R2,Illinois,17,"Perry County, IL",17145,18,106275,Unreliable,Unreliable,11,29,0%
+,Census Region 2: Midwest,CENS-R2,Illinois,17,"Piatt County, IL",17147,14,82132,Unreliable,Unreliable,10,31,0%
+,Census Region 2: Midwest,CENS-R2,Illinois,17,"Pike County, IL",17149,12,78932,Unreliable,Unreliable,9,31,0%
+,Census Region 2: Midwest,CENS-R2,Illinois,17,"Randolph County, IL",17157,30,161784,19,18,12,26,0%
+,Census Region 2: Midwest,CENS-R2,Illinois,17,"Rock Island County, IL",17161,104,721081,14,15,12,18,0%
+,Census Region 2: Midwest,CENS-R2,Illinois,17,"St. Clair County, IL",17163,313,1310035,24,25,22,28,0%
+,Census Region 2: Midwest,CENS-R2,Illinois,17,"Saline County, IL",17165,34,120354,28,30,21,43,0%
+,Census Region 2: Midwest,CENS-R2,Illinois,17,"Sangamon County, IL",17167,231,982683,24,24,21,27,0%
+,Census Region 2: Midwest,CENS-R2,Illinois,17,"Shelby County, IL",17173,13,108586,Unreliable,Unreliable,6,20,0%
+,Census Region 2: Midwest,CENS-R2,Illinois,17,"Stephenson County, IL",17177,42,225678,19,20,14,27,0%
+,Census Region 2: Midwest,CENS-R2,Illinois,17,"Tazewell County, IL",17179,134,666842,20,22,18,26,0%
+,Census Region 2: Midwest,CENS-R2,Illinois,17,"Union County, IL",17181,14,85114,Unreliable,Unreliable,9,30,0%
+,Census Region 2: Midwest,CENS-R2,Illinois,17,"Vermilion County, IL",17183,108,387866,28,30,24,35,0%
+,Census Region 2: Midwest,CENS-R2,Illinois,17,"Washington County, IL",17189,14,70336,Unreliable,Unreliable,11,37,0%
+,Census Region 2: Midwest,CENS-R2,Illinois,17,"Wayne County, IL",17191,10,81861,Unreliable,Unreliable,7,27,0%
+,Census Region 2: Midwest,CENS-R2,Illinois,17,"White County, IL",17193,11,69759,Unreliable,Unreliable,8,31,0%
+,Census Region 2: Midwest,CENS-R2,Illinois,17,"Whiteside County, IL",17195,36,280534,13,14,10,20,0%
+,Census Region 2: Midwest,CENS-R2,Illinois,17,"Will County, IL",17197,718,3452506,21,22,20,23,1%
+,Census Region 2: Midwest,CENS-R2,Illinois,17,"Williamson County, IL",17199,62,336007,18,18,14,24,0%
+,Census Region 2: Midwest,CENS-R2,Illinois,17,"Winnebago County, IL",17201,613,1424382,43,45,41,48,1%
+,Census Region 2: Midwest,CENS-R2,Illinois,17,"Woodford County, IL",17203,23,194015,12,13,8,20,0%
+Total,Census Region 2: Midwest,CENS-R2,Illinois,17,,,13466,63876458,21,21,21,21,17%
+,Census Region 2: Midwest,CENS-R2,Indiana,18,"Adams County, IN",18001,23,177116,13,17,10,25,0%
+,Census Region 2: Midwest,CENS-R2,Indiana,18,"Allen County, IN",18003,474,1866381,25,27,25,30,1%
+,Census Region 2: Midwest,CENS-R2,Indiana,18,"Bartholomew County, IN",18005,108,411136,26,27,22,32,0%
+,Census Region 2: Midwest,CENS-R2,Indiana,18,"Blackford County, IN",18009,24,60111,40,46,29,69,0%
+,Census Region 2: Midwest,CENS-R2,Indiana,18,"Boone County, IN",18011,83,328714,25,27,21,33,0%
+,Census Region 2: Midwest,CENS-R2,Indiana,18,"Brown County, IN",18013,16,75250,Unreliable,Unreliable,15,45,0%
+,Census Region 2: Midwest,CENS-R2,Indiana,18,"Carroll County, IN",18015,19,100249,Unreliable,Unreliable,14,36,0%
+,Census Region 2: Midwest,CENS-R2,Indiana,18,"Cass County, IN",18017,31,189563,16,17,11,25,0%
+,Census Region 2: Midwest,CENS-R2,Indiana,18,"Clark County, IN",18019,207,584037,35,36,31,41,0%
+,Census Region 2: Midwest,CENS-R2,Indiana,18,"Clay County, IN",18021,25,131405,19,19,12,28,0%
+,Census Region 2: Midwest,CENS-R2,Indiana,18,"Clinton County, IN",18023,37,162032,23,25,17,35,0%
+,Census Region 2: Midwest,CENS-R2,Indiana,18,"Crawford County, IN",18025,11,52723,Unreliable,Unreliable,12,44,0%
+,Census Region 2: Midwest,CENS-R2,Indiana,18,"Daviess County, IN",18027,19,165486,Unreliable,Unreliable,8,20,0%
+,Census Region 2: Midwest,CENS-R2,Indiana,18,"Dearborn County, IN",18029,79,247553,32,36,28,45,0%
+,Census Region 2: Midwest,CENS-R2,Indiana,18,"Decatur County, IN",18031,29,133209,22,22,14,32,0%
+,Census Region 2: Midwest,CENS-R2,Indiana,18,"De Kalb County, IN",18033,38,214872,18,18,13,25,0%
+,Census Region 2: Midwest,CENS-R2,Indiana,18,"Delaware County, IN",18035,223,576546,39,44,38,50,0%
+,Census Region 2: Midwest,CENS-R2,Indiana,18,"Dubois County, IN",18037,26,212872,12,13,8,20,0%
+,Census Region 2: Midwest,CENS-R2,Indiana,18,"Elkhart County, IN",18039,148,1024188,14,15,13,18,0%
+,Census Region 2: Midwest,CENS-R2,Indiana,18,"Fayette County, IN",18041,89,116123,77,86,68,106,0%
+,Census Region 2: Midwest,CENS-R2,Indiana,18,"Floyd County, IN",18043,136,387142,35,36,30,42,0%
+,Census Region 2: Midwest,CENS-R2,Indiana,18,"Fountain County, IN",18045,18,82279,Unreliable,Unreliable,13,35,0%
+,Census Region 2: Midwest,CENS-R2,Indiana,18,"Franklin County, IN",18047,35,113700,31,34,24,48,0%
+,Census Region 2: Midwest,CENS-R2,Indiana,18,"Fulton County, IN",18049,23,100579,23,24,15,36,0%
+,Census Region 2: Midwest,CENS-R2,Indiana,18,"Gibson County, IN",18051,18,168165,Unreliable,Unreliable,7,21,0%
+,Census Region 2: Midwest,CENS-R2,Indiana,18,"Grant County, IN",18053,117,333112,35,41,34,49,0%
+,Census Region 2: Midwest,CENS-R2,Indiana,18,"Greene County, IN",18055,24,160757,15,16,10,24,0%
+,Census Region 2: Midwest,CENS-R2,Indiana,18,"Hamilton County, IN",18057,224,1617914,14,14,12,16,0%
+,Census Region 2: Midwest,CENS-R2,Indiana,18,"Hancock County, IN",18059,83,375741,22,22,17,27,0%
+,Census Region 2: Midwest,CENS-R2,Indiana,18,"Harrison County, IN",18061,57,200167,28,28,21,37,0%
+,Census Region 2: Midwest,CENS-R2,Indiana,18,"Hendricks County, IN",18063,138,819807,17,17,14,20,0%
+,Census Region 2: Midwest,CENS-R2,Indiana,18,"Henry County, IN",18065,46,242225,19,20,14,27,0%
+,Census Region 2: Midwest,CENS-R2,Indiana,18,"Howard County, IN",18067,151,412397,37,38,32,44,0%
+,Census Region 2: Midwest,CENS-R2,Indiana,18,"Huntington County, IN",18069,32,182127,18,19,13,27,0%
+,Census Region 2: Midwest,CENS-R2,Indiana,18,"Jackson County, IN",18071,73,220308,33,35,27,44,0%
+,Census Region 2: Midwest,CENS-R2,Indiana,18,"Jasper County, IN",18073,35,167282,21,23,16,32,0%
+,Census Region 2: Midwest,CENS-R2,Indiana,18,"Jay County, IN",18075,42,104312,40,48,34,65,0%
+,Census Region 2: Midwest,CENS-R2,Indiana,18,"Jefferson County, IN",18077,32,161439,20,21,14,30,0%
+,Census Region 2: Midwest,CENS-R2,Indiana,18,"Jennings County, IN",18079,56,138627,40,44,33,57,0%
+,Census Region 2: Midwest,CENS-R2,Indiana,18,"Johnson County, IN",18081,170,769904,22,23,19,26,0%
+,Census Region 2: Midwest,CENS-R2,Indiana,18,"Knox County, IN",18083,25,186668,13,16,10,24,0%
+,Census Region 2: Midwest,CENS-R2,Indiana,18,"Kosciusko County, IN",18085,65,395718,16,17,13,22,0%
+,Census Region 2: Midwest,CENS-R2,Indiana,18,"Lake County, IN",18089,695,2429255,29,30,28,32,1%
+,Census Region 2: Midwest,CENS-R2,Indiana,18,"La Porte County, IN",18091,139,550823,25,26,22,30,0%
+,Census Region 2: Midwest,CENS-R2,Indiana,18,"Lawrence County, IN",18093,34,227717,15,16,11,23,0%
+,Census Region 2: Midwest,CENS-R2,Indiana,18,"Madison County, IN",18095,232,647727,36,36,31,41,0%
+,Census Region 2: Midwest,CENS-R2,Indiana,18,"Marion County, IN",18097,1777,4749583,37,38,36,39,2%
+,Census Region 2: Midwest,CENS-R2,Indiana,18,"Marshall County, IN",18099,38,232417,16,18,12,24,0%
+,Census Region 2: Midwest,CENS-R2,Indiana,18,"Miami County, IN",18103,33,178673,18,19,13,26,0%
+,Census Region 2: Midwest,CENS-R2,Indiana,18,"Monroe County, IN",18105,131,732535,18,20,16,24,0%
+,Census Region 2: Midwest,CENS-R2,Indiana,18,"Montgomery County, IN",18107,45,191510,23,27,20,36,0%
+,Census Region 2: Midwest,CENS-R2,Indiana,18,"Morgan County, IN",18109,113,349664,32,34,27,40,0%
+,Census Region 2: Midwest,CENS-R2,Indiana,18,"Newton County, IN",18111,24,70057,34,39,25,58,0%
+,Census Region 2: Midwest,CENS-R2,Indiana,18,"Noble County, IN",18113,27,238099,11,13,8,19,0%
+,Census Region 2: Midwest,CENS-R2,Indiana,18,"Ohio County, IN",18115,11,29417,Unreliable,Unreliable,18,70,0%
+,Census Region 2: Midwest,CENS-R2,Indiana,18,"Orange County, IN",18117,11,97501,Unreliable,Unreliable,6,23,0%
+,Census Region 2: Midwest,CENS-R2,Indiana,18,"Owen County, IN",18119,16,104195,Unreliable,Unreliable,9,27,0%
+,Census Region 2: Midwest,CENS-R2,Indiana,18,"Perry County, IN",18123,13,95665,Unreliable,Unreliable,8,25,0%
+,Census Region 2: Midwest,CENS-R2,Indiana,18,"Porter County, IN",18127,230,843866,27,28,25,32,0%
+,Census Region 2: Midwest,CENS-R2,Indiana,18,"Posey County, IN",18129,15,127550,Unreliable,Unreliable,7,22,0%
+,Census Region 2: Midwest,CENS-R2,Indiana,18,"Pulaski County, IN",18131,19,62905,Unreliable,Unreliable,21,55,0%
+,Census Region 2: Midwest,CENS-R2,Indiana,18,"Putnam County, IN",18133,21,188078,11,11,7,17,0%
+,Census Region 2: Midwest,CENS-R2,Indiana,18,"Randolph County, IN",18135,51,124692,41,50,37,66,0%
+,Census Region 2: Midwest,CENS-R2,Indiana,18,"Ripley County, IN",18137,41,142836,29,30,22,41,0%
+,Census Region 2: Midwest,CENS-R2,Indiana,18,"Rush County, IN",18139,23,83210,28,27,17,42,0%
+,Census Region 2: Midwest,CENS-R2,Indiana,18,"St. Joseph County, IN",18141,320,1350613,24,26,23,28,0%
+,Census Region 2: Midwest,CENS-R2,Indiana,18,"Scott County, IN",18143,63,119095,53,57,43,73,0%
+,Census Region 2: Midwest,CENS-R2,Indiana,18,"Shelby County, IN",18145,50,222519,22,24,18,32,0%
+,Census Region 2: Midwest,CENS-R2,Indiana,18,"Starke County, IN",18149,53,114790,46,53,39,70,0%
+,Census Region 2: Midwest,CENS-R2,Indiana,18,"Steuben County, IN",18151,15,172152,Unreliable,Unreliable,5,15,0%
+,Census Region 2: Midwest,CENS-R2,Indiana,18,"Sullivan County, IN",18153,16,103835,Unreliable,Unreliable,8,25,0%
+,Census Region 2: Midwest,CENS-R2,Indiana,18,"Switzerland County, IN",18155,14,53215,Unreliable,Unreliable,15,48,0%
+,Census Region 2: Midwest,CENS-R2,Indiana,18,"Tippecanoe County, IN",18157,188,953252,20,22,19,26,0%
+,Census Region 2: Midwest,CENS-R2,Indiana,18,"Tipton County, IN",18159,14,75853,Unreliable,Unreliable,9,29,0%
+,Census Region 2: Midwest,CENS-R2,Indiana,18,"Union County, IN",18161,23,35685,64,67,41,102,0%
+,Census Region 2: Midwest,CENS-R2,Indiana,18,"Vanderburgh County, IN",18163,268,907639,30,30,26,34,0%
+,Census Region 2: Midwest,CENS-R2,Indiana,18,"Vermillion County, IN",18165,20,77819,26,28,17,44,0%
+,Census Region 2: Midwest,CENS-R2,Indiana,18,"Vigo County, IN",18167,106,537767,20,22,18,26,0%
+,Census Region 2: Midwest,CENS-R2,Indiana,18,"Wabash County, IN",18169,37,157619,23,28,19,38,0%
+,Census Region 2: Midwest,CENS-R2,Indiana,18,"Warrick County, IN",18173,30,312490,10,10,7,15,0%
+,Census Region 2: Midwest,CENS-R2,Indiana,18,"Washington County, IN",18175,37,139303,27,29,20,40,0%
+,Census Region 2: Midwest,CENS-R2,Indiana,18,"Wayne County, IN",18177,239,331574,72,80,69,90,0%
+,Census Region 2: Midwest,CENS-R2,Indiana,18,"Wells County, IN",18179,32,140399,23,27,18,38,0%
+,Census Region 2: Midwest,CENS-R2,Indiana,18,"White County, IN",18181,23,120709,19,21,13,32,0%
+,Census Region 2: Midwest,CENS-R2,Indiana,18,"Whitley County, IN",18183,14,168649,Unreliable,Unreliable,5,16,0%
+Total,Census Region 2: Midwest,CENS-R2,Indiana,18,,,8657,33343648,26,27,27,28,11%
+,Census Region 2: Midwest,CENS-R2,Michigan,26,"Alger County, MI",26003,10,45928,Unreliable,Unreliable,11,44,0%
+,Census Region 2: Midwest,CENS-R2,Michigan,26,"Allegan County, MI",26005,73,582028,13,13,10,17,0%
+,Census Region 2: Midwest,CENS-R2,Michigan,26,"Alpena County, MI",26007,25,142734,18,20,12,30,0%
+,Census Region 2: Midwest,CENS-R2,Michigan,26,"Antrim County, MI",26009,20,116279,17,22,13,34,0%
+,Census Region 2: Midwest,CENS-R2,Michigan,26,"Barry County, MI",26015,40,302309,13,14,10,19,0%
+,Census Region 2: Midwest,CENS-R2,Michigan,26,"Bay County, MI",26017,143,521694,27,30,25,35,0%
+,Census Region 2: Midwest,CENS-R2,Michigan,26,"Benzie County, MI",26019,18,88121,Unreliable,Unreliable,13,36,0%
+,Census Region 2: Midwest,CENS-R2,Michigan,26,"Berrien County, MI",26021,151,770447,20,22,19,26,0%
+,Census Region 2: Midwest,CENS-R2,Michigan,26,"Branch County, MI",26023,43,217640,20,20,14,27,0%
+,Census Region 2: Midwest,CENS-R2,Michigan,26,"Calhoun County, MI",26025,238,671474,35,39,34,44,0%
+,Census Region 2: Midwest,CENS-R2,Michigan,26,"Cass County, MI",26027,45,258077,17,19,14,26,0%
+,Census Region 2: Midwest,CENS-R2,Michigan,26,"Charlevoix County, MI",26029,19,130938,Unreliable,Unreliable,10,27,0%
+,Census Region 2: Midwest,CENS-R2,Michigan,26,"Cheboygan County, MI",26031,21,126886,17,20,12,32,0%
+,Census Region 2: Midwest,CENS-R2,Michigan,26,"Chippewa County, MI",26033,32,188334,17,17,12,24,0%
+,Census Region 2: Midwest,CENS-R2,Michigan,26,"Clare County, MI",26035,46,153271,30,33,23,44,0%
+,Census Region 2: Midwest,CENS-R2,Michigan,26,"Clinton County, MI",26037,56,392648,14,15,11,20,0%
+,Census Region 2: Midwest,CENS-R2,Michigan,26,"Crawford County, MI",26039,23,69382,33,39,24,59,0%
+,Census Region 2: Midwest,CENS-R2,Michigan,26,"Delta County, MI",26041,15,180185,Unreliable,Unreliable,6,17,0%
+,Census Region 2: Midwest,CENS-R2,Michigan,26,"Dickinson County, MI",26043,39,127360,31,33,23,46,0%
+,Census Region 2: Midwest,CENS-R2,Michigan,26,"Eaton County, MI",26045,114,547082,21,22,18,26,0%
+,Census Region 2: Midwest,CENS-R2,Michigan,26,"Emmet County, MI",26047,23,166259,14,15,9,22,0%
+,Census Region 2: Midwest,CENS-R2,Michigan,26,"Genesee County, MI",26049,785,2039554,38,40,37,43,1%
+,Census Region 2: Midwest,CENS-R2,Michigan,26,"Gladwin County, MI",26051,23,126306,18,24,15,36,0%
+,Census Region 2: Midwest,CENS-R2,Michigan,26,"Grand Traverse County, MI",26055,87,461188,19,19,15,24,0%
+,Census Region 2: Midwest,CENS-R2,Michigan,26,"Gratiot County, MI",26057,26,205070,13,12,8,18,0%
+,Census Region 2: Midwest,CENS-R2,Michigan,26,"Hillsdale County, MI",26059,40,228948,17,20,14,28,0%
+,Census Region 2: Midwest,CENS-R2,Michigan,26,"Houghton County, MI",26061,23,181143,13,15,9,23,0%
+,Census Region 2: Midwest,CENS-R2,Michigan,26,"Huron County, MI",26063,37,156791,24,29,20,41,0%
+,Census Region 2: Midwest,CENS-R2,Michigan,26,"Ingham County, MI",26065,427,1449463,29,32,29,35,1%
+,Census Region 2: Midwest,CENS-R2,Michigan,26,"Ionia County, MI",26067,61,321653,19,19,15,25,0%
+,Census Region 2: Midwest,CENS-R2,Michigan,26,"Iosco County, MI",26069,38,126042,30,36,25,52,0%
+,Census Region 2: Midwest,CENS-R2,Michigan,26,"Iron County, MI",26071,14,55850,Unreliable,Unreliable,17,57,0%
+,Census Region 2: Midwest,CENS-R2,Michigan,26,"Isabella County, MI",26073,59,353477,17,19,14,24,0%
+,Census Region 2: Midwest,CENS-R2,Michigan,26,"Jackson County, MI",26075,80,793927,10,10,8,12,0%
+,Census Region 2: Midwest,CENS-R2,Michigan,26,"Kalamazoo County, MI",26077,254,1314838,19,21,18,23,0%
+,Census Region 2: Midwest,CENS-R2,Michigan,26,"Kalkaska County, MI",26079,16,88019,Unreliable,Unreliable,11,31,0%
+,Census Region 2: Midwest,CENS-R2,Michigan,26,"Kent County, MI",26081,568,3237877,18,18,16,19,1%
+,Census Region 2: Midwest,CENS-R2,Michigan,26,"Lapeer County, MI",26087,81,440522,18,19,15,24,0%
+,Census Region 2: Midwest,CENS-R2,Michigan,26,"Leelanau County, MI",26089,11,108928,Unreliable,Unreliable,4,17,0%
+,Census Region 2: Midwest,CENS-R2,Michigan,26,"Lenawee County, MI",26091,120,492417,24,26,21,31,0%
+,Census Region 2: Midwest,CENS-R2,Michigan,26,"Livingston County, MI",26093,198,948810,21,23,19,26,0%
+,Census Region 2: Midwest,CENS-R2,Michigan,26,"Macomb County, MI",26099,1671,4352676,38,38,37,40,2%
+,Census Region 2: Midwest,CENS-R2,Michigan,26,"Manistee County, MI",26101,36,122347,29,33,22,47,0%
+,Census Region 2: Midwest,CENS-R2,Michigan,26,"Marquette County, MI",26103,68,333367,20,21,16,27,0%
+,Census Region 2: Midwest,CENS-R2,Michigan,26,"Mason County, MI",26105,34,144976,23,23,16,34,0%
+,Census Region 2: Midwest,CENS-R2,Michigan,26,"Mecosta County, MI",26107,21,216677,10,10,6,17,0%
+,Census Region 2: Midwest,CENS-R2,Michigan,26,"Menominee County, MI",26109,20,115638,17,20,12,32,0%
+,Census Region 2: Midwest,CENS-R2,Michigan,26,"Midland County, MI",26111,62,416870,15,16,12,21,0%
+,Census Region 2: Midwest,CENS-R2,Michigan,26,"Missaukee County, MI",26113,12,75234,Unreliable,Unreliable,10,34,0%
+,Census Region 2: Midwest,CENS-R2,Michigan,26,"Monroe County, MI",26115,275,749364,37,40,35,45,0%
+,Census Region 2: Midwest,CENS-R2,Michigan,26,"Montcalm County, MI",26117,59,317325,19,19,15,25,0%
+,Census Region 2: Midwest,CENS-R2,Michigan,26,"Muskegon County, MI",26121,235,867045,27,29,25,33,0%
+,Census Region 2: Midwest,CENS-R2,Michigan,26,"Newaygo County, MI",26123,29,242000,12,13,8,18,0%
+,Census Region 2: Midwest,CENS-R2,Michigan,26,"Oakland County, MI",26125,896,6253895,14,14,13,15,1%
+,Census Region 2: Midwest,CENS-R2,Michigan,26,"Oceana County, MI",26127,24,131666,18,21,13,32,0%
+,Census Region 2: Midwest,CENS-R2,Michigan,26,"Ogemaw County, MI",26129,29,104771,28,33,21,48,0%
+,Census Region 2: Midwest,CENS-R2,Michigan,26,"Osceola County, MI",26133,25,116229,22,23,14,35,0%
+,Census Region 2: Midwest,CENS-R2,Michigan,26,"Otsego County, MI",26137,28,122594,23,25,16,38,0%
+,Census Region 2: Midwest,CENS-R2,Michigan,26,"Ottawa County, MI",26139,203,1430912,14,14,12,16,0%
+,Census Region 2: Midwest,CENS-R2,Michigan,26,"Roscommon County, MI",26143,32,119396,27,30,20,45,0%
+,Census Region 2: Midwest,CENS-R2,Michigan,26,"Saginaw County, MI",26145,226,958906,24,25,22,28,0%
+,Census Region 2: Midwest,CENS-R2,Michigan,26,"St. Clair County, MI",26147,324,797277,41,42,38,47,0%
+,Census Region 2: Midwest,CENS-R2,Michigan,26,"St. Joseph County, MI",26149,47,304825,15,16,12,22,0%
+,Census Region 2: Midwest,CENS-R2,Michigan,26,"Sanilac County, MI",26151,34,206505,16,19,13,28,0%
+,Census Region 2: Midwest,CENS-R2,Michigan,26,"Shiawassee County, MI",26155,71,341933,21,22,17,28,0%
+,Census Region 2: Midwest,CENS-R2,Michigan,26,"Tuscola County, MI",26157,45,264640,17,19,13,25,0%
+,Census Region 2: Midwest,CENS-R2,Michigan,26,"Van Buren County, MI",26159,81,376778,21,22,18,28,0%
+,Census Region 2: Midwest,CENS-R2,Michigan,26,"Washtenaw County, MI",26161,386,1829780,21,21,19,24,0%
+,Census Region 2: Midwest,CENS-R2,Michigan,26,"Wayne County, MI",26163,3759,8765553,43,43,41,44,5%
+,Census Region 2: Midwest,CENS-R2,Michigan,26,"Wexford County, MI",26165,37,166539,22,24,17,34,0%
+Total,Census Region 2: Midwest,CENS-R2,Michigan,26,,,12991,49795959,26,27,26,27,16%
+,Census Region 2: Midwest,CENS-R2,Ohio,39,"Adams County, OH",39001,65,139079,47,50,38,65,0%
+,Census Region 2: Midwest,CENS-R2,Ohio,39,"Allen County, OH",39003,129,516379,25,27,22,32,0%
+,Census Region 2: Midwest,CENS-R2,Ohio,39,"Ashland County, OH",39005,45,267722,17,19,14,26,0%
+,Census Region 2: Midwest,CENS-R2,Ohio,39,"Ashtabula County, OH",39007,182,489404,37,40,34,46,0%
+,Census Region 2: Midwest,CENS-R2,Ohio,39,"Athens County, OH",39009,49,329814,15,19,14,25,0%
+,Census Region 2: Midwest,CENS-R2,Ohio,39,"Auglaize County, OH",39011,26,229008,11,13,8,19,0%
+,Census Region 2: Midwest,CENS-R2,Ohio,39,"Belmont County, OH",39013,106,340367,31,34,28,41,0%
+,Census Region 2: Midwest,CENS-R2,Ohio,39,"Brown County, OH",39015,115,218208,53,57,47,68,0%
+,Census Region 2: Midwest,CENS-R2,Ohio,39,"Butler County, OH",39017,1072,1900006,56,62,58,66,1%
+,Census Region 2: Midwest,CENS-R2,Ohio,39,"Carroll County, OH",39019,27,136860,20,23,15,34,0%
+,Census Region 2: Midwest,CENS-R2,Ohio,39,"Champaign County, OH",39021,59,194213,30,33,25,43,0%
+,Census Region 2: Midwest,CENS-R2,Ohio,39,"Clark County, OH",39023,400,673970,59,65,59,72,0%
+,Census Region 2: Midwest,CENS-R2,Ohio,39,"Clermont County, OH",39025,477,1021103,47,49,45,54,1%
+,Census Region 2: Midwest,CENS-R2,Ohio,39,"Clinton County, OH",39027,102,209853,49,53,42,63,0%
+,Census Region 2: Midwest,CENS-R2,Ohio,39,"Columbiana County, OH",39029,208,516116,40,43,37,49,0%
+,Census Region 2: Midwest,CENS-R2,Ohio,39,"Coshocton County, OH",39031,29,182944,16,19,13,28,0%
+,Census Region 2: Midwest,CENS-R2,Ohio,39,"Crawford County, OH",39033,68,209179,33,38,29,48,0%
+,Census Region 2: Midwest,CENS-R2,Ohio,39,"Cuyahoga County, OH",39035,2553,6232716,41,41,39,42,3%
+,Census Region 2: Midwest,CENS-R2,Ohio,39,"Darke County, OH",39037,99,257826,38,45,36,55,0%
+,Census Region 2: Midwest,CENS-R2,Ohio,39,"Defiance County, OH",39039,35,190918,18,20,14,28,0%
+,Census Region 2: Midwest,CENS-R2,Ohio,39,"Delaware County, OH",39041,138,1003943,14,14,12,17,0%
+,Census Region 2: Midwest,CENS-R2,Ohio,39,"Erie County, OH",39043,145,374355,39,45,38,53,0%
+,Census Region 2: Midwest,CENS-R2,Ohio,39,"Fairfield County, OH",39045,158,772094,20,22,19,26,0%
+,Census Region 2: Midwest,CENS-R2,Ohio,39,"Fayette County, OH",39047,72,143298,50,57,45,72,0%
+,Census Region 2: Midwest,CENS-R2,Ohio,39,"Franklin County, OH",39049,2269,6435277,35,34,33,36,3%
+,Census Region 2: Midwest,CENS-R2,Ohio,39,"Fulton County, OH",39051,37,211742,17,21,15,29,0%
+,Census Region 2: Midwest,CENS-R2,Ohio,39,"Gallia County, OH",39053,80,150007,53,58,46,73,0%
+,Census Region 2: Midwest,CENS-R2,Ohio,39,"Geauga County, OH",39055,106,469760,23,27,22,33,0%
+,Census Region 2: Midwest,CENS-R2,Ohio,39,"Greene County, OH",39057,266,832876,32,35,31,39,0%
+,Census Region 2: Midwest,CENS-R2,Ohio,39,"Guernsey County, OH",39059,61,195311,31,36,27,47,0%
+,Census Region 2: Midwest,CENS-R2,Ohio,39,"Hamilton County, OH",39061,1990,4064676,49,50,48,52,2%
+,Census Region 2: Midwest,CENS-R2,Ohio,39,"Hancock County, OH",39063,118,378912,31,34,27,40,0%
+,Census Region 2: Midwest,CENS-R2,Ohio,39,"Hardin County, OH",39065,41,157365,26,30,21,41,0%
+,Census Region 2: Midwest,CENS-R2,Ohio,39,"Harrison County, OH",39067,15,76187,Unreliable,Unreliable,12,37,0%
+,Census Region 2: Midwest,CENS-R2,Ohio,39,"Henry County, OH",39069,34,136722,25,28,19,39,0%
+,Census Region 2: Midwest,CENS-R2,Ohio,39,"Highland County, OH",39071,87,215245,40,47,38,58,0%
+,Census Region 2: Midwest,CENS-R2,Ohio,39,"Hocking County, OH",39073,33,141954,23,27,18,38,0%
+,Census Region 2: Midwest,CENS-R2,Ohio,39,"Holmes County, OH",39075,20,219654,9,10,6,16,0%
+,Census Region 2: Midwest,CENS-R2,Ohio,39,"Huron County, OH",39077,106,292172,36,40,32,48,0%
+,Census Region 2: Midwest,CENS-R2,Ohio,39,"Jackson County, OH",39079,51,162347,31,35,26,46,0%
+,Census Region 2: Midwest,CENS-R2,Ohio,39,"Jefferson County, OH",39081,118,331502,36,43,35,51,0%
+,Census Region 2: Midwest,CENS-R2,Ohio,39,"Knox County, OH",39083,60,307351,20,21,16,28,0%
+,Census Region 2: Midwest,CENS-R2,Ohio,39,"Lake County, OH",39085,434,1148639,38,41,37,45,1%
+,Census Region 2: Midwest,CENS-R2,Ohio,39,"Lawrence County, OH",39087,145,301559,48,52,44,61,0%
+,Census Region 2: Midwest,CENS-R2,Ohio,39,"Licking County, OH",39089,201,868847,23,24,20,27,0%
+,Census Region 2: Midwest,CENS-R2,Ohio,39,"Logan County, OH",39091,74,226906,33,36,28,46,0%
+,Census Region 2: Midwest,CENS-R2,Ohio,39,"Lorain County, OH",39093,601,1538730,39,42,38,45,1%
+,Census Region 2: Midwest,CENS-R2,Ohio,39,"Lucas County, OH",39095,916,2155311,42,45,42,48,1%
+,Census Region 2: Midwest,CENS-R2,Ohio,39,"Madison County, OH",39097,73,220693,33,32,25,40,0%
+,Census Region 2: Midwest,CENS-R2,Ohio,39,"Mahoning County, OH",39099,499,1150029,43,47,43,51,1%
+,Census Region 2: Midwest,CENS-R2,Ohio,39,"Marion County, OH",39101,146,325767,45,48,40,56,0%
+,Census Region 2: Midwest,CENS-R2,Ohio,39,"Medina County, OH",39103,200,890879,22,26,22,29,0%
+,Census Region 2: Midwest,CENS-R2,Ohio,39,"Meigs County, OH",39105,42,115475,36,42,30,57,0%
+,Census Region 2: Midwest,CENS-R2,Ohio,39,"Mercer County, OH",39107,22,204881,11,12,8,19,0%
+,Census Region 2: Midwest,CENS-R2,Ohio,39,"Miami County, OH",39109,165,527234,31,35,30,40,0%
+,Census Region 2: Midwest,CENS-R2,Ohio,39,"Monroe County, OH",39111,10,70009,Unreliable,Unreliable,7,29,0%
+,Census Region 2: Midwest,CENS-R2,Ohio,39,"Montgomery County, OH",39113,1728,2659057,65,70,67,73,2%
+,Census Region 2: Midwest,CENS-R2,Ohio,39,"Morgan County, OH",39115,12,73402,Unreliable,Unreliable,9,33,0%
+,Census Region 2: Midwest,CENS-R2,Ohio,39,"Morrow County, OH",39117,43,175544,24,27,19,37,0%
+,Census Region 2: Midwest,CENS-R2,Ohio,39,"Muskingum County, OH",39119,120,430905,28,31,25,37,0%
+,Census Region 2: Midwest,CENS-R2,Ohio,39,"Noble County, OH",39121,17,71804,Unreliable,Unreliable,20,58,0%
+,Census Region 2: Midwest,CENS-R2,Ohio,39,"Ottawa County, OH",39123,56,203464,28,33,24,43,0%
+,Census Region 2: Midwest,CENS-R2,Ohio,39,"Paulding County, OH",39125,10,94118,Unreliable,Unreliable,6,23,0%
+,Census Region 2: Midwest,CENS-R2,Ohio,39,"Perry County, OH",39127,44,180103,24,27,19,36,0%
+,Census Region 2: Midwest,CENS-R2,Ohio,39,"Pickaway County, OH",39129,81,288936,28,28,22,35,0%
+,Census Region 2: Midwest,CENS-R2,Ohio,39,"Pike County, OH",39131,69,140486,49,57,44,72,0%
+,Census Region 2: Midwest,CENS-R2,Ohio,39,"Portage County, OH",39133,210,811866,26,29,25,33,0%
+,Census Region 2: Midwest,CENS-R2,Ohio,39,"Preble County, OH",39135,97,205575,47,53,43,65,0%
+,Census Region 2: Midwest,CENS-R2,Ohio,39,"Putnam County, OH",39137,23,169617,14,15,9,22,0%
+,Census Region 2: Midwest,CENS-R2,Ohio,39,"Richland County, OH",39139,281,605656,46,51,45,57,0%
+,Census Region 2: Midwest,CENS-R2,Ohio,39,"Ross County, OH",39141,193,385080,50,51,44,58,0%
+,Census Region 2: Midwest,CENS-R2,Ohio,39,"Sandusky County, OH",39143,94,295521,32,36,29,44,0%
+,Census Region 2: Midwest,CENS-R2,Ohio,39,"Scioto County, OH",39145,252,379658,66,73,64,82,0%
+,Census Region 2: Midwest,CENS-R2,Ohio,39,"Seneca County, OH",39147,60,276591,22,25,19,32,0%
+,Census Region 2: Midwest,CENS-R2,Ohio,39,"Shelby County, OH",39149,74,243500,30,34,26,43,0%
+,Census Region 2: Midwest,CENS-R2,Ohio,39,"Stark County, OH",39151,524,1863499,28,30,28,33,1%
+,Census Region 2: Midwest,CENS-R2,Ohio,39,"Summit County, OH",39153,1136,2706427,42,44,41,47,1%
+,Census Region 2: Midwest,CENS-R2,Ohio,39,"Trumbull County, OH",39155,543,1002557,54,61,56,67,1%
+,Census Region 2: Midwest,CENS-R2,Ohio,39,"Tuscarawas County, OH",39157,76,461796,16,18,14,23,0%
+,Census Region 2: Midwest,CENS-R2,Ohio,39,"Union County, OH",39159,48,283298,17,17,13,23,0%
+,Census Region 2: Midwest,CENS-R2,Ohio,39,"Van Wert County, OH",39161,32,141697,23,27,18,38,0%
+,Census Region 2: Midwest,CENS-R2,Ohio,39,"Vinton County, OH",39163,17,65285,Unreliable,Unreliable,16,45,0%
+,Census Region 2: Midwest,CENS-R2,Ohio,39,"Warren County, OH",39165,289,1147189,25,27,24,30,0%
+,Census Region 2: Midwest,CENS-R2,Ohio,39,"Washington County, OH",39167,73,302206,24,28,22,36,0%
+,Census Region 2: Midwest,CENS-R2,Ohio,39,"Wayne County, OH",39169,130,580248,22,25,20,29,0%
+,Census Region 2: Midwest,CENS-R2,Ohio,39,"Williams County, OH",39171,36,184417,20,22,16,31,0%
+,Census Region 2: Midwest,CENS-R2,Ohio,39,"Wood County, OH",39173,119,651954,18,20,16,24,0%
+,Census Region 2: Midwest,CENS-R2,Ohio,39,"Wyandot County, OH",39175,18,110097,Unreliable,Unreliable,10,29,0%
+Total,Census Region 2: Midwest,CENS-R2,Ohio,39,,,21884,58264947,38,39,39,40,27%
+,Census Region 2: Midwest,CENS-R2,Wisconsin,55,"Adams County, WI",55001,32,100758,32,38,25,55,0%
+,Census Region 2: Midwest,CENS-R2,Wisconsin,55,"Ashland County, WI",55003,19,78219,Unreliable,Unreliable,13,37,0%
+,Census Region 2: Midwest,CENS-R2,Wisconsin,55,"Barron County, WI",55005,22,226634,10,10,6,15,0%
+,Census Region 2: Midwest,CENS-R2,Wisconsin,55,"Brown County, WI",55009,188,1309091,14,14,12,16,0%
+,Census Region 2: Midwest,CENS-R2,Wisconsin,55,"Calumet County, WI",55015,22,249630,9,10,6,15,0%
+,Census Region 2: Midwest,CENS-R2,Wisconsin,55,"Chippewa County, WI",55017,46,319786,14,15,11,20,0%
+,Census Region 2: Midwest,CENS-R2,Wisconsin,55,"Clark County, WI",55019,12,173164,Unreliable,Unreliable,4,15,0%
+,Census Region 2: Midwest,CENS-R2,Wisconsin,55,"Columbia County, WI",55021,80,285808,28,29,23,36,0%
+,Census Region 2: Midwest,CENS-R2,Wisconsin,55,"Crawford County, WI",55023,13,81348,Unreliable,Unreliable,10,32,0%
+,Census Region 2: Midwest,CENS-R2,Wisconsin,55,"Dane County, WI",55025,552,2680391,21,20,18,22,1%
+,Census Region 2: Midwest,CENS-R2,Wisconsin,55,"Dodge County, WI",55027,119,440042,27,27,22,32,0%
+,Census Region 2: Midwest,CENS-R2,Wisconsin,55,"Door County, WI",55029,12,137902,Unreliable,Unreliable,4,15,0%
+,Census Region 2: Midwest,CENS-R2,Wisconsin,55,"Douglas County, WI",55031,40,216752,18,18,13,25,0%
+,Census Region 2: Midwest,CENS-R2,Wisconsin,55,"Dunn County, WI",55033,22,224393,10,12,7,18,0%
+,Census Region 2: Midwest,CENS-R2,Wisconsin,55,"Eau Claire County, WI",55035,65,517921,13,13,10,17,0%
+,Census Region 2: Midwest,CENS-R2,Wisconsin,55,"Fond du Lac County, WI",55039,80,513134,16,16,12,20,0%
+,Census Region 2: Midwest,CENS-R2,Wisconsin,55,"Forest County, WI",55041,16,45086,Unreliable,Unreliable,23,67,0%
+,Census Region 2: Midwest,CENS-R2,Wisconsin,55,"Grant County, WI",55043,21,259456,8,9,6,15,0%
+,Census Region 2: Midwest,CENS-R2,Wisconsin,55,"Green County, WI",55045,19,185001,Unreliable,Unreliable,7,18,0%
+,Census Region 2: Midwest,CENS-R2,Wisconsin,55,"Green Lake County, WI",55047,15,94166,Unreliable,Unreliable,9,30,0%
+,Census Region 2: Midwest,CENS-R2,Wisconsin,55,"Iowa County, WI",55049,13,118631,Unreliable,Unreliable,8,24,0%
+,Census Region 2: Midwest,CENS-R2,Wisconsin,55,"Jackson County, WI",55053,21,102766,20,22,14,35,0%
+,Census Region 2: Midwest,CENS-R2,Wisconsin,55,"Jefferson County, WI",55055,81,423914,19,20,16,25,0%
+,Census Region 2: Midwest,CENS-R2,Wisconsin,55,"Juneau County, WI",55057,24,132378,18,21,13,31,0%
+,Census Region 2: Midwest,CENS-R2,Wisconsin,55,"Kenosha County, WI",55059,223,843992,26,26,23,30,0%
+,Census Region 2: Midwest,CENS-R2,Wisconsin,55,"La Crosse County, WI",55063,117,590854,20,20,17,24,0%
+,Census Region 2: Midwest,CENS-R2,Wisconsin,55,"Langlade County, WI",55067,13,96061,Unreliable,Unreliable,7,25,0%
+,Census Region 2: Midwest,CENS-R2,Wisconsin,55,"Lincoln County, WI",55069,21,139002,15,13,8,21,0%
+,Census Region 2: Midwest,CENS-R2,Wisconsin,55,"Manitowoc County, WI",55071,77,396572,19,22,17,27,0%
+,Census Region 2: Midwest,CENS-R2,Wisconsin,55,"Marathon County, WI",55073,84,678323,12,13,11,17,0%
+,Census Region 2: Midwest,CENS-R2,Wisconsin,55,"Marinette County, WI",55075,29,202469,14,17,11,25,0%
+,Census Region 2: Midwest,CENS-R2,Wisconsin,55,"Marquette County, WI",55077,23,76458,30,32,20,51,0%
+,Census Region 2: Midwest,CENS-R2,Wisconsin,55,"Menominee County, WI",55078,10,22935,Unreliable,Unreliable,25,105,0%
+,Census Region 2: Midwest,CENS-R2,Wisconsin,55,"Milwaukee County, WI",55079,1781,4755195,37,37,36,39,2%
+,Census Region 2: Midwest,CENS-R2,Wisconsin,55,"Monroe County, WI",55081,42,229101,18,19,13,26,0%
+,Census Region 2: Midwest,CENS-R2,Wisconsin,55,"Oconto County, WI",55083,11,188178,Unreliable,Unreliable,3,11,0%
+,Census Region 2: Midwest,CENS-R2,Wisconsin,55,"Oneida County, WI",55085,24,177487,14,13,8,21,0%
+,Census Region 2: Midwest,CENS-R2,Wisconsin,55,"Outagamie County, WI",55087,109,929080,12,12,10,14,0%
+,Census Region 2: Midwest,CENS-R2,Wisconsin,55,"Ozaukee County, WI",55089,49,442961,11,12,9,16,0%
+,Census Region 2: Midwest,CENS-R2,Wisconsin,55,"Pierce County, WI",55093,16,209337,Unreliable,Unreliable,4,13,0%
+,Census Region 2: Midwest,CENS-R2,Wisconsin,55,"Polk County, WI",55095,21,217753,10,11,7,17,0%
+,Census Region 2: Midwest,CENS-R2,Wisconsin,55,"Portage County, WI",55097,36,353043,10,11,8,16,0%
+,Census Region 2: Midwest,CENS-R2,Wisconsin,55,"Racine County, WI",55101,199,979186,20,21,18,24,0%
+,Census Region 2: Midwest,CENS-R2,Wisconsin,55,"Richland County, WI",55103,18,87116,Unreliable,Unreliable,14,41,0%
+,Census Region 2: Midwest,CENS-R2,Wisconsin,55,"Rock County, WI",55105,225,811860,28,29,25,33,0%
+,Census Region 2: Midwest,CENS-R2,Wisconsin,55,"St. Croix County, WI",55109,44,444626,10,10,7,14,0%
+,Census Region 2: Midwest,CENS-R2,Wisconsin,55,"Sauk County, WI",55111,70,320263,22,24,18,30,0%
+,Census Region 2: Midwest,CENS-R2,Wisconsin,55,"Sawyer County, WI",55113,22,82210,27,33,20,51,0%
+,Census Region 2: Midwest,CENS-R2,Wisconsin,55,"Shawano County, WI",55115,31,204996,15,15,10,22,0%
+,Census Region 2: Midwest,CENS-R2,Wisconsin,55,"Sheboygan County, WI",55117,112,577136,19,21,17,25,0%
+,Census Region 2: Midwest,CENS-R2,Wisconsin,55,"Trempealeau County, WI",55121,14,147746,Unreliable,Unreliable,5,17,0%
+,Census Region 2: Midwest,CENS-R2,Wisconsin,55,"Vernon County, WI",55123,12,153686,Unreliable,Unreliable,5,16,0%
+,Census Region 2: Midwest,CENS-R2,Wisconsin,55,"Vilas County, WI",55125,29,108638,27,35,22,52,0%
+,Census Region 2: Midwest,CENS-R2,Wisconsin,55,"Walworth County, WI",55127,106,516431,21,23,18,27,0%
+,Census Region 2: Midwest,CENS-R2,Wisconsin,55,"Washburn County, WI",55129,11,78556,Unreliable,Unreliable,6,26,0%
+,Census Region 2: Midwest,CENS-R2,Wisconsin,55,"Washington County, WI",55131,114,674798,17,18,15,22,0%
+,Census Region 2: Midwest,CENS-R2,Wisconsin,55,"Waukesha County, WI",55133,354,2002803,18,19,17,21,0%
+,Census Region 2: Midwest,CENS-R2,Wisconsin,55,"Waupaca County, WI",55135,32,256821,12,14,9,20,0%
+,Census Region 2: Midwest,CENS-R2,Wisconsin,55,"Waushara County, WI",55137,15,121270,Unreliable,Unreliable,8,25,0%
+,Census Region 2: Midwest,CENS-R2,Wisconsin,55,"Winnebago County, WI",55139,146,852773,17,18,15,21,0%
+,Census Region 2: Midwest,CENS-R2,Wisconsin,55,"Wood County, WI",55141,63,365722,17,19,14,24,0%
+Total,Census Region 2: Midwest,CENS-R2,Wisconsin,55,,,5900,28981530,20,21,20,21,7%
+,Census Region 2: Midwest,CENS-R2,Iowa,19,"Black Hawk County, IA",19013,74,662643,11,12,10,16,0%
+,Census Region 2: Midwest,CENS-R2,Iowa,19,"Boone County, IA",19015,13,132239,Unreliable,Unreliable,5,18,0%
+,Census Region 2: Midwest,CENS-R2,Iowa,19,"Buchanan County, IA",19019,16,105630,Unreliable,Unreliable,9,27,0%
+,Census Region 2: Midwest,CENS-R2,Iowa,19,"Cerro Gordo County, IA",19033,39,214190,18,20,14,27,0%
+,Census Region 2: Midwest,CENS-R2,Iowa,19,"Clinton County, IA",19045,33,235034,14,16,11,22,0%
+,Census Region 2: Midwest,CENS-R2,Iowa,19,"Dallas County, IA",19049,33,435517,8,7,5,10,0%
+,Census Region 2: Midwest,CENS-R2,Iowa,19,"Des Moines County, IA",19057,25,197316,13,13,8,19,0%
+,Census Region 2: Midwest,CENS-R2,Iowa,19,"Dubuque County, IA",19061,60,485334,12,14,10,17,0%
+,Census Region 2: Midwest,CENS-R2,Iowa,19,"Harrison County, IA",19085,10,70733,Unreliable,Unreliable,6,23,0%
+,Census Region 2: Midwest,CENS-R2,Iowa,19,"Jackson County, IA",19097,11,97153,Unreliable,Unreliable,6,23,0%
+,Census Region 2: Midwest,CENS-R2,Iowa,19,"Jasper County, IA",19099,25,184833,14,13,8,20,0%
+,Census Region 2: Midwest,CENS-R2,Iowa,19,"Jefferson County, IA",19101,12,90743,Unreliable,Unreliable,6,21,0%
+,Census Region 2: Midwest,CENS-R2,Iowa,19,"Johnson County, IA",19103,55,742408,7,7,6,10,0%
+,Census Region 2: Midwest,CENS-R2,Iowa,19,"Lee County, IA",19111,26,171711,15,17,11,25,0%
+,Census Region 2: Midwest,CENS-R2,Iowa,19,"Linn County, IA",19113,164,1118307,15,15,13,18,0%
+,Census Region 2: Midwest,CENS-R2,Iowa,19,"Madison County, IA",19121,11,80201,Unreliable,Unreliable,6,24,0%
+,Census Region 2: Midwest,CENS-R2,Iowa,19,"Mahaska County, IA",19123,13,110835,Unreliable,Unreliable,6,22,0%
+,Census Region 2: Midwest,CENS-R2,Iowa,19,"Marion County, IA",19125,26,166248,16,16,11,24,0%
+,Census Region 2: Midwest,CENS-R2,Iowa,19,"Marshall County, IA",19127,13,200696,Unreliable,Unreliable,3,11,0%
+,Census Region 2: Midwest,CENS-R2,Iowa,19,"Muscatine County, IA",19139,21,214424,10,11,7,17,0%
+,Census Region 2: Midwest,CENS-R2,Iowa,19,"Plymouth County, IA",19149,12,125492,Unreliable,Unreliable,4,16,0%
+,Census Region 2: Midwest,CENS-R2,Iowa,19,"Polk County, IA",19153,481,2400951,20,20,18,22,1%
+,Census Region 2: Midwest,CENS-R2,Iowa,19,"Pottawattamie County, IA",19155,62,467378,13,13,10,17,0%
+,Census Region 2: Midwest,CENS-R2,Iowa,19,"Scott County, IA",19163,167,863335,19,20,17,23,0%
+,Census Region 2: Midwest,CENS-R2,Iowa,19,"Story County, IA",19169,37,485835,8,8,5,11,0%
+,Census Region 2: Midwest,CENS-R2,Iowa,19,"Wapello County, IA",19179,30,175373,17,18,12,26,0%
+,Census Region 2: Midwest,CENS-R2,Iowa,19,"Warren County, IA",19181,31,251002,12,13,8,18,0%
+,Census Region 2: Midwest,CENS-R2,Iowa,19,"Webster County, IA",19187,25,182626,14,15,10,23,0%
+,Census Region 2: Midwest,CENS-R2,Iowa,19,"Woodbury County, IA",19193,46,513636,9,10,7,13,0%
+Total,Census Region 2: Midwest,CENS-R2,Iowa,19,,,1932,15715518,12,13,12,13,2%
+,Census Region 2: Midwest,CENS-R2,Kansas,20,"Atchison County, KS",20005,11,81376,Unreliable,Unreliable,8,31,0%
+,Census Region 2: Midwest,CENS-R2,Kansas,20,"Butler County, KS",20015,46,334320,14,15,11,20,0%
+,Census Region 2: Midwest,CENS-R2,Kansas,20,"Cherokee County, KS",20021,14,100848,Unreliable,Unreliable,8,25,0%
+,Census Region 2: Midwest,CENS-R2,Kansas,20,"Cowley County, KS",20035,29,177028,16,16,11,24,0%
+,Census Region 2: Midwest,CENS-R2,Kansas,20,"Crawford County, KS",20037,18,195252,Unreliable,Unreliable,6,17,0%
+,Census Region 2: Midwest,CENS-R2,Kansas,20,"Douglas County, KS",20045,82,601981,14,15,12,18,0%
+,Census Region 2: Midwest,CENS-R2,Kansas,20,"Ellis County, KS",20051,21,143874,15,17,10,26,0%
+,Census Region 2: Midwest,CENS-R2,Kansas,20,"Finney County, KS",20055,28,184002,15,16,11,24,0%
+,Census Region 2: Midwest,CENS-R2,Kansas,20,"Ford County, KS",20057,14,170395,Unreliable,Unreliable,5,14,0%
+,Census Region 2: Midwest,CENS-R2,Kansas,20,"Franklin County, KS",20059,20,128077,16,16,9,25,0%
+,Census Region 2: Midwest,CENS-R2,Kansas,20,"Geary County, KS",20061,19,170735,Unreliable,Unreliable,10,28,0%
+,Census Region 2: Midwest,CENS-R2,Kansas,20,"Harvey County, KS",20079,21,173169,12,12,7,19,0%
+,Census Region 2: Midwest,CENS-R2,Kansas,20,"Jackson County, KS",20085,10,66398,Unreliable,Unreliable,7,30,0%
+,Census Region 2: Midwest,CENS-R2,Kansas,20,"Jefferson County, KS",20087,12,94843,Unreliable,Unreliable,6,23,0%
+,Census Region 2: Midwest,CENS-R2,Kansas,20,"Johnson County, KS",20091,315,2955744,11,11,9,12,0%
+,Census Region 2: Midwest,CENS-R2,Kansas,20,"Labette County, KS",20099,19,100974,Unreliable,Unreliable,12,33,0%
+,Census Region 2: Midwest,CENS-R2,Kansas,20,"Leavenworth County, KS",20103,59,403724,15,14,11,18,0%
+,Census Region 2: Midwest,CENS-R2,Kansas,20,"Linn County, KS",20107,11,48273,Unreliable,Unreliable,11,40,0%
+,Census Region 2: Midwest,CENS-R2,Kansas,20,"Lyon County, KS",20111,19,166842,Unreliable,Unreliable,7,19,0%
+,Census Region 2: Midwest,CENS-R2,Kansas,20,"McPherson County, KS",20113,13,143532,Unreliable,Unreliable,5,16,0%
+,Census Region 2: Midwest,CENS-R2,Kansas,20,"Miami County, KS",20121,33,166895,20,20,14,29,0%
+,Census Region 2: Midwest,CENS-R2,Kansas,20,"Montgomery County, KS",20125,24,162565,15,16,10,24,0%
+,Census Region 2: Midwest,CENS-R2,Kansas,20,"Neosho County, KS",20133,12,80465,Unreliable,Unreliable,10,32,0%
+,Census Region 2: Midwest,CENS-R2,Kansas,20,"Osage County, KS",20139,11,79352,Unreliable,Unreliable,5,22,0%
+,Census Region 2: Midwest,CENS-R2,Kansas,20,"Pottawatomie County, KS",20149,11,119527,Unreliable,Unreliable,4,15,0%
+,Census Region 2: Midwest,CENS-R2,Kansas,20,"Reno County, KS",20155,57,313788,18,19,15,25,0%
+,Census Region 2: Midwest,CENS-R2,Kansas,20,"Riley County, KS",20161,25,370697,7,9,5,13,0%
+,Census Region 2: Midwest,CENS-R2,Kansas,20,"Saline County, KS",20169,54,274192,20,20,15,26,0%
+,Census Region 2: Midwest,CENS-R2,Kansas,20,"Sedgwick County, KS",20173,496,2566905,19,20,18,22,1%
+,Census Region 2: Midwest,CENS-R2,Kansas,20,"Seward County, KS",20175,15,111228,Unreliable,Unreliable,8,24,0%
+,Census Region 2: Midwest,CENS-R2,Kansas,20,"Shawnee County, KS",20177,169,889432,19,19,16,22,0%
+,Census Region 2: Midwest,CENS-R2,Kansas,20,"Sumner County, KS",20191,14,115798,Unreliable,Unreliable,7,23,0%
+,Census Region 2: Midwest,CENS-R2,Kansas,20,"Wyandotte County, KS",20209,93,823241,11,12,9,14,0%
+Total,Census Region 2: Midwest,CENS-R2,Kansas,20,,,1993,14556872,14,14,14,15,2%
+,Census Region 2: Midwest,CENS-R2,Minnesota,27,"Aitkin County, MN",27001,20,78902,25,33,19,54,0%
+,Census Region 2: Midwest,CENS-R2,Minnesota,27,"Anoka County, MN",27003,253,1752215,14,15,13,17,0%
+,Census Region 2: Midwest,CENS-R2,Minnesota,27,"Becker County, MN",27005,17,170012,Unreliable,Unreliable,7,19,0%
+,Census Region 2: Midwest,CENS-R2,Minnesota,27,"Beltrami County, MN",27007,39,232326,17,20,14,27,0%
+,Census Region 2: Midwest,CENS-R2,Minnesota,27,"Benton County, MN",27009,22,201073,11,11,7,17,0%
+,Census Region 2: Midwest,CENS-R2,Minnesota,27,"Blue Earth County, MN",27013,31,334281,9,10,7,15,0%
+,Census Region 2: Midwest,CENS-R2,Minnesota,27,"Carlton County, MN",27017,32,178513,18,19,13,27,0%
+,Census Region 2: Midwest,CENS-R2,Minnesota,27,"Carver County, MN",27019,43,509762,8,8,6,11,0%
+,Census Region 2: Midwest,CENS-R2,Minnesota,27,"Cass County, MN",27021,43,146352,29,37,27,51,0%
+,Census Region 2: Midwest,CENS-R2,Minnesota,27,"Chisago County, MN",27025,34,276850,12,11,8,16,0%
+,Census Region 2: Midwest,CENS-R2,Minnesota,27,"Clay County, MN",27027,44,316945,14,15,11,20,0%
+,Census Region 2: Midwest,CENS-R2,Minnesota,27,"Clearwater County, MN",27029,10,44136,Unreliable,Unreliable,12,50,0%
+,Census Region 2: Midwest,CENS-R2,Minnesota,27,"Crow Wing County, MN",27035,43,321736,13,14,10,19,0%
+,Census Region 2: Midwest,CENS-R2,Minnesota,27,"Dakota County, MN",27037,238,2108367,11,11,10,13,0%
+,Census Region 2: Midwest,CENS-R2,Minnesota,27,"Dodge County, MN",27039,12,103388,Unreliable,Unreliable,5,19,0%
+,Census Region 2: Midwest,CENS-R2,Minnesota,27,"Douglas County, MN",27041,18,188211,Unreliable,Unreliable,5,16,0%
+,Census Region 2: Midwest,CENS-R2,Minnesota,27,"Fillmore County, MN",27045,11,104942,Unreliable,Unreliable,5,18,0%
+,Census Region 2: Midwest,CENS-R2,Minnesota,27,"Freeborn County, MN",27047,10,152319,Unreliable,Unreliable,3,12,0%
+,Census Region 2: Midwest,CENS-R2,Minnesota,27,"Goodhue County, MN",27049,30,232158,13,15,10,22,0%
+,Census Region 2: Midwest,CENS-R2,Minnesota,27,"Hennepin County, MN",27053,1219,6232927,20,19,18,20,2%
+,Census Region 2: Midwest,CENS-R2,Minnesota,27,"Houston County, MN",27055,11,93425,Unreliable,Unreliable,5,20,0%
+,Census Region 2: Midwest,CENS-R2,Minnesota,27,"Hubbard County, MN",27057,13,105214,Unreliable,Unreliable,7,25,0%
+,Census Region 2: Midwest,CENS-R2,Minnesota,27,"Isanti County, MN",27059,33,197598,17,17,12,25,0%
+,Census Region 2: Midwest,CENS-R2,Minnesota,27,"Itasca County, MN",27061,35,226052,15,18,12,25,0%
+,Census Region 2: Midwest,CENS-R2,Minnesota,27,"Kanabec County, MN",27065,11,80235,Unreliable,Unreliable,5,21,0%
+,Census Region 2: Midwest,CENS-R2,Minnesota,27,"Kandiyohi County, MN",27067,31,213834,14,14,9,20,0%
+,Census Region 2: Midwest,CENS-R2,Minnesota,27,"Lyon County, MN",27083,10,128306,Unreliable,Unreliable,4,16,0%
+,Census Region 2: Midwest,CENS-R2,Minnesota,27,"McLeod County, MN",27085,12,179424,Unreliable,Unreliable,3,13,0%
+,Census Region 2: Midwest,CENS-R2,Minnesota,27,"Mahnomen County, MN",27087,16,27564,Unreliable,Unreliable,40,118,0%
+,Census Region 2: Midwest,CENS-R2,Minnesota,27,"Mille Lacs County, MN",27095,35,129942,27,29,20,41,0%
+,Census Region 2: Midwest,CENS-R2,Minnesota,27,"Morrison County, MN",27097,33,165215,20,21,14,30,0%
+,Census Region 2: Midwest,CENS-R2,Minnesota,27,"Mower County, MN",27099,30,197918,15,15,10,22,0%
+,Census Region 2: Midwest,CENS-R2,Minnesota,27,"Nobles County, MN",27105,14,109115,Unreliable,Unreliable,7,23,0%
+,Census Region 2: Midwest,CENS-R2,Minnesota,27,"Olmsted County, MN",27109,94,774038,12,12,10,15,0%
+,Census Region 2: Midwest,CENS-R2,Minnesota,27,"Otter Tail County, MN",27111,37,291704,13,15,10,21,0%
+,Census Region 2: Midwest,CENS-R2,Minnesota,27,"Pennington County, MN",27113,12,70989,Unreliable,Unreliable,9,31,0%
+,Census Region 2: Midwest,CENS-R2,Minnesota,27,"Pine County, MN",27115,18,146208,Unreliable,Unreliable,8,22,0%
+,Census Region 2: Midwest,CENS-R2,Minnesota,27,"Polk County, MN",27119,22,157705,14,14,9,22,0%
+,Census Region 2: Midwest,CENS-R2,Minnesota,27,"Ramsey County, MN",27123,517,2727287,19,19,17,21,1%
+,Census Region 2: Midwest,CENS-R2,Minnesota,27,"Redwood County, MN",27127,11,76425,Unreliable,Unreliable,8,30,0%
+,Census Region 2: Midwest,CENS-R2,Minnesota,27,"Rice County, MN",27131,35,330485,11,11,8,16,0%
+,Census Region 2: Midwest,CENS-R2,Minnesota,27,"St. Louis County, MN",27137,208,999235,21,22,19,25,0%
+,Census Region 2: Midwest,CENS-R2,Minnesota,27,"Scott County, MN",27139,68,727561,9,10,7,12,0%
+,Census Region 2: Midwest,CENS-R2,Minnesota,27,"Sherburne County, MN",27141,56,473077,12,12,9,15,0%
+,Census Region 2: Midwest,CENS-R2,Minnesota,27,"Stearns County, MN",27145,95,788513,12,13,10,16,0%
+,Census Region 2: Midwest,CENS-R2,Minnesota,27,"Steele County, MN",27147,18,183899,Unreliable,Unreliable,6,17,0%
+,Census Region 2: Midwest,CENS-R2,Minnesota,27,"Wabasha County, MN",27157,10,107392,Unreliable,Unreliable,5,19,0%
+,Census Region 2: Midwest,CENS-R2,Minnesota,27,"Waseca County, MN",27161,12,93990,Unreliable,Unreliable,6,22,0%
+,Census Region 2: Midwest,CENS-R2,Minnesota,27,"Washington County, MN",27163,151,1282703,12,12,10,14,0%
+,Census Region 2: Midwest,CENS-R2,Minnesota,27,"Winona County, MN",27169,31,254015,12,14,9,20,0%
+,Census Region 2: Midwest,CENS-R2,Minnesota,27,"Wright County, MN",27171,50,672873,7,7,6,10,0%
+Total,Census Region 2: Midwest,CENS-R2,Minnesota,27,,,4080,27836963,15,15,14,15,5%
+,Census Region 2: Midwest,CENS-R2,Missouri,29,"Adair County, MO",29001,19,126796,Unreliable,Unreliable,10,28,0%
+,Census Region 2: Midwest,CENS-R2,Missouri,29,"Andrew County, MO",29003,10,87520,Unreliable,Unreliable,6,25,0%
+,Census Region 2: Midwest,CENS-R2,Missouri,29,"Audrain County, MO",29007,11,128619,Unreliable,Unreliable,4,15,0%
+,Census Region 2: Midwest,CENS-R2,Missouri,29,"Barry County, MO",29009,20,178904,11,12,7,19,0%
+,Census Region 2: Midwest,CENS-R2,Missouri,29,"Bates County, MO",29013,23,81689,28,28,17,43,0%
+,Census Region 2: Midwest,CENS-R2,Missouri,29,"Benton County, MO",29015,20,95304,21,22,12,35,0%
+,Census Region 2: Midwest,CENS-R2,Missouri,29,"Boone County, MO",29019,136,890307,15,16,13,19,0%
+,Census Region 2: Midwest,CENS-R2,Missouri,29,"Buchanan County, MO",29021,68,443038,15,16,12,20,0%
+,Census Region 2: Midwest,CENS-R2,Missouri,29,"Butler County, MO",29023,51,213473,24,25,19,33,0%
+,Census Region 2: Midwest,CENS-R2,Missouri,29,"Callaway County, MO",29027,39,224576,17,17,12,24,0%
+,Census Region 2: Midwest,CENS-R2,Missouri,29,"Camden County, MO",29029,48,226486,21,27,19,36,0%
+,Census Region 2: Midwest,CENS-R2,Missouri,29,"Cape Girardeau County, MO",29031,71,393270,18,19,15,25,0%
+,Census Region 2: Midwest,CENS-R2,Missouri,29,"Cass County, MO",29037,85,518906,16,17,13,21,0%
+,Census Region 2: Midwest,CENS-R2,Missouri,29,"Christian County, MO",29043,62,428690,14,14,11,18,0%
+,Census Region 2: Midwest,CENS-R2,Missouri,29,"Clay County, MO",29047,197,1213909,16,16,14,18,0%
+,Census Region 2: Midwest,CENS-R2,Missouri,29,"Clinton County, MO",29049,18,102630,Unreliable,Unreliable,11,31,0%
+,Census Region 2: Midwest,CENS-R2,Missouri,29,"Cole County, MO",29051,55,383600,14,15,11,19,0%
+,Census Region 2: Midwest,CENS-R2,Missouri,29,"Crawford County, MO",29055,42,120807,35,39,27,53,0%
+,Census Region 2: Midwest,CENS-R2,Missouri,29,"Dallas County, MO",29059,12,83154,Unreliable,Unreliable,8,30,0%
+,Census Region 2: Midwest,CENS-R2,Missouri,29,"Dent County, MO",29065,23,77474,30,32,20,49,0%
+,Census Region 2: Midwest,CENS-R2,Missouri,29,"Dunklin County, MO",29069,29,150103,19,21,14,31,0%
+,Census Region 2: Midwest,CENS-R2,Missouri,29,"Franklin County, MO",29071,195,516231,38,41,35,47,0%
+,Census Region 2: Midwest,CENS-R2,Missouri,29,"Gasconade County, MO",29073,21,73803,28,37,23,57,0%
+,Census Region 2: Midwest,CENS-R2,Missouri,29,"Greene County, MO",29077,437,1451576,30,31,28,34,1%
+,Census Region 2: Midwest,CENS-R2,Missouri,29,"Henry County, MO",29083,15,108665,Unreliable,Unreliable,9,28,0%
+,Census Region 2: Midwest,CENS-R2,Missouri,29,"Hickory County, MO",29085,15,46998,Unreliable,Unreliable,16,56,0%
+,Census Region 2: Midwest,CENS-R2,Missouri,29,"Howell County, MO",29091,20,200623,10,11,7,17,0%
+,Census Region 2: Midwest,CENS-R2,Missouri,29,"Iron County, MO",29093,15,50675,Unreliable,Unreliable,19,58,0%
+,Census Region 2: Midwest,CENS-R2,Missouri,29,"Jackson County, MO",29095,720,3481637,21,20,19,22,1%
+,Census Region 2: Midwest,CENS-R2,Missouri,29,"Jasper County, MO",29097,77,599888,13,14,11,17,0%
+,Census Region 2: Midwest,CENS-R2,Missouri,29,"Jefferson County, MO",29099,493,1121588,44,46,42,50,1%
+,Census Region 2: Midwest,CENS-R2,Missouri,29,"Johnson County, MO",29101,20,269504,7,7,4,12,0%
+,Census Region 2: Midwest,CENS-R2,Missouri,29,"Laclede County, MO",29105,34,177842,19,19,13,27,0%
+,Census Region 2: Midwest,CENS-R2,Missouri,29,"Lafayette County, MO",29107,24,163266,15,16,10,24,0%
+,Census Region 2: Midwest,CENS-R2,Missouri,29,"Lawrence County, MO",29109,31,191709,16,17,12,25,0%
+,Census Region 2: Midwest,CENS-R2,Missouri,29,"Lincoln County, MO",29113,92,282845,33,33,26,40,0%
+,Census Region 2: Midwest,CENS-R2,Missouri,29,"Livingston County, MO",29117,18,75809,Unreliable,Unreliable,12,34,0%
+,Census Region 2: Midwest,CENS-R2,Missouri,29,"McDonald County, MO",29119,15,114006,Unreliable,Unreliable,7,23,0%
+,Census Region 2: Midwest,CENS-R2,Missouri,29,"Madison County, MO",29123,10,61370,Unreliable,Unreliable,8,32,0%
+,Census Region 2: Midwest,CENS-R2,Missouri,29,"Maries County, MO",29125,11,44154,Unreliable,Unreliable,15,55,0%
+,Census Region 2: Midwest,CENS-R2,Missouri,29,"Marion County, MO",29127,37,143530,26,26,18,37,0%
+,Census Region 2: Midwest,CENS-R2,Missouri,29,"Miller County, MO",29131,18,126502,Unreliable,Unreliable,10,26,0%
+,Census Region 2: Midwest,CENS-R2,Missouri,29,"Mississippi County, MO",29133,15,67937,Unreliable,Unreliable,12,37,0%
+,Census Region 2: Midwest,CENS-R2,Missouri,29,"Montgomery County, MO",29139,14,57846,Unreliable,Unreliable,16,50,0%
+,Census Region 2: Midwest,CENS-R2,Missouri,29,"Morgan County, MO",29141,10,101514,Unreliable,Unreliable,5,21,0%
+,Census Region 2: Midwest,CENS-R2,Missouri,29,"New Madrid County, MO",29143,22,88077,25,24,15,38,0%
+,Census Region 2: Midwest,CENS-R2,Missouri,29,"Newton County, MO",29145,47,292101,16,17,13,23,0%
+,Census Region 2: Midwest,CENS-R2,Missouri,29,"Perry County, MO",29157,19,95979,Unreliable,Unreliable,13,34,0%
+,Census Region 2: Midwest,CENS-R2,Missouri,29,"Pettis County, MO",29159,27,211907,13,13,8,18,0%
+,Census Region 2: Midwest,CENS-R2,Missouri,29,"Phelps County, MO",29161,70,223451,31,35,27,45,0%
+,Census Region 2: Midwest,CENS-R2,Missouri,29,"Pike County, MO",29163,19,92159,Unreliable,Unreliable,12,33,0%
+,Census Region 2: Midwest,CENS-R2,Missouri,29,"Platte County, MO",29165,65,502995,13,13,10,16,0%
+,Census Region 2: Midwest,CENS-R2,Missouri,29,"Polk County, MO",29167,36,158658,23,25,17,35,0%
+,Census Region 2: Midwest,CENS-R2,Missouri,29,"Pulaski County, MO",29169,81,262555,31,34,27,43,0%
+,Census Region 2: Midwest,CENS-R2,Missouri,29,"Randolph County, MO",29175,11,124549,Unreliable,Unreliable,4,16,0%
+,Census Region 2: Midwest,CENS-R2,Missouri,29,"Ray County, MO",29177,19,114320,Unreliable,Unreliable,10,28,0%
+,Census Region 2: Midwest,CENS-R2,Missouri,29,"Ripley County, MO",29181,11,67872,Unreliable,Unreliable,9,34,0%
+,Census Region 2: Midwest,CENS-R2,Missouri,29,"St. Charles County, MO",29183,478,1973216,24,25,23,28,1%
+,Census Region 2: Midwest,CENS-R2,Missouri,29,"Ste. Genevieve County, MO",29186,22,89574,25,28,17,43,0%
+,Census Region 2: Midwest,CENS-R2,Missouri,29,"St. Francois County, MO",29187,106,333759,32,32,26,38,0%
+,Census Region 2: Midwest,CENS-R2,Missouri,29,"St. Louis County, MO",29189,1477,4989819,30,32,30,34,2%
+,Census Region 2: Midwest,CENS-R2,Missouri,29,"Saline County, MO",29195,10,114554,Unreliable,Unreliable,4,16,0%
+,Census Region 2: Midwest,CENS-R2,Missouri,29,"Scott County, MO",29201,39,193032,20,23,16,32,0%
+,Census Region 2: Midwest,CENS-R2,Missouri,29,"Stoddard County, MO",29207,21,147050,14,16,10,25,0%
+,Census Region 2: Midwest,CENS-R2,Missouri,29,"Stone County, MO",29209,36,157390,23,28,19,40,0%
+,Census Region 2: Midwest,CENS-R2,Missouri,29,"Taney County, MO",29213,54,276462,20,22,16,29,0%
+,Census Region 2: Midwest,CENS-R2,Missouri,29,"Texas County, MO",29215,22,128169,17,18,11,28,0%
+,Census Region 2: Midwest,CENS-R2,Missouri,29,"Vernon County, MO",29217,18,103077,Unreliable,Unreliable,11,31,0%
+,Census Region 2: Midwest,CENS-R2,Missouri,29,"Warren County, MO",29219,52,172048,30,36,27,47,0%
+,Census Region 2: Midwest,CENS-R2,Missouri,29,"Washington County, MO",29221,36,124322,29,31,21,43,0%
+,Census Region 2: Midwest,CENS-R2,Missouri,29,"Wayne County, MO",29223,12,65835,Unreliable,Unreliable,9,34,0%
+,Census Region 2: Midwest,CENS-R2,Missouri,29,"Webster County, MO",29225,53,192955,27,29,22,39,0%
+,Census Region 2: Midwest,CENS-R2,Missouri,29,"Wright County, MO",29229,12,91552,Unreliable,Unreliable,8,30,0%
+,Census Region 2: Midwest,CENS-R2,Missouri,29,"St. Louis city, MO",29510,1005,1539129,65,62,58,66,1%
+Total,Census Region 2: Midwest,CENS-R2,Missouri,29,,,7449,30554084,24,25,25,26,9%
+,Census Region 2: Midwest,CENS-R2,Nebraska,31,"Adams County, NE",31001,14,157823,Unreliable,Unreliable,5,16,0%
+,Census Region 2: Midwest,CENS-R2,Nebraska,31,"Buffalo County, NE",31019,23,247252,9,11,7,17,0%
+,Census Region 2: Midwest,CENS-R2,Nebraska,31,"Cass County, NE",31025,12,129575,Unreliable,Unreliable,5,19,0%
+,Census Region 2: Midwest,CENS-R2,Nebraska,31,"Dodge County, NE",31053,13,183526,Unreliable,Unreliable,4,12,0%
+,Census Region 2: Midwest,CENS-R2,Nebraska,31,"Douglas County, NE",31055,332,2804886,12,12,11,13,0%
+,Census Region 2: Midwest,CENS-R2,Nebraska,31,"Hall County, NE",31079,18,307864,Unreliable,Unreliable,4,10,0%
+,Census Region 2: Midwest,CENS-R2,Nebraska,31,"Lancaster County, NE",31109,147,1566825,9,10,8,11,0%
+,Census Region 2: Midwest,CENS-R2,Nebraska,31,"Lincoln County, NE",31111,12,176585,Unreliable,Unreliable,4,13,0%
+,Census Region 2: Midwest,CENS-R2,Nebraska,31,"Madison County, NE",31119,17,175689,Unreliable,Unreliable,6,17,0%
+,Census Region 2: Midwest,CENS-R2,Nebraska,31,"Platte County, NE",31141,16,165716,Unreliable,Unreliable,6,17,0%
+,Census Region 2: Midwest,CENS-R2,Nebraska,31,"Sarpy County, NE",31153,82,907809,9,10,8,12,0%
+,Census Region 2: Midwest,CENS-R2,Nebraska,31,"Scotts Bluff County, NE",31157,23,180653,13,14,9,21,0%
+,Census Region 2: Midwest,CENS-R2,Nebraska,31,"York County, NE",31185,10,68857,Unreliable,Unreliable,6,24,0%
+Total,Census Region 2: Midwest,CENS-R2,Nebraska,31,,,889,9587058,9,10,9,10,1%
+,Census Region 2: Midwest,CENS-R2,North Dakota,38,"Benson County, ND",38005,10,34222,Unreliable,Unreliable,17,71,0%
+,Census Region 2: Midwest,CENS-R2,North Dakota,38,"Burleigh County, ND",38015,50,473407,11,11,8,15,0%
+,Census Region 2: Midwest,CENS-R2,North Dakota,38,"Cass County, ND",38017,112,887987,13,13,10,15,0%
+,Census Region 2: Midwest,CENS-R2,North Dakota,38,"Grand Forks County, ND",38035,43,353015,12,13,9,18,0%
+,Census Region 2: Midwest,CENS-R2,North Dakota,38,"McKenzie County, ND",38053,11,66827,Unreliable,Unreliable,7,26,0%
+,Census Region 2: Midwest,CENS-R2,North Dakota,38,"Morton County, ND",38059,18,154374,Unreliable,Unreliable,7,20,0%
+,Census Region 2: Midwest,CENS-R2,North Dakota,38,"Mountrail County, ND",38061,13,51601,Unreliable,Unreliable,14,48,0%
+,Census Region 2: Midwest,CENS-R2,North Dakota,38,"Rolette County, ND",38079,14,72316,Unreliable,Unreliable,11,34,0%
+,Census Region 2: Midwest,CENS-R2,North Dakota,38,"Sioux County, ND",38085,11,21803,Unreliable,Unreliable,28,101,0%
+,Census Region 2: Midwest,CENS-R2,North Dakota,38,"Stark County, ND",38089,25,156048,16,17,11,25,0%
+,Census Region 2: Midwest,CENS-R2,North Dakota,38,"Stutsman County, ND",38093,10,104939,Unreliable,Unreliable,5,20,0%
+,Census Region 2: Midwest,CENS-R2,North Dakota,38,"Ward County, ND",38101,35,345816,10,10,7,14,0%
+,Census Region 2: Midwest,CENS-R2,North Dakota,38,"Williams County, ND",38105,34,175919,19,20,13,28,0%
+Total,Census Region 2: Midwest,CENS-R2,North Dakota,38,,,465,3792411,12,13,12,14,1%
+,Census Region 2: Midwest,CENS-R2,South Dakota,46,"Beadle County, SD",46005,15,91966,Unreliable,Unreliable,11,33,0%
+,Census Region 2: Midwest,CENS-R2,South Dakota,46,"Brookings County, SD",46011,16,172596,Unreliable,Unreliable,6,17,0%
+,Census Region 2: Midwest,CENS-R2,South Dakota,46,"Brown County, SD",46013,16,195246,Unreliable,Unreliable,5,15,0%
+,Census Region 2: Midwest,CENS-R2,South Dakota,46,"Dewey County, SD",46041,10,29058,Unreliable,Unreliable,18,69,0%
+,Census Region 2: Midwest,CENS-R2,South Dakota,46,"Lawrence County, SD",46081,12,127122,Unreliable,Unreliable,5,17,0%
+,Census Region 2: Midwest,CENS-R2,South Dakota,46,"Lincoln County, SD",46083,14,283917,Unreliable,Unreliable,3,9,0%
+,Census Region 2: Midwest,CENS-R2,South Dakota,46,"Meade County, SD",46093,14,139323,Unreliable,Unreliable,5,16,0%
+,Census Region 2: Midwest,CENS-R2,South Dakota,46,"Minnehaha County, SD",46099,127,947141,13,13,11,16,0%
+,Census Region 2: Midwest,CENS-R2,South Dakota,46,"Pennington County, SD",46103,65,553719,12,12,9,16,0%
+,Census Region 2: Midwest,CENS-R2,South Dakota,46,"Shannon County, SD",46113,14,71628,Unreliable,Unreliable,12,40,0%
+,Census Region 2: Midwest,CENS-R2,South Dakota,46,"Yankton County, SD",46135,10,113663,Unreliable,Unreliable,4,18,0%
+Total,Census Region 2: Midwest,CENS-R2,South Dakota,46,,,446,4360483,10,11,10,12,1%
+Total,Census Region 2: Midwest,CENS-R2,,,,,80152,340665931,24,24,24,24,100%
+Total,,,,,,,80152,340665931,24,24,24,24,100%
+---,,,,,,,,,,,,,
+"Dataset: Underlying Cause of Death, 1999-2020",,,,,,,,,,,,,
+Query Parameters:,,,,,,,,,,,,,
+Census Regions: Census Region 2: Midwest (CENS-R2),,,,,,,,,,,,,
+Injury Intent: Unintentional; Suicide; Homicide; Undetermined,,,,,,,,,,,,,
+Injury Mechanism & All Other Leading Causes: Poisoning,,,,,,,,,,,,,
+Year/Month: 2015; 2016; 2017; 2018; 2019,,,,,,,,,,,,,
+Group By: Census Region; State; County,,,,,,,,,,,,,
+Show Totals: True,,,,,,,,,,,,,
+Show Zero Values: False,,,,,,,,,,,,,
+Show Suppressed: False,,,,,,,,,,,,,
+Standard Population: 2000 U.S. Std. Population,,,,,,,,,,,,,
+"Calculate Rates Per: 100,000",,,,,,,,,,,,,
+Rate Options: Default intercensal populations for years 2001-2009 (except Infant Age Groups),,,,,,,,,,,,,
+---,,,,,,,,,,,,,
+Help: See http://wonder.cdc.gov/wonder/help/ucd.html for more information.,,,,,,,,,,,,,
+---,,,,,,,,,,,,,
+"Query Date: Dec 9, 2026 3:12:31 PM",,,,,,,,,,,,,
+---,,,,,,,,,,,,,
+"Suggested Citation: Centers for Disease Control and Prevention, National Center for Health Statistics. National Vital Statistics",,,,,,,,,,,,,
+"System, Mortality 1999-2020 on CDC WONDER Online Database, released in 2021. Data are from the Multiple Cause of Death Files,",,,,,,,,,,,,,
+"1999-2020, as compiled from data provided by the 57 vital statistics jurisdictions through the Vital Statistics Cooperative",,,,,,,,,,,,,
+"Program. Accessed at http://wonder.cdc.gov/ucd-icd10.html on Dec 9, 2026 3:12:31 PM",,,,,,,,,,,,,
+---,,,,,,,,,,,,,
+Messages:,,,,,,,,,,,,,
+"1. Rows with zero Deaths are hidden, but the Population values in those rows are included in the totals. Use Quick Options above",,,,,,,,,,,,,
+to show zero rows.,,,,,,,,,,,,,
+"2. Rows with suppressed Deaths are hidden, but the Deaths and Population values in those rows are included in the totals. Use",,,,,,,,,,,,,
+Quick Options above to show suppressed rows.,,,,,,,,,,,,,
+---,,,,,,,,,,,,,
+Caveats:,,,,,,,,,,,,,
+1. Deaths and population estimates are reported separately for St. Louis City (FIPS code 29510) and county (FIPS code 29189).,,,,,,,,,,,,,
+2. Data are Suppressed when the data meet the criteria for confidentiality constraints. More information:,,,,,,,,,,,,,
+http://wonder.cdc.gov/wonder/help/ucd.html#Assurance of Confidentiality.,,,,,,,,,,,,,
+3. Death rates are flagged as Unreliable when the rate is calculated with a numerator of 20 or less. More information:,,,,,,,,,,,,,
+http://wonder.cdc.gov/wonder/help/ucd.html#Unreliable.,,,,,,,,,,,,,
+4. The populations used to calculate standard age-adjusted rates are documented here: More information:,,,,,,,,,,,,,
+http://wonder.cdc.gov/wonder/help/ucd.html#2000 Standard Population.,,,,,,,,,,,,,
+5. The method used to calculate age-adjusted rates is documented here: More information:,,,,,,,,,,,,,
+http://wonder.cdc.gov/wonder/help/ucd.html#Age-Adjusted Rates.,,,,,,,,,,,,,
+"6. Deaths for persons of unknown age are included in counts and crude rates, but are not included in age-adjusted rates.",,,,,,,,,,,,,
+7. The method used to calculate 95% confidence intervals is documented here: More information:,,,,,,,,,,,,,
+http://wonder.cdc.gov/wonder/help/ucd.html#Confidence-Intervals.,,,,,,,,,,,,,
+"8. The population figures for year 2020 are bridged-race estimates of the July 1 resident population, from the Vintage 2020",,,,,,,,,,,,,
+"postcensal series released by NCHS on September 22, 2021. The population figures for year 2019 are bridged-race estimates of the",,,,,,,,,,,,,
+"July 1 resident population, from the Vintage 2019 postcensal series released by NCHS on July 9, 2020. The population figures for",,,,,,,,,,,,,
+"year 2018 are bridged-race estimates of the July 1 resident population, from the Vintage 2018 postcensal series released by NCHS",,,,,,,,,,,,,
+"on June 25, 2019. The population figures for year 2017 are bridged-race estimates of the July 1 resident population, from the",,,,,,,,,,,,,
+"Vintage 2017 postcensal series released by NCHS on June 27, 2018. The population figures for year 2016 are bridged-race",,,,,,,,,,,,,
+"estimates of the July 1 resident population, from the Vintage 2016 postcensal series released by NCHS on June 26, 2017. The",,,,,,,,,,,,,
+"population figures for year 2015 are bridged-race estimates of the July 1 resident population, from the Vintage 2015 postcensal",,,,,,,,,,,,,
+"series released by NCHS on June 28, 2016. The population figures for year 2014 are bridged-race estimates of the July 1 resident",,,,,,,,,,,,,
+"population, from the Vintage 2014 postcensal series released by NCHS on June 30, 2015. The population figures for year 2013 are",,,,,,,,,,,,,
+"bridged-race estimates of the July 1 resident population, from the Vintage 2013 postcensal series released by NCHS on June 26,",,,,,,,,,,,,,
+"2014. The population figures for year 2012 are bridged-race estimates of the July 1 resident population, from the Vintage 2012",,,,,,,,,,,,,
+"postcensal series released by NCHS on June 13, 2013. The population figures for year 2011 are bridged-race estimates of the July",,,,,,,,,,,,,
+"1 resident population, from the Vintage 2011 postcensal series released by NCHS on July 18, 2012. Population figures for 2010",,,,,,,,,,,,,
+are April 1 Census counts. The population figures for years 2001 - 2009 are bridged-race estimates of the July 1 resident,,,,,,,,,,,,,
+"population, from the revised intercensal county-level 2000 - 2009 series released by NCHS on October 26, 2012. Population",,,,,,,,,,,,,
+figures for 2000 are April 1 Census counts. Population figures for 1999 are from the 1990-1999 intercensal series of July 1,,,,,,,,,,,,,
+estimates. Population figures for the infant age groups are the number of live births. <br/><b>Note:</b> Rates and population,,,,,,,,,,,,,
+"figures for years 2001 - 2009 differ slightly from previously published reports, due to use of the population estimates which",,,,,,,,,,,,,
+were available at the time of release.,,,,,,,,,,,,,
+9. The population figures used in the calculation of death rates for the age group 'under 1 year' are the estimates of the,,,,,,,,,,,,,
+resident population that is under one year of age. More information: http://wonder.cdc.gov/wonder/help/ucd.html#Age Group.,,,,,,,,,,,,,

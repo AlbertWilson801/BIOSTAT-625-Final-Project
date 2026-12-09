@@ -1,0 +1,711 @@
+Notes,Census Region,Census Region Code,State,State Code,County,County Code,Deaths,Population,Crude Rate,Crude Rate Lower 95% Confidence Interval,Crude Rate Upper 95% Confidence Interval
+,Census Region 2: Midwest,CENS-R2,Illinois,17,"Adams County, IL",17001,60,323012,18.6,14.2,23.9
+,Census Region 2: Midwest,CENS-R2,Illinois,17,"Bond County, IL",17005,18,82450,21.8,12.9,34.5
+,Census Region 2: Midwest,CENS-R2,Illinois,17,"Boone County, IL",17007,44,265605,16.6,12,22.2
+,Census Region 2: Midwest,CENS-R2,Illinois,17,"Bureau County, IL",17011,28,163229,17.2,11.4,24.8
+,Census Region 2: Midwest,CENS-R2,Illinois,17,"Cass County, IL",17017,10,62664,16,7.7,29.3
+,Census Region 2: Midwest,CENS-R2,Illinois,17,"Champaign County, IL",17019,255,1039695,24.5,21.5,27.5
+,Census Region 2: Midwest,CENS-R2,Illinois,17,"Christian County, IL",17021,28,165648,16.9,11.2,24.4
+,Census Region 2: Midwest,CENS-R2,Illinois,17,"Clark County, IL",17023,15,75961,19.7,11.1,32.6
+,Census Region 2: Midwest,CENS-R2,Illinois,17,"Clay County, IL",17025,14,65089,21.5,11.8,36.1
+,Census Region 2: Midwest,CENS-R2,Illinois,17,"Clinton County, IL",17027,20,184972,10.8,6.6,16.7
+,Census Region 2: Midwest,CENS-R2,Illinois,17,"Coles County, IL",17029,39,235965,16.5,11.8,22.6
+,Census Region 2: Midwest,CENS-R2,Illinois,17,"Cook County, IL",17031,9555,25660411,37.2,36.5,38
+,Census Region 2: Midwest,CENS-R2,Illinois,17,"Crawford County, IL",17033,15,92395,16.2,9.1,26.8
+,Census Region 2: Midwest,CENS-R2,Illinois,17,"DeKalb County, IL",17037,96,506760,18.9,15.3,23.1
+,Census Region 2: Midwest,CENS-R2,Illinois,17,"De Witt County, IL",17039,13,76703,16.9,9,29
+,Census Region 2: Midwest,CENS-R2,Illinois,17,"Douglas County, IL",17041,11,98440,11.2,5.6,20
+,Census Region 2: Midwest,CENS-R2,Illinois,17,"DuPage County, IL",17043,708,4621622,15.3,14.2,16.4
+,Census Region 2: Midwest,CENS-R2,Illinois,17,"Edgar County, IL",17045,21,82543,25.4,15.7,38.9
+,Census Region 2: Midwest,CENS-R2,Illinois,17,"Effingham County, IL",17049,22,171753,12.8,8,19.4
+,Census Region 2: Midwest,CENS-R2,Illinois,17,"Fayette County, IL",17051,18,106274,16.9,10,26.8
+,Census Region 2: Midwest,CENS-R2,Illinois,17,"Ford County, IL",17053,11,66410,16.6,8.3,29.6
+,Census Region 2: Midwest,CENS-R2,Illinois,17,"Franklin County, IL",17055,43,186915,23,16.6,31
+,Census Region 2: Midwest,CENS-R2,Illinois,17,"Fulton County, IL",17057,20,164959,12.1,7.4,18.7
+,Census Region 2: Midwest,CENS-R2,Illinois,17,"Greene County, IL",17061,17,59156,28.7,16.7,46
+,Census Region 2: Midwest,CENS-R2,Illinois,17,"Grundy County, IL",17063,74,264436,28,22,35.1
+,Census Region 2: Midwest,CENS-R2,Illinois,17,"Henry County, IL",17073,39,242362,16.1,11.4,22
+,Census Region 2: Midwest,CENS-R2,Illinois,17,"Iroquois County, IL",17075,34,132214,25.7,17.8,35.9
+,Census Region 2: Midwest,CENS-R2,Illinois,17,"Jackson County, IL",17077,60,267197,22.5,17.1,28.9
+,Census Region 2: Midwest,CENS-R2,Illinois,17,"Jefferson County, IL",17081,59,182939,32.3,24.6,41.6
+,Census Region 2: Midwest,CENS-R2,Illinois,17,"Jersey County, IL",17083,24,106436,22.5,14.4,33.6
+,Census Region 2: Midwest,CENS-R2,Illinois,17,"Kane County, IL",17089,465,2596759,17.9,16.3,19.5
+,Census Region 2: Midwest,CENS-R2,Illinois,17,"Kankakee County, IL",17091,194,533619,36.4,31.2,41.5
+,Census Region 2: Midwest,CENS-R2,Illinois,17,"Kendall County, IL",17093,92,685906,13.4,10.8,16.4
+,Census Region 2: Midwest,CENS-R2,Illinois,17,"Knox County, IL",17095,48,244088,19.7,14.5,26.1
+,Census Region 2: Midwest,CENS-R2,Illinois,17,"Lake County, IL",17097,720,3541346,20.3,18.8,21.8
+,Census Region 2: Midwest,CENS-R2,Illinois,17,"LaSalle County, IL",17099,151,541313,27.9,23.4,32.3
+,Census Region 2: Midwest,CENS-R2,Illinois,17,"Lawrence County, IL",17101,11,75147,14.6,7.3,26.2
+,Census Region 2: Midwest,CENS-R2,Illinois,17,"Lee County, IL",17103,31,168742,18.4,12.5,26.1
+,Census Region 2: Midwest,CENS-R2,Illinois,17,"Livingston County, IL",17105,58,177294,32.7,24.8,42.3
+,Census Region 2: Midwest,CENS-R2,Illinois,17,"Logan County, IL",17107,27,139074,19.4,12.8,28.2
+,Census Region 2: Midwest,CENS-R2,Illinois,17,"McDonough County, IL",17109,11,136485,8.1,4,14.4
+,Census Region 2: Midwest,CENS-R2,Illinois,17,"McHenry County, IL",17111,294,1557516,18.9,16.7,21
+,Census Region 2: Midwest,CENS-R2,Illinois,17,"McLean County, IL",17113,140,855796,16.4,13.6,19.1
+,Census Region 2: Midwest,CENS-R2,Illinois,17,"Macon County, IL",17115,136,508258,26.8,22.3,31.3
+,Census Region 2: Midwest,CENS-R2,Illinois,17,"Macoupin County, IL",17117,52,221131,23.5,17.6,30.8
+,Census Region 2: Midwest,CENS-R2,Illinois,17,"Madison County, IL",17119,478,1316758,36.3,33,39.6
+,Census Region 2: Midwest,CENS-R2,Illinois,17,"Marion County, IL",17121,62,184459,33.6,25.8,43.1
+,Census Region 2: Midwest,CENS-R2,Illinois,17,"Marshall County, IL",17123,16,57885,27.6,15.8,44.9
+,Census Region 2: Midwest,CENS-R2,Illinois,17,"Mason County, IL",17125,11,63868,17.2,8.6,30.8
+,Census Region 2: Midwest,CENS-R2,Illinois,17,"Massac County, IL",17127,17,68780,24.7,14.4,39.6
+,Census Region 2: Midwest,CENS-R2,Illinois,17,"Menard County, IL",17129,12,60270,19.9,10.3,34.8
+,Census Region 2: Midwest,CENS-R2,Illinois,17,"Mercer County, IL",17131,15,77090,19.5,10.9,32.1
+,Census Region 2: Midwest,CENS-R2,Illinois,17,"Monroe County, IL",17133,29,174630,16.6,11.1,23.8
+,Census Region 2: Midwest,CENS-R2,Illinois,17,"Montgomery County, IL",17135,44,139427,31.6,22.9,42.4
+,Census Region 2: Midwest,CENS-R2,Illinois,17,"Morgan County, IL",17137,36,162973,22.1,15.5,30.6
+,Census Region 2: Midwest,CENS-R2,Illinois,17,"Moultrie County, IL",17139,11,71887,15.3,7.6,27.4
+,Census Region 2: Midwest,CENS-R2,Illinois,17,"Ogle County, IL",17141,38,255716,14.9,10.5,20.4
+,Census Region 2: Midwest,CENS-R2,Illinois,17,"Peoria County, IL",17143,252,892610,28.2,24.7,31.7
+,Census Region 2: Midwest,CENS-R2,Illinois,17,"Perry County, IL",17145,24,103012,23.3,14.9,34.7
+,Census Region 2: Midwest,CENS-R2,Illinois,17,"Piatt County, IL",17147,13,83173,15.6,8.3,26.7
+,Census Region 2: Midwest,CENS-R2,Illinois,17,"Randolph County, IL",17157,31,151279,20.5,13.9,29.1
+,Census Region 2: Midwest,CENS-R2,Illinois,17,"Richland County, IL",17159,11,77588,14.2,7.1,25.4
+,Census Region 2: Midwest,CENS-R2,Illinois,17,"Rock Island County, IL",17161,120,709310,16.9,13.9,19.9
+,Census Region 2: Midwest,CENS-R2,Illinois,17,"St. Clair County, IL",17163,449,1267680,35.4,32.1,38.7
+,Census Region 2: Midwest,CENS-R2,Illinois,17,"Saline County, IL",17165,34,115288,29.5,20.4,41.2
+,Census Region 2: Midwest,CENS-R2,Illinois,17,"Sangamon County, IL",17167,349,970986,35.9,32.2,39.7
+,Census Region 2: Midwest,CENS-R2,Illinois,17,"Shelby County, IL",17173,18,103959,17.3,10.3,27.4
+,Census Region 2: Midwest,CENS-R2,Illinois,17,"Stephenson County, IL",17177,50,217672,23,17,30.3
+,Census Region 2: Midwest,CENS-R2,Illinois,17,"Tazewell County, IL",17179,156,650463,24,20.2,27.7
+,Census Region 2: Midwest,CENS-R2,Illinois,17,"Union County, IL",17181,21,83741,25.1,15.5,38.3
+,Census Region 2: Midwest,CENS-R2,Illinois,17,"Vermilion County, IL",17183,152,363045,41.9,35.2,48.5
+,Census Region 2: Midwest,CENS-R2,Illinois,17,"Warren County, IL",17187,11,81983,13.4,6.7,24
+,Census Region 2: Midwest,CENS-R2,Illinois,17,"Washington County, IL",17189,17,68133,25,14.5,39.9
+,Census Region 2: Midwest,CENS-R2,Illinois,17,"Wayne County, IL",17191,11,79555,13.8,6.9,24.7
+,Census Region 2: Midwest,CENS-R2,Illinois,17,"Whiteside County, IL",17195,47,273774,17.2,12.6,22.8
+,Census Region 2: Midwest,CENS-R2,Illinois,17,"Will County, IL",17197,745,3492046,21.3,19.8,22.9
+,Census Region 2: Midwest,CENS-R2,Illinois,17,"Williamson County, IL",17199,72,333759,21.6,16.9,27.2
+,Census Region 2: Midwest,CENS-R2,Illinois,17,"Winnebago County, IL",17201,696,1411314,49.3,45.7,53
+,Census Region 2: Midwest,CENS-R2,Illinois,17,"Woodford County, IL",17203,18,191019,9.4,5.6,14.9
+,Census Region 2: Midwest,CENS-R2,Indiana,18,"Adams County, IN",18001,26,180740,14.4,9.4,21.1
+,Census Region 2: Midwest,CENS-R2,Indiana,18,"Allen County, IN",18003,593,1956084,30.3,27.9,32.8
+,Census Region 2: Midwest,CENS-R2,Indiana,18,"Bartholomew County, IN",18005,153,419206,36.5,30.7,42.3
+,Census Region 2: Midwest,CENS-R2,Indiana,18,"Blackford County, IN",18009,27,59501,45.4,29.9,66
+,Census Region 2: Midwest,CENS-R2,Indiana,18,"Boone County, IN",18011,91,371456,24.5,19.7,30.1
+,Census Region 2: Midwest,CENS-R2,Indiana,18,"Brown County, IN",18013,31,77537,40,27.2,56.7
+,Census Region 2: Midwest,CENS-R2,Indiana,18,"Carroll County, IN",18015,19,102499,18.5,11.2,28.9
+,Census Region 2: Midwest,CENS-R2,Indiana,18,"Cass County, IN",18017,45,187716,24,17.5,32.1
+,Census Region 2: Midwest,CENS-R2,Indiana,18,"Clark County, IN",18019,322,619187,52,46.3,57.7
+,Census Region 2: Midwest,CENS-R2,Indiana,18,"Clay County, IN",18021,21,131919,15.9,9.9,24.3
+,Census Region 2: Midwest,CENS-R2,Indiana,18,"Clinton County, IN",18023,60,163739,36.6,28,47.2
+,Census Region 2: Midwest,CENS-R2,Indiana,18,"Crawford County, IN",18025,24,52640,45.6,29.2,67.8
+,Census Region 2: Midwest,CENS-R2,Indiana,18,"Daviess County, IN",18027,18,168073,10.7,6.3,16.9
+,Census Region 2: Midwest,CENS-R2,Indiana,18,"Dearborn County, IN",18029,79,254428,31.1,24.6,38.7
+,Census Region 2: Midwest,CENS-R2,Indiana,18,"Decatur County, IN",18031,43,132140,32.5,23.6,43.8
+,Census Region 2: Midwest,CENS-R2,Indiana,18,"De Kalb County, IN",18033,39,219262,17.8,12.6,24.3
+,Census Region 2: Midwest,CENS-R2,Indiana,18,"Delaware County, IN",18035,340,562628,60.4,54,66.9
+,Census Region 2: Midwest,CENS-R2,Indiana,18,"Dubois County, IN",18037,21,216898,9.7,6,14.8
+,Census Region 2: Midwest,CENS-R2,Indiana,18,"Elkhart County, IN",18039,185,1033817,17.9,15.3,20.5
+,Census Region 2: Midwest,CENS-R2,Indiana,18,"Fayette County, IN",18041,79,116298,67.9,53.8,84.7
+,Census Region 2: Midwest,CENS-R2,Indiana,18,"Floyd County, IN",18043,194,402844,48.2,41.4,54.9
+,Census Region 2: Midwest,CENS-R2,Indiana,18,"Fountain County, IN",18045,22,83076,26.5,16.6,40.1
+,Census Region 2: Midwest,CENS-R2,Indiana,18,"Franklin County, IN",18047,34,114863,29.6,20.5,41.4
+,Census Region 2: Midwest,CENS-R2,Indiana,18,"Fulton County, IN",18049,25,101093,24.7,16,36.5
+,Census Region 2: Midwest,CENS-R2,Indiana,18,"Gibson County, IN",18051,20,165684,12.1,7.4,18.6
+,Census Region 2: Midwest,CENS-R2,Indiana,18,"Grant County, IN",18053,196,330168,59.4,51.1,67.7
+,Census Region 2: Midwest,CENS-R2,Indiana,18,"Greene County, IN",18055,32,156410,20.5,14,28.9
+,Census Region 2: Midwest,CENS-R2,Indiana,18,"Hamilton County, IN",18057,260,1817158,14.3,12.6,16
+,Census Region 2: Midwest,CENS-R2,Indiana,18,"Hancock County, IN",18059,116,419388,27.7,22.6,32.7
+,Census Region 2: Midwest,CENS-R2,Indiana,18,"Harrison County, IN",18061,85,200278,42.4,33.9,52.5
+,Census Region 2: Midwest,CENS-R2,Indiana,18,"Hendricks County, IN",18063,201,912156,22,19,25.1
+,Census Region 2: Midwest,CENS-R2,Indiana,18,"Henry County, IN",18065,72,243893,29.5,23.1,37.2
+,Census Region 2: Midwest,CENS-R2,Indiana,18,"Howard County, IN",18067,205,417906,49.1,42.3,55.8
+,Census Region 2: Midwest,CENS-R2,Indiana,18,"Huntington County, IN",18069,58,183671,31.6,24,40.8
+,Census Region 2: Midwest,CENS-R2,Indiana,18,"Jackson County, IN",18071,93,230469,40.4,32.6,49.4
+,Census Region 2: Midwest,CENS-R2,Indiana,18,"Jasper County, IN",18073,46,166734,27.6,20.2,36.8
+,Census Region 2: Midwest,CENS-R2,Indiana,18,"Jay County, IN",18075,41,101058,40.6,29.1,55
+,Census Region 2: Midwest,CENS-R2,Indiana,18,"Jefferson County, IN",18077,59,164174,35.9,27.4,46.4
+,Census Region 2: Midwest,CENS-R2,Indiana,18,"Jennings County, IN",18079,66,137716,47.9,37.1,61
+,Census Region 2: Midwest,CENS-R2,Indiana,18,"Johnson County, IN",18081,279,829120,33.7,29.7,37.6
+,Census Region 2: Midwest,CENS-R2,Indiana,18,"Knox County, IN",18083,25,180209,13.9,9,20.5
+,Census Region 2: Midwest,CENS-R2,Indiana,18,"Kosciusko County, IN",18085,91,400953,22.7,18.3,27.9
+,Census Region 2: Midwest,CENS-R2,Indiana,18,"Lagrange County, IN",18087,22,203538,10.8,6.8,16.4
+,Census Region 2: Midwest,CENS-R2,Indiana,18,"Lake County, IN",18089,940,2489336,37.8,35.3,40.2
+,Census Region 2: Midwest,CENS-R2,Indiana,18,"La Porte County, IN",18091,241,556782,43.3,37.8,48.7
+,Census Region 2: Midwest,CENS-R2,Indiana,18,"Lawrence County, IN",18093,82,226064,36.3,28.8,45
+,Census Region 2: Midwest,CENS-R2,Indiana,18,"Madison County, IN",18095,315,658933,47.8,42.5,53.1
+,Census Region 2: Midwest,CENS-R2,Indiana,18,"Marion County, IN",18097,3140,4856839,64.7,62.4,66.9
+,Census Region 2: Midwest,CENS-R2,Indiana,18,"Marshall County, IN",18099,66,231377,28.5,22.1,36.3
+,Census Region 2: Midwest,CENS-R2,Indiana,18,"Miami County, IN",18103,59,178098,33.1,25.2,42.7
+,Census Region 2: Midwest,CENS-R2,Indiana,18,"Monroe County, IN",18105,273,707883,38.6,34,43.1
+,Census Region 2: Midwest,CENS-R2,Indiana,18,"Montgomery County, IN",18107,63,191907,32.8,25.2,42
+,Census Region 2: Midwest,CENS-R2,Indiana,18,"Morgan County, IN",18109,124,362201,34.2,28.2,40.3
+,Census Region 2: Midwest,CENS-R2,Indiana,18,"Newton County, IN",18111,28,69629,40.2,26.7,58.1
+,Census Region 2: Midwest,CENS-R2,Indiana,18,"Noble County, IN",18113,52,237667,21.9,16.3,28.7
+,Census Region 2: Midwest,CENS-R2,Indiana,18,"Orange County, IN",18117,22,98566,22.3,14,33.8
+,Census Region 2: Midwest,CENS-R2,Indiana,18,"Owen County, IN",18119,34,107144,31.7,22,44.3
+,Census Region 2: Midwest,CENS-R2,Indiana,18,"Parke County, IN",18121,14,82639,16.9,9.3,28.4
+,Census Region 2: Midwest,CENS-R2,Indiana,18,"Perry County, IN",18123,12,96182,12.5,6.4,21.8
+,Census Region 2: Midwest,CENS-R2,Indiana,18,"Porter County, IN",18127,231,871209,26.5,23.1,29.9
+,Census Region 2: Midwest,CENS-R2,Indiana,18,"Posey County, IN",18129,19,125561,15.1,9.1,23.6
+,Census Region 2: Midwest,CENS-R2,Indiana,18,"Pulaski County, IN",18131,31,62018,50,34,71
+,Census Region 2: Midwest,CENS-R2,Indiana,18,"Putnam County, IN",18133,43,187120,23,16.6,31
+,Census Region 2: Midwest,CENS-R2,Indiana,18,"Randolph County, IN",18135,66,121568,54.3,42,69.1
+,Census Region 2: Midwest,CENS-R2,Indiana,18,"Ripley County, IN",18137,36,145057,24.8,17.4,34.4
+,Census Region 2: Midwest,CENS-R2,Indiana,18,"Rush County, IN",18139,18,83600,21.5,12.8,34
+,Census Region 2: Midwest,CENS-R2,Indiana,18,"St. Joseph County, IN",18141,461,1362522,33.8,30.7,36.9
+,Census Region 2: Midwest,CENS-R2,Indiana,18,"Scott County, IN",18143,88,122139,72,57.8,88.8
+,Census Region 2: Midwest,CENS-R2,Indiana,18,"Shelby County, IN",18145,87,225786,38.5,30.9,47.5
+,Census Region 2: Midwest,CENS-R2,Indiana,18,"Spencer County, IN",18147,16,100092,16,9.1,26
+,Census Region 2: Midwest,CENS-R2,Indiana,18,"Starke County, IN",18149,63,116348,54.1,41.6,69.3
+,Census Region 2: Midwest,CENS-R2,Indiana,18,"Steuben County, IN",18151,24,173967,13.8,8.8,20.5
+,Census Region 2: Midwest,CENS-R2,Indiana,18,"Sullivan County, IN",18153,19,103531,18.4,11,28.7
+,Census Region 2: Midwest,CENS-R2,Indiana,18,"Switzerland County, IN",18155,15,50527,29.7,16.6,49
+,Census Region 2: Midwest,CENS-R2,Indiana,18,"Tippecanoe County, IN",18157,237,952350,24.9,21.7,28.1
+,Census Region 2: Midwest,CENS-R2,Indiana,18,"Tipton County, IN",18159,11,76540,14.4,7.2,25.7
+,Census Region 2: Midwest,CENS-R2,Indiana,18,"Union County, IN",18161,13,34975,37.2,19.8,63.6
+,Census Region 2: Midwest,CENS-R2,Indiana,18,"Vanderburgh County, IN",18163,309,902375,34.2,30.4,38.1
+,Census Region 2: Midwest,CENS-R2,Indiana,18,"Vermillion County, IN",18165,18,77054,23.4,13.8,36.9
+,Census Region 2: Midwest,CENS-R2,Indiana,18,"Vigo County, IN",18167,149,530927,28.1,23.6,32.6
+,Census Region 2: Midwest,CENS-R2,Indiana,18,"Wabash County, IN",18169,42,153875,27.3,19.7,36.9
+,Census Region 2: Midwest,CENS-R2,Indiana,18,"Warrick County, IN",18173,63,325174,19.4,14.9,24.8
+,Census Region 2: Midwest,CENS-R2,Indiana,18,"Washington County, IN",18175,51,141089,36.1,26.9,47.5
+,Census Region 2: Midwest,CENS-R2,Indiana,18,"Wayne County, IN",18177,231,331044,69.8,60.8,78.8
+,Census Region 2: Midwest,CENS-R2,Indiana,18,"Wells County, IN",18179,28,142027,19.7,13.1,28.5
+,Census Region 2: Midwest,CENS-R2,Indiana,18,"White County, IN",18181,34,123164,27.6,19.1,38.6
+,Census Region 2: Midwest,CENS-R2,Indiana,18,"Whitley County, IN",18183,34,173062,19.6,13.6,27.5
+,Census Region 2: Midwest,CENS-R2,Michigan,26,"Allegan County, MI",26005,83,605455,13.7,10.9,17
+,Census Region 2: Midwest,CENS-R2,Michigan,26,"Alpena County, MI",26007,18,143785,12.5,7.4,19.8
+,Census Region 2: Midwest,CENS-R2,Michigan,26,"Antrim County, MI",26009,26,120456,21.6,14.1,31.6
+,Census Region 2: Midwest,CENS-R2,Michigan,26,"Arenac County, MI",26011,15,75249,19.9,11.2,32.9
+,Census Region 2: Midwest,CENS-R2,Michigan,26,"Baraga County, MI",26013,12,41135,29.2,15.1,51
+,Census Region 2: Midwest,CENS-R2,Michigan,26,"Barry County, MI",26015,47,316440,14.9,10.9,19.8
+,Census Region 2: Midwest,CENS-R2,Michigan,26,"Bay County, MI",26017,168,513344,32.7,27.8,37.7
+,Census Region 2: Midwest,CENS-R2,Michigan,26,"Benzie County, MI",26019,19,91333,20.8,12.5,32.5
+,Census Region 2: Midwest,CENS-R2,Michigan,26,"Berrien County, MI",26021,217,763990,28.4,24.6,32.2
+,Census Region 2: Midwest,CENS-R2,Michigan,26,"Branch County, MI",26023,33,224342,14.7,10.1,20.7
+,Census Region 2: Midwest,CENS-R2,Michigan,26,"Calhoun County, MI",26025,256,667839,38.3,33.6,43
+,Census Region 2: Midwest,CENS-R2,Michigan,26,"Cass County, MI",26027,51,257662,19.8,14.7,26
+,Census Region 2: Midwest,CENS-R2,Michigan,26,"Charlevoix County, MI",26029,37,130748,28.3,19.9,39
+,Census Region 2: Midwest,CENS-R2,Michigan,26,"Cheboygan County, MI",26031,20,129069,15.5,9.5,23.9
+,Census Region 2: Midwest,CENS-R2,Michigan,26,"Chippewa County, MI",26033,25,182584,13.7,8.9,20.2
+,Census Region 2: Midwest,CENS-R2,Michigan,26,"Clare County, MI",26035,42,155909,26.9,19.4,36.4
+,Census Region 2: Midwest,CENS-R2,Michigan,26,"Clinton County, MI",26037,48,398697,12,8.9,16
+,Census Region 2: Midwest,CENS-R2,Michigan,26,"Crawford County, MI",26039,13,67813,19.2,10.2,32.8
+,Census Region 2: Midwest,CENS-R2,Michigan,26,"Delta County, MI",26041,28,182656,15.3,10.2,22.2
+,Census Region 2: Midwest,CENS-R2,Michigan,26,"Dickinson County, MI",26043,27,128750,21,13.8,30.5
+,Census Region 2: Midwest,CENS-R2,Michigan,26,"Eaton County, MI",26045,120,546398,22,18,25.9
+,Census Region 2: Midwest,CENS-R2,Michigan,26,"Emmet County, MI",26047,19,169802,11.2,6.7,17.5
+,Census Region 2: Midwest,CENS-R2,Michigan,26,"Genesee County, MI",26049,1042,2014786,51.7,48.6,54.9
+,Census Region 2: Midwest,CENS-R2,Michigan,26,"Gladwin County, MI",26051,38,128485,29.6,20.9,40.6
+,Census Region 2: Midwest,CENS-R2,Michigan,26,"Gogebic County, MI",26053,20,70963,28.2,17.2,43.5
+,Census Region 2: Midwest,CENS-R2,Michigan,26,"Grand Traverse County, MI",26055,100,478962,20.9,16.8,25
+,Census Region 2: Midwest,CENS-R2,Michigan,26,"Gratiot County, MI",26057,30,205667,14.6,9.8,20.8
+,Census Region 2: Midwest,CENS-R2,Michigan,26,"Hillsdale County, MI",26059,47,228143,20.6,15.1,27.4
+,Census Region 2: Midwest,CENS-R2,Michigan,26,"Houghton County, MI",26061,17,185114,9.2,5.3,14.7
+,Census Region 2: Midwest,CENS-R2,Michigan,26,"Huron County, MI",26063,24,154860,15.5,9.9,23.1
+,Census Region 2: Midwest,CENS-R2,Michigan,26,"Ingham County, MI",26065,544,1433815,37.9,34.8,41.1
+,Census Region 2: Midwest,CENS-R2,Michigan,26,"Ionia County, MI",26067,57,331071,17.2,13,22.3
+,Census Region 2: Midwest,CENS-R2,Michigan,26,"Iosco County, MI",26069,40,126764,31.6,22.5,43
+,Census Region 2: Midwest,CENS-R2,Michigan,26,"Iron County, MI",26071,16,57772,27.7,15.8,45
+,Census Region 2: Midwest,CENS-R2,Michigan,26,"Isabella County, MI",26073,68,327954,20.7,16.1,26.3
+,Census Region 2: Midwest,CENS-R2,Michigan,26,"Jackson County, MI",26075,195,796693,24.5,21,27.9
+,Census Region 2: Midwest,CENS-R2,Michigan,26,"Kalamazoo County, MI",26077,311,1315264,23.6,21,26.3
+,Census Region 2: Midwest,CENS-R2,Michigan,26,"Kalkaska County, MI",26079,15,91272,16.4,9.2,27.1
+,Census Region 2: Midwest,CENS-R2,Michigan,26,"Kent County, MI",26081,599,3310193,18.1,16.6,19.5
+,Census Region 2: Midwest,CENS-R2,Michigan,26,"Lake County, MI",26085,14,62228,22.5,12.3,37.7
+,Census Region 2: Midwest,CENS-R2,Michigan,26,"Lapeer County, MI",26087,103,443073,23.2,18.8,27.7
+,Census Region 2: Midwest,CENS-R2,Michigan,26,"Leelanau County, MI",26089,12,113126,10.6,5.5,18.5
+,Census Region 2: Midwest,CENS-R2,Michigan,26,"Lenawee County, MI",26091,111,490597,22.6,18.4,26.8
+,Census Region 2: Midwest,CENS-R2,Michigan,26,"Livingston County, MI",26093,166,977243,17,14.4,19.6
+,Census Region 2: Midwest,CENS-R2,Michigan,26,"Macomb County, MI",26099,1462,4383054,33.4,31.6,35.1
+,Census Region 2: Midwest,CENS-R2,Michigan,26,"Manistee County, MI",26101,51,126456,40.3,30,53
+,Census Region 2: Midwest,CENS-R2,Michigan,26,"Marquette County, MI",26103,49,333576,14.7,10.9,19.4
+,Census Region 2: Midwest,CENS-R2,Michigan,26,"Mason County, MI",26105,42,146208,28.7,20.7,38.8
+,Census Region 2: Midwest,CENS-R2,Michigan,26,"Mecosta County, MI",26107,26,207704,12.5,8.2,18.3
+,Census Region 2: Midwest,CENS-R2,Michigan,26,"Menominee County, MI",26109,12,115168,10.4,5.4,18.2
+,Census Region 2: Midwest,CENS-R2,Michigan,26,"Midland County, MI",26111,55,418633,13.1,9.9,17.1
+,Census Region 2: Midwest,CENS-R2,Michigan,26,"Missaukee County, MI",26113,11,76045,14.5,7.2,25.9
+,Census Region 2: Midwest,CENS-R2,Michigan,26,"Monroe County, MI",26115,209,772541,27.1,23.4,30.7
+,Census Region 2: Midwest,CENS-R2,Michigan,26,"Montcalm County, MI",26117,70,335597,20.9,16.3,26.4
+,Census Region 2: Midwest,CENS-R2,Michigan,26,"Montmorency County, MI",26119,13,47709,27.2,14.5,46.6
+,Census Region 2: Midwest,CENS-R2,Michigan,26,"Muskegon County, MI",26121,330,880951,37.5,33.4,41.5
+,Census Region 2: Midwest,CENS-R2,Michigan,26,"Newaygo County, MI",26123,64,253142,25.3,19.5,32.3
+,Census Region 2: Midwest,CENS-R2,Michigan,26,"Oakland County, MI",26125,1211,6360221,19,18,20.1
+,Census Region 2: Midwest,CENS-R2,Michigan,26,"Oceana County, MI",26127,29,134602,21.5,14.4,30.9
+,Census Region 2: Midwest,CENS-R2,Michigan,26,"Ogemaw County, MI",26129,25,104594,23.9,15.5,35.3
+,Census Region 2: Midwest,CENS-R2,Michigan,26,"Osceola County, MI",26133,26,116659,22.3,14.6,32.7
+,Census Region 2: Midwest,CENS-R2,Michigan,26,"Otsego County, MI",26137,19,127528,14.9,9,23.3
+,Census Region 2: Midwest,CENS-R2,Michigan,26,"Ottawa County, MI",26139,179,1504272,11.9,10.2,13.6
+,Census Region 2: Midwest,CENS-R2,Michigan,26,"Presque Isle County, MI",26141,10,65634,15.2,7.3,28
+,Census Region 2: Midwest,CENS-R2,Michigan,26,"Roscommon County, MI",26143,41,119122,34.4,24.7,46.7
+,Census Region 2: Midwest,CENS-R2,Michigan,26,"Saginaw County, MI",26145,326,943285,34.6,30.8,38.3
+,Census Region 2: Midwest,CENS-R2,Michigan,26,"St. Clair County, MI",26147,258,799679,32.3,28.3,36.2
+,Census Region 2: Midwest,CENS-R2,Michigan,26,"St. Joseph County, MI",26149,65,304529,21.3,16.5,27.2
+,Census Region 2: Midwest,CENS-R2,Michigan,26,"Sanilac County, MI",26151,32,202571,15.8,10.8,22.3
+,Census Region 2: Midwest,CENS-R2,Michigan,26,"Shiawassee County, MI",26155,71,339644,20.9,16.3,26.4
+,Census Region 2: Midwest,CENS-R2,Michigan,26,"Tuscola County, MI",26157,47,263734,17.8,13.1,23.7
+,Census Region 2: Midwest,CENS-R2,Michigan,26,"Van Buren County, MI",26159,97,378751,25.6,20.8,31.2
+,Census Region 2: Midwest,CENS-R2,Michigan,26,"Washtenaw County, MI",26161,430,1841650,23.3,21.1,25.6
+,Census Region 2: Midwest,CENS-R2,Michigan,26,"Wayne County, MI",26163,4252,8794714,48.3,46.9,49.8
+,Census Region 2: Midwest,CENS-R2,Michigan,26,"Wexford County, MI",26165,54,170422,31.7,23.8,41.3
+,Census Region 2: Midwest,CENS-R2,Ohio,39,"Adams County, OH",39001,81,137685,58.8,46.7,73.1
+,Census Region 2: Midwest,CENS-R2,Ohio,39,"Allen County, OH",39003,183,506469,36.1,30.9,41.4
+,Census Region 2: Midwest,CENS-R2,Ohio,39,"Ashland County, OH",39005,71,262469,27.1,21.1,34.1
+,Census Region 2: Midwest,CENS-R2,Ohio,39,"Ashtabula County, OH",39007,194,484615,40,34.4,45.7
+,Census Region 2: Midwest,CENS-R2,Ohio,39,"Athens County, OH",39009,113,312440,36.2,29.5,42.8
+,Census Region 2: Midwest,CENS-R2,Ohio,39,"Auglaize County, OH",39011,32,229741,13.9,9.5,19.7
+,Census Region 2: Midwest,CENS-R2,Ohio,39,"Belmont County, OH",39013,132,326900,40.4,33.5,47.3
+,Census Region 2: Midwest,CENS-R2,Ohio,39,"Brown County, OH",39015,122,218825,55.8,45.9,65.6
+,Census Region 2: Midwest,CENS-R2,Ohio,39,"Butler County, OH",39017,877,1956887,44.8,41.8,47.8
+,Census Region 2: Midwest,CENS-R2,Ohio,39,"Carroll County, OH",39019,30,133465,22.5,15.2,32.1
+,Census Region 2: Midwest,CENS-R2,Ohio,39,"Champaign County, OH",39021,58,194120,29.9,22.7,38.6
+,Census Region 2: Midwest,CENS-R2,Ohio,39,"Clark County, OH",39023,310,673652,46,40.9,51.1
+,Census Region 2: Midwest,CENS-R2,Ohio,39,"Clermont County, OH",39025,360,1053991,34.2,30.6,37.7
+,Census Region 2: Midwest,CENS-R2,Ohio,39,"Clinton County, OH",39027,106,209846,50.5,40.9,60.1
+,Census Region 2: Midwest,CENS-R2,Ohio,39,"Columbiana County, OH",39029,213,502944,42.4,36.7,48
+,Census Region 2: Midwest,CENS-R2,Ohio,39,"Coshocton County, OH",39031,57,183510,31.1,23.5,40.2
+,Census Region 2: Midwest,CENS-R2,Ohio,39,"Crawford County, OH",39033,66,207769,31.8,24.6,40.4
+,Census Region 2: Midwest,CENS-R2,Ohio,39,"Cuyahoga County, OH",39035,2759,6186993,44.6,42.9,46.3
+,Census Region 2: Midwest,CENS-R2,Ohio,39,"Darke County, OH",39037,65,257208,25.3,19.5,32.2
+,Census Region 2: Midwest,CENS-R2,Ohio,39,"Defiance County, OH",39039,50,191068,26.2,19.4,34.5
+,Census Region 2: Midwest,CENS-R2,Ohio,39,"Delaware County, OH",39041,169,1130192,15,12.7,17.2
+,Census Region 2: Midwest,CENS-R2,Ohio,39,"Erie County, OH",39043,133,370948,35.9,29.8,41.9
+,Census Region 2: Midwest,CENS-R2,Ohio,39,"Fairfield County, OH",39045,291,816793,35.6,31.5,39.7
+,Census Region 2: Midwest,CENS-R2,Ohio,39,"Fayette County, OH",39047,52,143923,36.1,27,47.4
+,Census Region 2: Midwest,CENS-R2,Ohio,39,"Franklin County, OH",39049,3766,6650224,56.6,54.8,58.4
+,Census Region 2: Midwest,CENS-R2,Ohio,39,"Fulton County, OH",39051,58,210545,27.5,20.9,35.6
+,Census Region 2: Midwest,CENS-R2,Ohio,39,"Gallia County, OH",39053,98,145900,67.2,54.5,81.9
+,Census Region 2: Midwest,CENS-R2,Ohio,39,"Geauga County, OH",39055,57,475074,12,9.1,15.5
+,Census Region 2: Midwest,CENS-R2,Ohio,39,"Greene County, OH",39057,236,849028,27.8,24.3,31.3
+,Census Region 2: Midwest,CENS-R2,Ohio,39,"Guernsey County, OH",39059,78,191472,40.7,32.2,50.8
+,Census Region 2: Midwest,CENS-R2,Ohio,39,"Hamilton County, OH",39061,1732,4133578,41.9,39.9,43.9
+,Census Region 2: Midwest,CENS-R2,Ohio,39,"Hancock County, OH",39063,107,374644,28.6,23.1,34
+,Census Region 2: Midwest,CENS-R2,Ohio,39,"Hardin County, OH",39065,60,153276,39.1,29.9,50.4
+,Census Region 2: Midwest,CENS-R2,Ohio,39,"Harrison County, OH",39067,16,72070,22.2,12.7,36.1
+,Census Region 2: Midwest,CENS-R2,Ohio,39,"Henry County, OH",39069,28,137010,20.4,13.6,29.5
+,Census Region 2: Midwest,CENS-R2,Ohio,39,"Highland County, OH",39071,79,217448,36.3,28.8,45.3
+,Census Region 2: Midwest,CENS-R2,Ohio,39,"Hocking County, OH",39073,74,139019,53.2,41.8,66.8
+,Census Region 2: Midwest,CENS-R2,Ohio,39,"Holmes County, OH",39075,17,221719,7.7,4.5,12.3
+,Census Region 2: Midwest,CENS-R2,Ohio,39,"Huron County, OH",39077,110,290931,37.8,30.7,44.9
+,Census Region 2: Midwest,CENS-R2,Ohio,39,"Jackson County, OH",39079,96,162919,58.9,47.7,72
+,Census Region 2: Midwest,CENS-R2,Ohio,39,"Jefferson County, OH",39081,157,321984,48.8,41.1,56.4
+,Census Region 2: Midwest,CENS-R2,Ohio,39,"Knox County, OH",39083,76,315671,24.1,19,30.1
+,Census Region 2: Midwest,CENS-R2,Ohio,39,"Lake County, OH",39085,394,1157434,34,30.7,37.4
+,Census Region 2: Midwest,CENS-R2,Ohio,39,"Lawrence County, OH",39087,212,285136,74.4,64.3,84.4
+,Census Region 2: Midwest,CENS-R2,Ohio,39,"Licking County, OH",39089,275,907959,30.3,26.7,33.9
+,Census Region 2: Midwest,CENS-R2,Ohio,39,"Logan County, OH",39091,44,229543,19.2,13.9,25.7
+,Census Region 2: Midwest,CENS-R2,Ohio,39,"Lorain County, OH",39093,660,1583975,41.7,38.5,44.8
+,Census Region 2: Midwest,CENS-R2,Ohio,39,"Lucas County, OH",39095,1181,2135903,55.3,52.1,58.4
+,Census Region 2: Midwest,CENS-R2,Ohio,39,"Madison County, OH",39097,59,222618,26.5,20.2,34.2
+,Census Region 2: Midwest,CENS-R2,Ohio,39,"Mahoning County, OH",39099,716,1129855,63.4,58.7,68
+,Census Region 2: Midwest,CENS-R2,Ohio,39,"Marion County, OH",39101,185,324580,57,48.8,65.2
+,Census Region 2: Midwest,CENS-R2,Ohio,39,"Medina County, OH",39103,165,916183,18,15.3,20.8
+,Census Region 2: Midwest,CENS-R2,Ohio,39,"Meigs County, OH",39105,87,109954,79.1,63.4,97.6
+,Census Region 2: Midwest,CENS-R2,Ohio,39,"Mercer County, OH",39107,29,211018,13.7,9.2,19.7
+,Census Region 2: Midwest,CENS-R2,Ohio,39,"Miami County, OH",39109,136,549853,24.7,20.6,28.9
+,Census Region 2: Midwest,CENS-R2,Ohio,39,"Montgomery County, OH",39113,1428,2672581,53.4,50.7,56.2
+,Census Region 2: Midwest,CENS-R2,Ohio,39,"Morgan County, OH",39115,22,68833,32,20,48.4
+,Census Region 2: Midwest,CENS-R2,Ohio,39,"Morrow County, OH",39117,55,177423,31,23.4,40.4
+,Census Region 2: Midwest,CENS-R2,Ohio,39,"Muskingum County, OH",39119,169,431428,39.2,33.3,45.1
+,Census Region 2: Midwest,CENS-R2,Ohio,39,"Noble County, OH",39121,13,71455,18.2,9.7,31.1
+,Census Region 2: Midwest,CENS-R2,Ohio,39,"Ottawa County, OH",39123,61,199830,30.5,23.3,39.2
+,Census Region 2: Midwest,CENS-R2,Ohio,39,"Paulding County, OH",39125,14,93737,14.9,8.2,25.1
+,Census Region 2: Midwest,CENS-R2,Ohio,39,"Perry County, OH",39127,86,178388,48.2,38.6,59.5
+,Census Region 2: Midwest,CENS-R2,Ohio,39,"Pickaway County, OH",39129,121,301258,40.2,33,47.3
+,Census Region 2: Midwest,CENS-R2,Ohio,39,"Pike County, OH",39131,92,135855,67.7,54.6,83.1
+,Census Region 2: Midwest,CENS-R2,Ohio,39,"Portage County, OH",39133,208,813214,25.6,22.1,29.1
+,Census Region 2: Midwest,CENS-R2,Ohio,39,"Preble County, OH",39135,76,203656,37.3,29.4,46.7
+,Census Region 2: Midwest,CENS-R2,Ohio,39,"Putnam County, OH",39137,11,170711,6.4,3.2,11.5
+,Census Region 2: Midwest,CENS-R2,Ohio,39,"Richland County, OH",39139,308,621322,49.6,44,55.1
+,Census Region 2: Midwest,CENS-R2,Ohio,39,"Ross County, OH",39141,263,382464,68.8,60.5,77.1
+,Census Region 2: Midwest,CENS-R2,Ohio,39,"Sandusky County, OH",39143,92,293308,31.4,25.3,38.5
+,Census Region 2: Midwest,CENS-R2,Ohio,39,"Scioto County, OH",39145,411,363654,113,102.1,123.9
+,Census Region 2: Midwest,CENS-R2,Ohio,39,"Seneca County, OH",39147,95,273733,34.7,28.1,42.4
+,Census Region 2: Midwest,CENS-R2,Ohio,39,"Shelby County, OH",39149,64,239702,26.7,20.6,34.1
+,Census Region 2: Midwest,CENS-R2,Ohio,39,"Stark County, OH",39151,752,1863070,40.4,37.5,43.2
+,Census Region 2: Midwest,CENS-R2,Ohio,39,"Summit County, OH",39153,1089,2686484,40.5,38.1,42.9
+,Census Region 2: Midwest,CENS-R2,Ohio,39,"Trumbull County, OH",39155,589,999451,58.9,54.2,63.7
+,Census Region 2: Midwest,CENS-R2,Ohio,39,"Tuscarawas County, OH",39157,131,460135,28.5,23.6,33.3
+,Census Region 2: Midwest,CENS-R2,Ohio,39,"Union County, OH",39159,52,333248,15.6,11.7,20.5
+,Census Region 2: Midwest,CENS-R2,Ohio,39,"Van Wert County, OH",39161,41,143251,28.6,20.5,38.8
+,Census Region 2: Midwest,CENS-R2,Ohio,39,"Vinton County, OH",39163,58,63252,91.7,69.6,118.5
+,Census Region 2: Midwest,CENS-R2,Ohio,39,"Warren County, OH",39165,250,1242950,20.1,17.6,22.6
+,Census Region 2: Midwest,CENS-R2,Ohio,39,"Washington County, OH",39167,93,294885,31.5,25.5,38.6
+,Census Region 2: Midwest,CENS-R2,Ohio,39,"Wayne County, OH",39169,147,582105,25.3,21.2,29.3
+,Census Region 2: Midwest,CENS-R2,Ohio,39,"Williams County, OH",39171,43,183078,23.5,17,31.6
+,Census Region 2: Midwest,CENS-R2,Ohio,39,"Wood County, OH",39173,118,660904,17.9,14.6,21.1
+,Census Region 2: Midwest,CENS-R2,Ohio,39,"Wyandot County, OH",39175,20,107837,18.5,11.3,28.6
+,Census Region 2: Midwest,CENS-R2,Wisconsin,55,"Adams County, WI",55001,28,105400,26.6,17.7,38.4
+,Census Region 2: Midwest,CENS-R2,Wisconsin,55,"Ashland County, WI",55003,47,79836,58.9,43.3,78.3
+,Census Region 2: Midwest,CENS-R2,Wisconsin,55,"Barron County, WI",55005,33,232295,14.2,9.8,20
+,Census Region 2: Midwest,CENS-R2,Wisconsin,55,"Bayfield County, WI",55007,20,81777,24.5,14.9,37.8
+,Census Region 2: Midwest,CENS-R2,Wisconsin,55,"Brown County, WI",55009,287,1349563,21.3,18.8,23.7
+,Census Region 2: Midwest,CENS-R2,Wisconsin,55,"Burnett County, WI",55013,17,83616,20.3,11.8,32.6
+,Census Region 2: Midwest,CENS-R2,Wisconsin,55,"Calumet County, WI",55015,34,262267,13,9,18.1
+,Census Region 2: Midwest,CENS-R2,Wisconsin,55,"Chippewa County, WI",55017,57,332702,17.1,13,22.2
+,Census Region 2: Midwest,CENS-R2,Wisconsin,55,"Clark County, WI",55019,23,173732,13.2,8.4,19.9
+,Census Region 2: Midwest,CENS-R2,Wisconsin,55,"Columbia County, WI",55021,77,290553,26.5,20.9,33.1
+,Census Region 2: Midwest,CENS-R2,Wisconsin,55,"Crawford County, WI",55023,17,80055,21.2,12.4,34
+,Census Region 2: Midwest,CENS-R2,Wisconsin,55,"Dane County, WI",55025,762,2848384,26.8,24.9,28.7
+,Census Region 2: Midwest,CENS-R2,Wisconsin,55,"Dodge County, WI",55027,110,441797,24.9,20.2,29.6
+,Census Region 2: Midwest,CENS-R2,Wisconsin,55,"Door County, WI",55029,16,149858,10.7,6.1,17.3
+,Census Region 2: Midwest,CENS-R2,Wisconsin,55,"Douglas County, WI",55031,62,220589,28.1,21.5,36
+,Census Region 2: Midwest,CENS-R2,Wisconsin,55,"Dunn County, WI",55033,25,228579,10.9,7.1,16.1
+,Census Region 2: Midwest,CENS-R2,Wisconsin,55,"Eau Claire County, WI",55035,107,535282,20,16.2,23.8
+,Census Region 2: Midwest,CENS-R2,Wisconsin,55,"Fond du Lac County, WI",55039,123,519317,23.7,19.5,27.9
+,Census Region 2: Midwest,CENS-R2,Wisconsin,55,"Forest County, WI",55041,17,46430,36.6,21.3,58.6
+,Census Region 2: Midwest,CENS-R2,Wisconsin,55,"Grant County, WI",55043,25,258146,9.7,6.3,14.3
+,Census Region 2: Midwest,CENS-R2,Wisconsin,55,"Green County, WI",55045,30,184541,16.3,11,23.2
+,Census Region 2: Midwest,CENS-R2,Wisconsin,55,"Green Lake County, WI",55047,22,96071,22.9,14.4,34.7
+,Census Region 2: Midwest,CENS-R2,Wisconsin,55,"Iowa County, WI",55049,14,119180,11.7,6.4,19.7
+,Census Region 2: Midwest,CENS-R2,Wisconsin,55,"Jackson County, WI",55053,40,104469,38.3,27.4,52.1
+,Census Region 2: Midwest,CENS-R2,Wisconsin,55,"Jefferson County, WI",55055,84,427753,19.6,15.7,24.3
+,Census Region 2: Midwest,CENS-R2,Wisconsin,55,"Juneau County, WI",55057,30,133760,22.4,15.1,32
+,Census Region 2: Midwest,CENS-R2,Wisconsin,55,"Kenosha County, WI",55059,266,842462,31.6,27.8,35.4
+,Census Region 2: Midwest,CENS-R2,Wisconsin,55,"Kewaunee County, WI",55061,16,102993,15.5,8.9,25.2
+,Census Region 2: Midwest,CENS-R2,Wisconsin,55,"La Crosse County, WI",55063,176,600775,29.3,25,33.6
+,Census Region 2: Midwest,CENS-R2,Wisconsin,55,"Langlade County, WI",55067,20,97119,20.6,12.6,31.8
+,Census Region 2: Midwest,CENS-R2,Wisconsin,55,"Lincoln County, WI",55069,20,141349,14.1,8.6,21.9
+,Census Region 2: Midwest,CENS-R2,Wisconsin,55,"Manitowoc County, WI",55071,102,404278,25.2,20.3,30.1
+,Census Region 2: Midwest,CENS-R2,Wisconsin,55,"Marathon County, WI",55073,113,688902,16.4,13.4,19.4
+,Census Region 2: Midwest,CENS-R2,Wisconsin,55,"Marinette County, WI",55075,36,208574,17.3,12.1,23.9
+,Census Region 2: Midwest,CENS-R2,Wisconsin,55,"Marquette County, WI",55077,16,78737,20.3,11.6,33
+,Census Region 2: Midwest,CENS-R2,Wisconsin,55,"Menominee County, WI",55078,33,21544,153.2,105.4,215.1
+,Census Region 2: Midwest,CENS-R2,Wisconsin,55,"Milwaukee County, WI",55079,2920,4632681,63,60.7,65.3
+,Census Region 2: Midwest,CENS-R2,Wisconsin,55,"Monroe County, WI",55081,56,231405,24.2,18.3,31.4
+,Census Region 2: Midwest,CENS-R2,Wisconsin,55,"Oconto County, WI",55083,31,197184,15.7,10.7,22.3
+,Census Region 2: Midwest,CENS-R2,Wisconsin,55,"Oneida County, WI",55085,28,188623,14.8,9.9,21.5
+,Census Region 2: Midwest,CENS-R2,Wisconsin,55,"Outagamie County, WI",55087,167,961062,17.4,14.7,20
+,Census Region 2: Midwest,CENS-R2,Wisconsin,55,"Ozaukee County, WI",55089,78,462965,16.8,13.3,21
+,Census Region 2: Midwest,CENS-R2,Wisconsin,55,"Pierce County, WI",55093,33,214225,15.4,10.6,21.6
+,Census Region 2: Midwest,CENS-R2,Wisconsin,55,"Polk County, WI",55095,35,226527,15.5,10.8,21.5
+,Census Region 2: Midwest,CENS-R2,Wisconsin,55,"Portage County, WI",55097,47,355282,13.2,9.7,17.6
+,Census Region 2: Midwest,CENS-R2,Wisconsin,55,"Racine County, WI",55101,321,983808,32.6,29.1,36.2
+,Census Region 2: Midwest,CENS-R2,Wisconsin,55,"Richland County, WI",55103,17,85880,19.8,11.5,31.7
+,Census Region 2: Midwest,CENS-R2,Wisconsin,55,"Rock County, WI",55105,330,821264,40.2,35.8,44.5
+,Census Region 2: Midwest,CENS-R2,Wisconsin,55,"Rusk County, WI",55107,18,70642,25.5,15.1,40.3
+,Census Region 2: Midwest,CENS-R2,Wisconsin,55,"St. Croix County, WI",55109,61,477616,12.8,9.8,16.4
+,Census Region 2: Midwest,CENS-R2,Wisconsin,55,"Sauk County, WI",55111,93,328329,28.3,22.9,34.7
+,Census Region 2: Midwest,CENS-R2,Wisconsin,55,"Sawyer County, WI",55113,48,90941,52.8,38.9,70
+,Census Region 2: Midwest,CENS-R2,Wisconsin,55,"Shawano County, WI",55115,32,204939,15.6,10.7,22
+,Census Region 2: Midwest,CENS-R2,Wisconsin,55,"Sheboygan County, WI",55117,133,586911,22.7,18.8,26.5
+,Census Region 2: Midwest,CENS-R2,Wisconsin,55,"Trempealeau County, WI",55121,21,153004,13.7,8.5,21
+,Census Region 2: Midwest,CENS-R2,Wisconsin,55,"Vernon County, WI",55123,28,155357,18,12,26
+,Census Region 2: Midwest,CENS-R2,Wisconsin,55,"Vilas County, WI",55125,29,117472,24.7,16.5,35.5
+,Census Region 2: Midwest,CENS-R2,Wisconsin,55,"Walworth County, WI",55127,103,527983,19.5,15.7,23.3
+,Census Region 2: Midwest,CENS-R2,Wisconsin,55,"Washburn County, WI",55129,10,83287,12,5.8,22.1
+,Census Region 2: Midwest,CENS-R2,Wisconsin,55,"Washington County, WI",55131,159,688203,23.1,19.5,26.7
+,Census Region 2: Midwest,CENS-R2,Wisconsin,55,"Waukesha County, WI",55133,439,2054982,21.4,19.4,23.4
+,Census Region 2: Midwest,CENS-R2,Wisconsin,55,"Waupaca County, WI",55135,39,256281,15.2,10.8,20.8
+,Census Region 2: Midwest,CENS-R2,Wisconsin,55,"Waushara County, WI",55137,23,124166,18.5,11.7,27.8
+,Census Region 2: Midwest,CENS-R2,Wisconsin,55,"Winnebago County, WI",55139,198,859014,23,19.8,26.3
+,Census Region 2: Midwest,CENS-R2,Wisconsin,55,"Wood County, WI",55141,74,368505,20.1,15.8,25.2
+,Census Region 2: Midwest,CENS-R2,Iowa,19,"Benton County, IA",19011,11,128411,8.6,4.3,15.3
+,Census Region 2: Midwest,CENS-R2,Iowa,19,"Black Hawk County, IA",19013,96,654247,14.7,11.9,17.9
+,Census Region 2: Midwest,CENS-R2,Iowa,19,"Boone County, IA",19015,17,132928,12.8,7.5,20.5
+,Census Region 2: Midwest,CENS-R2,Iowa,19,"Buchanan County, IA",19019,15,104082,14.4,8.1,23.8
+,Census Region 2: Midwest,CENS-R2,Iowa,19,"Carroll County, IA",19027,11,102102,10.8,5.4,19.3
+,Census Region 2: Midwest,CENS-R2,Iowa,19,"Cerro Gordo County, IA",19033,39,212117,18.4,13.1,25.1
+,Census Region 2: Midwest,CENS-R2,Iowa,19,"Clinton County, IA",19045,61,231372,26.4,20.2,33.9
+,Census Region 2: Midwest,CENS-R2,Iowa,19,"Crawford County, IA",19047,10,81541,12.3,5.9,22.6
+,Census Region 2: Midwest,CENS-R2,Iowa,19,"Dallas County, IA",19049,51,535210,9.5,7.1,12.5
+,Census Region 2: Midwest,CENS-R2,Iowa,19,"Des Moines County, IA",19057,58,192156,30.2,22.9,39
+,Census Region 2: Midwest,CENS-R2,Iowa,19,"Dubuque County, IA",19061,79,493114,16,12.7,20
+,Census Region 2: Midwest,CENS-R2,Iowa,19,"Fayette County, IA",19065,18,96172,18.7,11.1,29.6
+,Census Region 2: Midwest,CENS-R2,Iowa,19,"Hamilton County, IA",19079,14,74008,18.9,10.3,31.7
+,Census Region 2: Midwest,CENS-R2,Iowa,19,"Harrison County, IA",19085,12,72551,16.5,8.5,28.9
+,Census Region 2: Midwest,CENS-R2,Iowa,19,"Jasper County, IA",19099,25,188876,13.2,8.6,19.5
+,Census Region 2: Midwest,CENS-R2,Iowa,19,"Jefferson County, IA",19101,20,80913,24.7,15.1,38.2
+,Census Region 2: Midwest,CENS-R2,Iowa,19,"Johnson County, IA",19103,98,782516,12.5,10.2,15.3
+,Census Region 2: Midwest,CENS-R2,Iowa,19,"Keokuk County, IA",19107,10,49672,20.1,9.7,37
+,Census Region 2: Midwest,CENS-R2,Iowa,19,"Lee County, IA",19111,28,164476,17,11.3,24.6
+,Census Region 2: Midwest,CENS-R2,Iowa,19,"Linn County, IA",19113,201,1146560,17.5,15.1,20
+,Census Region 2: Midwest,CENS-R2,Iowa,19,"Mahaska County, IA",19123,21,110208,19.1,11.8,29.1
+,Census Region 2: Midwest,CENS-R2,Iowa,19,"Marion County, IA",19125,19,168008,11.3,6.8,17.7
+,Census Region 2: Midwest,CENS-R2,Iowa,19,"Marshall County, IA",19127,21,199633,10.5,6.5,16.1
+,Census Region 2: Midwest,CENS-R2,Iowa,19,"Muscatine County, IA",19139,29,211809,13.7,9.2,19.7
+,Census Region 2: Midwest,CENS-R2,Iowa,19,"Page County, IA",19145,15,75465,19.9,11.1,32.8
+,Census Region 2: Midwest,CENS-R2,Iowa,19,"Plymouth County, IA",19149,13,128097,10.1,5.4,17.4
+,Census Region 2: Midwest,CENS-R2,Iowa,19,"Polk County, IA",19153,697,2513654,27.7,25.7,29.8
+,Census Region 2: Midwest,CENS-R2,Iowa,19,"Pottawattamie County, IA",19155,87,466513,18.6,14.9,23
+,Census Region 2: Midwest,CENS-R2,Iowa,19,"Poweshiek County, IA",19157,11,92341,11.9,5.9,21.3
+,Census Region 2: Midwest,CENS-R2,Iowa,19,"Scott County, IA",19163,167,871181,19.2,16.3,22.1
+,Census Region 2: Midwest,CENS-R2,Iowa,19,"Story County, IA",19169,53,498446,10.6,8,13.9
+,Census Region 2: Midwest,CENS-R2,Iowa,19,"Union County, IA",19175,14,59923,23.4,12.8,39.2
+,Census Region 2: Midwest,CENS-R2,Iowa,19,"Wapello County, IA",19179,30,176131,17,11.5,24.3
+,Census Region 2: Midwest,CENS-R2,Iowa,19,"Warren County, IA",19181,40,271542,14.7,10.5,20.1
+,Census Region 2: Midwest,CENS-R2,Iowa,19,"Webster County, IA",19187,41,183101,22.4,16.1,30.4
+,Census Region 2: Midwest,CENS-R2,Iowa,19,"Woodbury County, IA",19193,81,527624,15.4,12.2,19.1
+,Census Region 2: Midwest,CENS-R2,Kansas,20,"Atchison County, KS",20005,24,80627,29.8,19.1,44.3
+,Census Region 2: Midwest,CENS-R2,Kansas,20,"Barton County, KS",20009,14,125688,11.1,6.1,18.7
+,Census Region 2: Midwest,CENS-R2,Kansas,20,"Bourbon County, KS",20011,13,72083,18,9.6,30.8
+,Census Region 2: Midwest,CENS-R2,Kansas,20,"Butler County, KS",20015,71,340911,20.8,16.3,26.3
+,Census Region 2: Midwest,CENS-R2,Kansas,20,"Cherokee County, KS",20021,25,96086,26,16.8,38.4
+,Census Region 2: Midwest,CENS-R2,Kansas,20,"Cowley County, KS",20035,31,171920,18,12.3,25.6
+,Census Region 2: Midwest,CENS-R2,Kansas,20,"Crawford County, KS",20037,33,194586,17,11.7,23.8
+,Census Region 2: Midwest,CENS-R2,Kansas,20,"Dickinson County, KS",20041,15,92221,16.3,9.1,26.8
+,Census Region 2: Midwest,CENS-R2,Kansas,20,"Douglas County, KS",20045,109,604399,18,14.6,21.4
+,Census Region 2: Midwest,CENS-R2,Kansas,20,"Ellis County, KS",20051,15,144219,10.4,5.8,17.2
+,Census Region 2: Midwest,CENS-R2,Kansas,20,"Finney County, KS",20055,45,187494,24,17.5,32.1
+,Census Region 2: Midwest,CENS-R2,Kansas,20,"Ford County, KS",20057,18,169153,10.6,6.3,16.8
+,Census Region 2: Midwest,CENS-R2,Kansas,20,"Franklin County, KS",20059,30,130079,23.1,15.6,32.9
+,Census Region 2: Midwest,CENS-R2,Kansas,20,"Geary County, KS",20061,42,174349,24.1,17.4,32.6
+,Census Region 2: Midwest,CENS-R2,Kansas,20,"Harvey County, KS",20079,26,169055,15.4,10,22.5
+,Census Region 2: Midwest,CENS-R2,Kansas,20,"Jackson County, KS",20085,15,66611,22.5,12.6,37.1
+,Census Region 2: Midwest,CENS-R2,Kansas,20,"Jefferson County, KS",20087,14,92446,15.1,8.3,25.4
+,Census Region 2: Midwest,CENS-R2,Kansas,20,"Johnson County, KS",20091,517,3094147,16.7,15.3,18.1
+,Census Region 2: Midwest,CENS-R2,Kansas,20,"Labette County, KS",20099,19,98675,19.3,11.6,30.1
+,Census Region 2: Midwest,CENS-R2,Kansas,20,"Leavenworth County, KS",20103,115,415510,27.7,22.6,32.7
+,Census Region 2: Midwest,CENS-R2,Kansas,20,"Linn County, KS",20107,15,48898,30.7,17.2,50.6
+,Census Region 2: Midwest,CENS-R2,Kansas,20,"Lyon County, KS",20111,22,161633,13.6,8.5,20.6
+,Census Region 2: Midwest,CENS-R2,Kansas,20,"McPherson County, KS",20113,21,149031,14.1,8.7,21.5
+,Census Region 2: Midwest,CENS-R2,Kansas,20,"Miami County, KS",20121,30,174851,17.2,11.6,24.5
+,Census Region 2: Midwest,CENS-R2,Kansas,20,"Montgomery County, KS",20125,35,154681,22.6,15.8,31.5
+,Census Region 2: Midwest,CENS-R2,Kansas,20,"Neosho County, KS",20133,16,78291,20.4,11.7,33.2
+,Census Region 2: Midwest,CENS-R2,Kansas,20,"Osage County, KS",20139,14,78753,17.8,9.7,29.8
+,Census Region 2: Midwest,CENS-R2,Kansas,20,"Pottawatomie County, KS",20149,16,130043,12.3,7,20
+,Census Region 2: Midwest,CENS-R2,Kansas,20,"Pratt County, KS",20151,11,45594,24.1,12,43.2
+,Census Region 2: Midwest,CENS-R2,Kansas,20,"Reno County, KS",20155,96,307637,31.2,25.3,38.1
+,Census Region 2: Midwest,CENS-R2,Kansas,20,"Riley County, KS",20161,43,360477,11.9,8.6,16.1
+,Census Region 2: Midwest,CENS-R2,Kansas,20,"Saline County, KS",20169,48,267967,17.9,13.2,23.7
+,Census Region 2: Midwest,CENS-R2,Kansas,20,"Sedgwick County, KS",20173,1048,2633810,39.8,37.4,42.2
+,Census Region 2: Midwest,CENS-R2,Kansas,20,"Seward County, KS",20175,11,106486,10.3,5.2,18.5
+,Census Region 2: Midwest,CENS-R2,Kansas,20,"Shawnee County, KS",20177,296,887431,33.4,29.6,37.2
+,Census Region 2: Midwest,CENS-R2,Kansas,20,"Sumner County, KS",20191,21,112106,18.7,11.6,28.6
+,Census Region 2: Midwest,CENS-R2,Kansas,20,"Wyandotte County, KS",20209,313,832756,37.6,33.4,41.8
+,Census Region 2: Midwest,CENS-R2,Minnesota,27,"Aitkin County, MN",27001,26,80298,32.4,21.2,47.4
+,Census Region 2: Midwest,CENS-R2,Minnesota,27,"Anoka County, MN",27003,352,1845084,19.1,17.1,21.1
+,Census Region 2: Midwest,CENS-R2,Minnesota,27,"Becker County, MN",27005,34,175773,19.3,13.4,27
+,Census Region 2: Midwest,CENS-R2,Minnesota,27,"Beltrami County, MN",27007,105,234101,44.9,36.3,53.4
+,Census Region 2: Midwest,CENS-R2,Minnesota,27,"Benton County, MN",27009,48,207361,23.1,17.1,30.7
+,Census Region 2: Midwest,CENS-R2,Minnesota,27,"Blue Earth County, MN",27013,63,347858,18.1,13.9,23.2
+,Census Region 2: Midwest,CENS-R2,Minnesota,27,"Carlton County, MN",27017,44,182456,24.1,17.5,32.4
+,Census Region 2: Midwest,CENS-R2,Minnesota,27,"Carver County, MN",27019,62,548910,11.3,8.7,14.5
+,Census Region 2: Midwest,CENS-R2,Minnesota,27,"Cass County, MN",27021,64,154729,41.4,31.9,52.8
+,Census Region 2: Midwest,CENS-R2,Minnesota,27,"Chippewa County, MN",27023,10,60870,16.4,7.9,30.2
+,Census Region 2: Midwest,CENS-R2,Minnesota,27,"Chisago County, MN",27025,41,289891,14.1,10.1,19.2
+,Census Region 2: Midwest,CENS-R2,Minnesota,27,"Clay County, MN",27027,84,329299,25.5,20.3,31.6
+,Census Region 2: Midwest,CENS-R2,Minnesota,27,"Clearwater County, MN",27029,13,43516,29.9,15.9,51.1
+,Census Region 2: Midwest,CENS-R2,Minnesota,27,"Crow Wing County, MN",27035,59,337808,17.5,13.3,22.5
+,Census Region 2: Midwest,CENS-R2,Minnesota,27,"Dakota County, MN",27037,362,2217782,16.3,14.6,18
+,Census Region 2: Midwest,CENS-R2,Minnesota,27,"Dodge County, MN",27039,11,105233,10.5,5.2,18.7
+,Census Region 2: Midwest,CENS-R2,Minnesota,27,"Douglas County, MN",27041,29,197120,14.7,9.9,21.1
+,Census Region 2: Midwest,CENS-R2,Minnesota,27,"Freeborn County, MN",27047,31,152660,20.3,13.8,28.8
+,Census Region 2: Midwest,CENS-R2,Minnesota,27,"Goodhue County, MN",27049,48,238316,20.1,14.9,26.7
+,Census Region 2: Midwest,CENS-R2,Minnesota,27,"Hennepin County, MN",27053,2204,6327992,34.8,33.4,36.3
+,Census Region 2: Midwest,CENS-R2,Minnesota,27,"Houston County, MN",27055,12,93144,12.9,6.7,22.5
+,Census Region 2: Midwest,CENS-R2,Minnesota,27,"Hubbard County, MN",27057,12,109640,10.9,5.7,19.1
+,Census Region 2: Midwest,CENS-R2,Minnesota,27,"Isanti County, MN",27059,32,212931,15,10.3,21.2
+,Census Region 2: Midwest,CENS-R2,Minnesota,27,"Itasca County, MN",27061,48,226350,21.2,15.6,28.1
+,Census Region 2: Midwest,CENS-R2,Minnesota,27,"Kanabec County, MN",27065,16,82248,19.5,11.1,31.6
+,Census Region 2: Midwest,CENS-R2,Minnesota,27,"Kandiyohi County, MN",27067,19,219223,8.7,5.2,13.5
+,Census Region 2: Midwest,CENS-R2,Minnesota,27,"Le Sueur County, MN",27079,18,145448,12.4,7.3,19.6
+,Census Region 2: Midwest,CENS-R2,Minnesota,27,"Lyon County, MN",27083,13,126768,10.3,5.5,17.5
+,Census Region 2: Midwest,CENS-R2,Minnesota,27,"McLeod County, MN",27085,19,182724,10.4,6.3,16.2
+,Census Region 2: Midwest,CENS-R2,Minnesota,27,"Mahnomen County, MN",27087,27,26791,100.8,66.4,146.6
+,Census Region 2: Midwest,CENS-R2,Minnesota,27,"Martin County, MN",27091,17,98267,17.3,10.1,27.7
+,Census Region 2: Midwest,CENS-R2,Minnesota,27,"Meeker County, MN",27093,11,117194,9.4,4.7,16.8
+,Census Region 2: Midwest,CENS-R2,Minnesota,27,"Mille Lacs County, MN",27095,60,135297,44.3,33.8,57.1
+,Census Region 2: Midwest,CENS-R2,Minnesota,27,"Morrison County, MN",27097,27,170195,15.9,10.5,23.1
+,Census Region 2: Midwest,CENS-R2,Minnesota,27,"Mower County, MN",27099,48,201406,23.8,17.6,31.6
+,Census Region 2: Midwest,CENS-R2,Minnesota,27,"Nicollet County, MN",27103,13,171990,7.6,4,12.9
+,Census Region 2: Midwest,CENS-R2,Minnesota,27,"Olmsted County, MN",27109,185,817962,22.6,19.4,25.9
+,Census Region 2: Midwest,CENS-R2,Minnesota,27,"Otter Tail County, MN",27111,30,300816,10,6.7,14.2
+,Census Region 2: Midwest,CENS-R2,Minnesota,27,"Pennington County, MN",27113,14,68865,20.3,11.1,34.1
+,Census Region 2: Midwest,CENS-R2,Minnesota,27,"Pine County, MN",27115,59,148623,39.7,30.2,51.2
+,Census Region 2: Midwest,CENS-R2,Minnesota,27,"Polk County, MN",27119,21,153213,13.7,8.5,21
+,Census Region 2: Midwest,CENS-R2,Minnesota,27,"Pope County, MN",27121,11,57006,19.3,9.6,34.5
+,Census Region 2: Midwest,CENS-R2,Minnesota,27,"Ramsey County, MN",27123,1018,2705663,37.6,35.3,39.9
+,Census Region 2: Midwest,CENS-R2,Minnesota,27,"Redwood County, MN",27127,11,76348,14.4,7.2,25.8
+,Census Region 2: Midwest,CENS-R2,Minnesota,27,"Renville County, MN",27129,13,72337,18,9.6,30.7
+,Census Region 2: Midwest,CENS-R2,Minnesota,27,"Rice County, MN",27131,36,339012,10.6,7.4,14.7
+,Census Region 2: Midwest,CENS-R2,Minnesota,27,"St. Louis County, MN",27137,345,998560,34.5,30.9,38.2
+,Census Region 2: Midwest,CENS-R2,Minnesota,27,"Scott County, MN",27139,108,771497,14,11.4,16.6
+,Census Region 2: Midwest,CENS-R2,Minnesota,27,"Sherburne County, MN",27141,65,503974,12.9,10,16.4
+,Census Region 2: Midwest,CENS-R2,Minnesota,27,"Stearns County, MN",27145,138,806364,17.1,14.3,20
+,Census Region 2: Midwest,CENS-R2,Minnesota,27,"Steele County, MN",27147,16,186198,8.6,4.9,14
+,Census Region 2: Midwest,CENS-R2,Minnesota,27,"Todd County, MN",27153,16,127129,12.6,7.2,20.4
+,Census Region 2: Midwest,CENS-R2,Minnesota,27,"Wabasha County, MN",27157,14,108066,13,7.1,21.7
+,Census Region 2: Midwest,CENS-R2,Minnesota,27,"Waseca County, MN",27161,10,94108,10.6,5.1,19.5
+,Census Region 2: Midwest,CENS-R2,Minnesota,27,"Washington County, MN",27163,203,1376540,14.7,12.7,16.8
+,Census Region 2: Midwest,CENS-R2,Minnesota,27,"Winona County, MN",27169,54,249287,21.7,16.3,28.3
+,Census Region 2: Midwest,CENS-R2,Minnesota,27,"Wright County, MN",27171,72,738840,9.7,7.6,12.3
+,Census Region 2: Midwest,CENS-R2,Missouri,29,"Adair County, MO",29001,12,126531,9.5,4.9,16.6
+,Census Region 2: Midwest,CENS-R2,Missouri,29,"Andrew County, MO",29003,17,89809,18.9,11,30.3
+,Census Region 2: Midwest,CENS-R2,Missouri,29,"Audrain County, MO",29007,26,122949,21.1,13.8,31
+,Census Region 2: Midwest,CENS-R2,Missouri,29,"Barry County, MO",29009,33,176339,18.7,12.9,26.3
+,Census Region 2: Midwest,CENS-R2,Missouri,29,"Barton County, MO",29011,11,58392,18.8,9.4,33.7
+,Census Region 2: Midwest,CENS-R2,Missouri,29,"Bates County, MO",29013,23,81160,28.3,18,42.5
+,Census Region 2: Midwest,CENS-R2,Missouri,29,"Benton County, MO",29015,23,100925,22.8,14.4,34.2
+,Census Region 2: Midwest,CENS-R2,Missouri,29,"Bollinger County, MO",29017,13,54339,23.9,12.7,40.9
+,Census Region 2: Midwest,CENS-R2,Missouri,29,"Boone County, MO",29019,227,938138,24.2,21,27.3
+,Census Region 2: Midwest,CENS-R2,Missouri,29,"Buchanan County, MO",29021,162,419824,38.6,32.6,44.5
+,Census Region 2: Midwest,CENS-R2,Missouri,29,"Butler County, MO",29023,80,210220,38.1,30.2,47.4
+,Census Region 2: Midwest,CENS-R2,Missouri,29,"Callaway County, MO",29027,55,224144,24.5,18.5,31.9
+,Census Region 2: Midwest,CENS-R2,Missouri,29,"Camden County, MO",29029,54,221797,24.3,18.3,31.8
+,Census Region 2: Midwest,CENS-R2,Missouri,29,"Cape Girardeau County, MO",29031,51,411166,12.4,9.2,16.3
+,Census Region 2: Midwest,CENS-R2,Missouri,29,"Cass County, MO",29037,114,552443,20.6,16.8,24.4
+,Census Region 2: Midwest,CENS-R2,Missouri,29,"Cedar County, MO",29039,13,73114,17.8,9.5,30.4
+,Census Region 2: Midwest,CENS-R2,Missouri,29,"Christian County, MO",29043,90,465735,19.3,15.5,23.8
+,Census Region 2: Midwest,CENS-R2,Missouri,29,"Clay County, MO",29047,305,1289156,23.7,21,26.3
+,Census Region 2: Midwest,CENS-R2,Missouri,29,"Clinton County, MO",29049,22,106437,20.7,13,31.3
+,Census Region 2: Midwest,CENS-R2,Missouri,29,"Cole County, MO",29051,62,385268,16.1,12.3,20.6
+,Census Region 2: Midwest,CENS-R2,Missouri,29,"Cooper County, MO",29053,10,85058,11.8,5.6,21.6
+,Census Region 2: Midwest,CENS-R2,Missouri,29,"Crawford County, MO",29055,59,114732,51.4,39.1,66.3
+,Census Region 2: Midwest,CENS-R2,Missouri,29,"Dallas County, MO",29059,12,87831,13.7,7.1,23.9
+,Census Region 2: Midwest,CENS-R2,Missouri,29,"DeKalb County, MO",29063,11,53161,20.7,10.3,37
+,Census Region 2: Midwest,CENS-R2,Missouri,29,"Dent County, MO",29065,36,73748,48.8,34.2,67.6
+,Census Region 2: Midwest,CENS-R2,Missouri,29,"Dunklin County, MO",29069,28,138035,20.3,13.5,29.3
+,Census Region 2: Midwest,CENS-R2,Missouri,29,"Franklin County, MO",29071,221,529239,41.8,36.3,47.3
+,Census Region 2: Midwest,CENS-R2,Missouri,29,"Gasconade County, MO",29073,28,73485,38.1,25.3,55.1
+,Census Region 2: Midwest,CENS-R2,Missouri,29,"Greene County, MO",29077,584,1511708,38.6,35.5,41.8
+,Census Region 2: Midwest,CENS-R2,Missouri,29,"Grundy County, MO",29079,11,48734,22.6,11.3,40.4
+,Census Region 2: Midwest,CENS-R2,Missouri,29,"Henry County, MO",29083,27,111780,24.2,15.9,35.1
+,Census Region 2: Midwest,CENS-R2,Missouri,29,"Howard County, MO",29089,10,50588,19.8,9.5,36.4
+,Census Region 2: Midwest,CENS-R2,Missouri,29,"Howell County, MO",29091,37,202365,18.3,12.9,25.2
+,Census Region 2: Midwest,CENS-R2,Missouri,29,"Iron County, MO",29093,22,47780,46,28.9,69.7
+,Census Region 2: Midwest,CENS-R2,Missouri,29,"Jackson County, MO",29095,1381,3585240,38.5,36.5,40.6
+,Census Region 2: Midwest,CENS-R2,Missouri,29,"Jasper County, MO",29097,136,620413,21.9,18.2,25.6
+,Census Region 2: Midwest,CENS-R2,Missouri,29,"Jefferson County, MO",29099,492,1146768,42.9,39.1,46.7
+,Census Region 2: Midwest,CENS-R2,Missouri,29,"Johnson County, MO",29101,39,273579,14.3,10.1,19.5
+,Census Region 2: Midwest,CENS-R2,Missouri,29,"Laclede County, MO",29105,52,181759,28.6,21.4,37.5
+,Census Region 2: Midwest,CENS-R2,Missouri,29,"Lafayette County, MO",29107,33,165491,19.9,13.7,28
+,Census Region 2: Midwest,CENS-R2,Missouri,29,"Lawrence County, MO",29109,38,193202,19.7,13.9,27
+,Census Region 2: Midwest,CENS-R2,Missouri,29,"Lincoln County, MO",29113,113,315447,35.8,29.2,42.4
+,Census Region 2: Midwest,CENS-R2,Missouri,29,"Livingston County, MO",29117,19,72785,26.1,15.7,40.8
+,Census Region 2: Midwest,CENS-R2,Missouri,29,"McDonald County, MO",29119,13,117828,11,5.9,18.9
+,Census Region 2: Midwest,CENS-R2,Missouri,29,"Madison County, MO",29123,19,63068,30.1,18.1,47
+,Census Region 2: Midwest,CENS-R2,Missouri,29,"Maries County, MO",29125,10,42568,23.5,11.3,43.2
+,Census Region 2: Midwest,CENS-R2,Missouri,29,"Marion County, MO",29127,34,142140,23.9,16.6,33.4
+,Census Region 2: Midwest,CENS-R2,Missouri,29,"Miller County, MO",29131,24,127361,18.8,12.1,28
+,Census Region 2: Midwest,CENS-R2,Missouri,29,"Montgomery County, MO",29139,16,57149,28,16,45.5
+,Census Region 2: Midwest,CENS-R2,Missouri,29,"Morgan County, MO",29141,22,108249,20.3,12.7,30.8
+,Census Region 2: Midwest,CENS-R2,Missouri,29,"New Madrid County, MO",29143,24,79059,30.4,19.5,45.2
+,Census Region 2: Midwest,CENS-R2,Missouri,29,"Newton County, MO",29145,69,300044,23,17.9,29.1
+,Census Region 2: Midwest,CENS-R2,Missouri,29,"Pemiscot County, MO",29155,15,74697,20.1,11.2,33.1
+,Census Region 2: Midwest,CENS-R2,Missouri,29,"Perry County, MO",29157,14,95024,14.7,8.1,24.7
+,Census Region 2: Midwest,CENS-R2,Missouri,29,"Pettis County, MO",29159,24,216352,11.1,7.1,16.5
+,Census Region 2: Midwest,CENS-R2,Missouri,29,"Phelps County, MO",29161,115,225620,51,41.7,60.3
+,Census Region 2: Midwest,CENS-R2,Missouri,29,"Pike County, MO",29163,22,88873,24.8,15.5,37.5
+,Census Region 2: Midwest,CENS-R2,Missouri,29,"Platte County, MO",29165,116,550782,21.1,17.2,24.9
+,Census Region 2: Midwest,CENS-R2,Missouri,29,"Polk County, MO",29167,27,163076,16.6,10.9,24.1
+,Census Region 2: Midwest,CENS-R2,Missouri,29,"Pulaski County, MO",29169,131,268242,48.8,40.5,57.2
+,Census Region 2: Midwest,CENS-R2,Missouri,29,"Randolph County, MO",29175,28,121977,23,15.3,33.2
+,Census Region 2: Midwest,CENS-R2,Missouri,29,"Ray County, MO",29177,19,115411,16.5,9.9,25.7
+,Census Region 2: Midwest,CENS-R2,Missouri,29,"St. Charles County, MO",29183,523,2070373,25.3,23.1,27.4
+,Census Region 2: Midwest,CENS-R2,Missouri,29,"Ste. Genevieve County, MO",29186,39,92344,42.2,30,57.7
+,Census Region 2: Midwest,CENS-R2,Missouri,29,"St. Francois County, MO",29187,178,335556,53,45.3,60.8
+,Census Region 2: Midwest,CENS-R2,Missouri,29,"St. Louis County, MO",29189,1804,4961609,36.4,34.7,38
+,Census Region 2: Midwest,CENS-R2,Missouri,29,"Saline County, MO",29195,19,115528,16.4,9.9,25.7
+,Census Region 2: Midwest,CENS-R2,Missouri,29,"Scott County, MO",29201,34,189814,17.9,12.4,25
+,Census Region 2: Midwest,CENS-R2,Missouri,29,"Stoddard County, MO",29207,24,142692,16.8,10.8,25
+,Census Region 2: Midwest,CENS-R2,Missouri,29,"Stone County, MO",29209,40,161437,24.8,17.7,33.7
+,Census Region 2: Midwest,CENS-R2,Missouri,29,"Taney County, MO",29213,106,282831,37.5,30.3,44.6
+,Census Region 2: Midwest,CENS-R2,Missouri,29,"Texas County, MO",29215,59,126769,46.5,35.4,60
+,Census Region 2: Midwest,CENS-R2,Missouri,29,"Vernon County, MO",29217,19,99131,19.2,11.5,29.9
+,Census Region 2: Midwest,CENS-R2,Missouri,29,"Warren County, MO",29219,74,186656,39.6,31.1,49.8
+,Census Region 2: Midwest,CENS-R2,Missouri,29,"Washington County, MO",29221,61,118664,51.4,39.3,66
+,Census Region 2: Midwest,CENS-R2,Missouri,29,"Webster County, MO",29225,36,203442,17.7,12.4,24.5
+,Census Region 2: Midwest,CENS-R2,Missouri,29,"Wright County, MO",29229,17,94999,17.9,10.4,28.7
+,Census Region 2: Midwest,CENS-R2,Missouri,29,"St. Louis city, MO",29510,1408,1438982,97.8,92.7,103
+,Census Region 2: Midwest,CENS-R2,Nebraska,31,"Adams County, NE",31001,22,155413,14.2,8.9,21.4
+,Census Region 2: Midwest,CENS-R2,Nebraska,31,"Box Butte County, NE",31013,10,53367,18.7,9,34.5
+,Census Region 2: Midwest,CENS-R2,Nebraska,31,"Buffalo County, NE",31019,25,252892,9.9,6.4,14.6
+,Census Region 2: Midwest,CENS-R2,Nebraska,31,"Cass County, NE",31025,12,135309,8.9,4.6,15.5
+,Census Region 2: Midwest,CENS-R2,Nebraska,31,"Cheyenne County, NE",31033,10,47294,21.1,10.1,38.9
+,Census Region 2: Midwest,CENS-R2,Nebraska,31,"Dakota County, NE",31043,10,104956,9.5,4.6,17.5
+,Census Region 2: Midwest,CENS-R2,Nebraska,31,"Dodge County, NE",31053,21,185393,11.3,7,17.3
+,Census Region 2: Midwest,CENS-R2,Nebraska,31,"Douglas County, NE",31055,474,2936365,16.1,14.7,17.6
+,Census Region 2: Midwest,CENS-R2,Nebraska,31,"Hall County, NE",31079,27,310170,8.7,5.7,12.7
+,Census Region 2: Midwest,CENS-R2,Nebraska,31,"Lancaster County, NE",31109,221,1629493,13.6,11.8,15.4
+,Census Region 2: Midwest,CENS-R2,Nebraska,31,"Lincoln County, NE",31111,19,168849,11.3,6.8,17.6
+,Census Region 2: Midwest,CENS-R2,Nebraska,31,"Madison County, NE",31119,16,176724,9.1,5.2,14.7
+,Census Region 2: Midwest,CENS-R2,Nebraska,31,"Sarpy County, NE",31153,86,983541,8.7,7,10.8
+,Census Region 2: Midwest,CENS-R2,Nebraska,31,"Scotts Bluff County, NE",31157,22,178080,12.4,7.7,18.7
+,Census Region 2: Midwest,CENS-R2,Nebraska,31,"Seward County, NE",31159,10,87921,11.4,5.5,20.9
+,Census Region 2: Midwest,CENS-R2,North Dakota,38,"Barnes County, ND",38003,16,53490,29.9,17.1,48.6
+,Census Region 2: Midwest,CENS-R2,North Dakota,38,"Benson County, ND",38005,12,29842,40.2,20.8,70.2
+,Census Region 2: Midwest,CENS-R2,North Dakota,38,"Burleigh County, ND",38015,92,497544,18.5,14.9,22.7
+,Census Region 2: Midwest,CENS-R2,North Dakota,38,"Cass County, ND",38017,161,960507,16.8,14.2,19.4
+,Census Region 2: Midwest,CENS-R2,North Dakota,38,"Grand Forks County, ND",38035,52,361078,14.4,10.8,18.9
+,Census Region 2: Midwest,CENS-R2,North Dakota,38,"McKenzie County, ND",38053,40,72003,55.6,39.7,75.6
+,Census Region 2: Midwest,CENS-R2,North Dakota,38,"Morton County, ND",38059,24,166913,14.4,9.2,21.4
+,Census Region 2: Midwest,CENS-R2,North Dakota,38,"Mountrail County, ND",38061,24,48225,49.8,31.9,74
+,Census Region 2: Midwest,CENS-R2,North Dakota,38,"Rolette County, ND",38079,26,61566,42.2,27.6,61.9
+,Census Region 2: Midwest,CENS-R2,North Dakota,38,"Sioux County, ND",38085,19,18978,100.1,60.3,156.3
+,Census Region 2: Midwest,CENS-R2,North Dakota,38,"Stark County, ND",38089,41,164724,24.9,17.9,33.8
+,Census Region 2: Midwest,CENS-R2,North Dakota,38,"Stutsman County, ND",38093,18,106499,16.9,10,26.7
+,Census Region 2: Midwest,CENS-R2,North Dakota,38,"Ward County, ND",38101,77,343166,22.4,17.7,28
+,Census Region 2: Midwest,CENS-R2,North Dakota,38,"Williams County, ND",38105,35,195169,17.9,12.5,24.9
+,Census Region 2: Midwest,CENS-R2,South Dakota,46,"Beadle County, SD",46005,10,96060,10.4,5,19.1
+,Census Region 2: Midwest,CENS-R2,South Dakota,46,"Brookings County, SD",46011,14,178065,7.9,4.3,13.2
+,Census Region 2: Midwest,CENS-R2,South Dakota,46,"Brown County, SD",46013,14,190039,7.4,4,12.4
+,Census Region 2: Midwest,CENS-R2,South Dakota,46,"Codington County, SD",46029,18,143583,12.5,7.4,19.8
+,Census Region 2: Midwest,CENS-R2,South Dakota,46,"Hughes County, SD",46065,13,87872,14.8,7.9,25.3
+,Census Region 2: Midwest,CENS-R2,South Dakota,46,"Lawrence County, SD",46081,15,136462,11,6.2,18.1
+,Census Region 2: Midwest,CENS-R2,South Dakota,46,"Lincoln County, SD",46083,28,350358,8,5.3,11.6
+,Census Region 2: Midwest,CENS-R2,South Dakota,46,"Meade County, SD",46093,19,151331,12.6,7.6,19.6
+,Census Region 2: Midwest,CENS-R2,South Dakota,46,"Minnehaha County, SD",46099,178,1015884,17.5,14.9,20.1
+,Census Region 2: Midwest,CENS-R2,South Dakota,46,"Pennington County, SD",46103,97,574075,16.9,13.7,20.6
+,Census Region 2: Midwest,CENS-R2,South Dakota,46,"Roberts County, SD",46109,19,51146,37.1,22.4,58
+,Census Region 2: Midwest,CENS-R2,South Dakota,46,"Shannon County, SD",46113,30,67969,44.1,29.8,63
+,Census Region 2: Midwest,CENS-R2,South Dakota,46,"Todd County, SD",46121,16,47190,33.9,19.4,55.1
+,Census Region 2: Midwest,CENS-R2,South Dakota,46,"Yankton County, SD",46135,15,116438,12.9,7.2,21.2
+---,,,,,,,,,,,
+"Dataset: Multiple Cause of Death, 2018-2024, Single Race",,,,,,,,,,,
+Query Parameters:,,,,,,,,,,,
+Census Regions: Census Region 2: Midwest (CENS-R2),,,,,,,,,,,
+UCD - Injury Intent: Unintentional; Suicide; Homicide; Undetermined,,,,,,,,,,,
+UCD - Injury Mechanism & All Other Leading Causes: Poisoning,,,,,,,,,,,
+Year/Month: 2020; 2021; 2022; 2023; 2024,,,,,,,,,,,
+Group By: Census Region; State; County,,,,,,,,,,,
+Show Totals: Disabled,,,,,,,,,,,
+Show Zero Values: False,,,,,,,,,,,
+Show Suppressed: False,,,,,,,,,,,
+"Calculate Rates Per: 100,000",,,,,,,,,,,
+Rate Options: Default intercensal populations for years 2001-2009 (except Infant Age Groups),,,,,,,,,,,
+---,,,,,,,,,,,
+Help: See http://wonder.cdc.gov/wonder/help/mcd-expanded.html for more information.,,,,,,,,,,,
+---,,,,,,,,,,,
+"Query Date: Dec 9, 2026 3:58:05 PM",,,,,,,,,,,
+---,,,,,,,,,,,
+"Suggested Citation: Centers for Disease Control and Prevention, National Center for Health Statistics. National Vital Statistics",,,,,,,,,,,
+"System, Mortality 2018-2024 on CDC WONDER Online Database, released in 2026. Data are from the Multiple Cause of Death Files,",,,,,,,,,,,
+"2018-2024, as compiled from data provided by the 57 vital statistics jurisdictions through the Vital Statistics Cooperative",,,,,,,,,,,
+"Program. Accessed at http://wonder.cdc.gov/mcd-icd10-expanded.html on Dec 9, 2026 3:58:05 PM",,,,,,,,,,,
+---,,,,,,,,,,,
+Messages:,,,,,,,,,,,
+1. Totals are not available for these results due to suppression constraints. More Information:,,,,,,,,,,,
+http://wonder.cdc.gov/wonder/help/faq.html#Privacy.,,,,,,,,,,,
+2. Rows with zero Deaths are hidden. Use Quick Options above to show zero rows.,,,,,,,,,,,
+3. Rows with suppressed Deaths are hidden. Use Quick Options above to show suppressed rows.,,,,,,,,,,,
+---,,,,,,,,,,,
+Caveats:,,,,,,,,,,,
+1. Deaths and population estimates are reported separately for St. Louis City (FIPS code 29510) and county (FIPS code 29189).,,,,,,,,,,,
+2. Data are Suppressed when the data meet the criteria for confidentiality constraints. More information:,,,,,,,,,,,
+http://wonder.cdc.gov/wonder/help/mcd-expanded.html#Assurance of Confidentiality.,,,,,,,,,,,
+3. The method used to calculate 95% confidence intervals is documented here: More information:,,,,,,,,,,,
+http://wonder.cdc.gov/wonder/help/mcd-expanded.html#Confidence-Intervals.,,,,,,,,,,,
+"4. The population figures for year 2024 are single-race estimates of the July 1 resident population, from the Vintage 2024",,,,,,,,,,,
+"postcensal series released by the Census Bureau on June 27, 2024. The 2024 series is based on the Modified Blended Base produced",,,,,,,,,,,
+"by the US Census Bureau in lieu of the April 1, 2020 decennial population count. The Modified Blended Base consists of the blend",,,,,,,,,,,
+"of Vintage 2020 postcensal population estimates for April 1, 2020, 2020 Demographic Analysis Estimates, and 2020 Census data",,,,,,,,,,,
+from the internal Census Edited File (CEF). The population figures for year 2023 are single-race estimates of the July 1,,,,,,,,,,,
+"resident population, from the Vintage 2023 postcensal series released by the Census Bureau on June 27, 2024. The 2023 series is",,,,,,,,,,,
+"based on the Modified Blended Base produced by the US Census Bureau in lieu of the April 1, 2020 decennial population count. The",,,,,,,,,,,
+"Modified Blended Base consists of the blend of Vintage 2020 postcensal population estimates for April 1, 2020, 2020 Demographic",,,,,,,,,,,
+"Analysis Estimates, and 2020 Census data from the internal Census Edited File (CEF). The population figures for years 2022 are",,,,,,,,,,,
+"single-race estimates of the July 1 resident population, from the Vintage 2022 postcensal series released by the Census Bureau",,,,,,,,,,,
+"on June 22, 2023. The 2022 series is based on the Modified Blended Base produced by the US Census Bureau in lieu of the April 1,",,,,,,,,,,,
+2020 decennial population count. The Modified Blended Base consists of the blend of Vintage 2020 postcensal population estimates,,,,,,,,,,,
+"for April 1, 2020, 2020 Demographic Analysis Estimates, and 2020 Census data from the internal Census Edited File (CEF). The",,,,,,,,,,,
+"population figures for year 2021 are single-race estimates of the July 1 resident population, based on the Blended Base produced",,,,,,,,,,,
+"by the US Census Bureau in lieu of the April 1, 2020 decennial population count, from the Vintage 2021 postcensal series",,,,,,,,,,,
+"released by the Census Bureau on June 30, 2022. The population figures for year 2020 are single-race estimates of the July 1",,,,,,,,,,,
+"resident population, from the Vintage 2020 postcensal series based on April 2010 Census, released by the Census Bureau on July",,,,,,,,,,,
+"27, 2021. The population figures for year 2019 are single-race estimates of the July 1 resident population, from the Vintage",,,,,,,,,,,
+"2019 postcensal series based on April 2010 Census, released by the Census Bureau on June 25, 2020. The population figures for",,,,,,,,,,,
+"year 2018 are single-race estimates of the July 1 resident population, from the Vintage 2018 postcensal series based on April",,,,,,,,,,,
+"2010 Census, released by the Census Bureau on June 20, 2019. More information:",,,,,,,,,,,
+http://wonder.cdc.gov/wonder/help/mcd-expanded.html#Population Data.,,,,,,,,,,,
+5. The population figures used in the calculation of death rates for the age group 'under 1 year' are the estimates of the,,,,,,,,,,,
+resident population that is under one year of age. More information: http://wonder.cdc.gov/wonder/help/mcd-expanded.html#Age,,,,,,,,,,,
+Group.,,,,,,,,,,,
+"6. After the creation of the final 2023 dataset, North Carolina updated the cause of death information for over 900 death",,,,,,,,,,,
+"certificates to include a cause of death code indicating drug overdose (ICD-10 underlying cause-of-death codes: X40-X44,",,,,,,,,,,,
+"X60-X64, X85, and Y10-Y14). Jurisdictions can continue to update death certificates after the closing of the mortality file. As",,,,,,,,,,,
+"a result, users should consider that the actual death count for drug overdose deaths for North Carolina in 2023 is over 4,400",,,,,,,,,,,
+"deaths, with a crude rate of approximately 41.0 per 100,000 population, and an age-adjusted rate of approximately 42.1 per",,,,,,,,,,,
+"100,000 population. These deaths will not be updated on the final mortality datasets.",,,,,,,,,,,
