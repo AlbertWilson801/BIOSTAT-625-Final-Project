@@ -1,6 +1,8 @@
 library(dplyr)
 library(readxl)
 library(readr)
+install.packages("ggplot2")
+
 
 data_2015_2019<-read_csv("C:/Users/bertw/OneDrive/Desktop/BIOSTAT 625 Computing With Big Data/BIOSTAT 625 Final Project_Albert Wilson/BIOSTAT-625-Final-Project/Drug Overdose Related Deaths in Midwest 2015-2019.csv")
 data_2020_2024 <- read_csv("C:/Users/bertw/OneDrive/Desktop/BIOSTAT 625 Computing With Big Data/BIOSTAT 625 Final Project_Albert Wilson/BIOSTAT-625-Final-Project/Drug Overdose Related Deaths in Midwest 2020-2024.csv")
@@ -140,6 +142,30 @@ head(matched_data)
 summary(matched_data$Change_in_OD_Deaths)
 summary(matched_data$Percent_Change_in_OD_Deaths)
 
+
+library(ggplot2)
+library(tidyr)
+plot<- pivot_longer(
+  matched_data,
+  cols = c(Deaths_2015_2019, Deaths_2020_2024),
+  names_to = "Period",
+  values_to = "Deaths"
+)
+
+ggplot(plot, aes(x = Period, y = Deaths)) + 
+  geom_boxplot() + 
+  labs(
+    title = "County-Level Drug Overdose Deaths Pre-Covid Vs. Post Covid",
+    x = "Time in Years",
+    y = "Number of Drug Overdose Deaths"
+  ) +
+  scale_x_discrete(
+    labels = c(
+      Deaths_2015_2019 = "Pre-Covid (2015-2019)",
+      Deaths_2020_2024 = "2020 - 2024"
+    )
+  ) +
+  theme_minimal()
 
 sum(duplicated(matched_data$FIPS))
 length(unique(matched_data$FIPS))
