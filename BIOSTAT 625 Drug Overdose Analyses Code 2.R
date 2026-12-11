@@ -1,5 +1,5 @@
 library(dplyr)
-library(readxl)
+#library(readxl)
 library(readr)
 install.packages("ggplot2")
 
@@ -21,6 +21,8 @@ data_2020_2024$Deaths <- as.numeric(data_2020_2024$Deaths)
 summary(data_2015_2019$Deaths)
 summary(data_2020_2024$Deaths)
 
+sum(data_2015_2019$Deaths)
+sum(data_2020_2024$Deaths)
 
 #Tables
 #2015-2019 (Pre-Covid)
@@ -47,7 +49,9 @@ mean(data_2020_2024$Deaths, na.rm = TRUE)
 sd(data_2020_2024$Deaths, na.rm = TRUE)
 sum(!is.na(data_2020_2024$Deaths))
 
-
+#Data Cleaning(Organizing by State, County, State code, County Code, and Deaths)
+#Deleting Duplicates and Missing Data
+#FIPS = Federal Information Processing Standards. This was used because some states had the same county names.
 data_2015_2019$FIPS <- paste(
   data_2015_2019$`State Code`,
   data_2015_2019$`County Code`,
@@ -128,9 +132,9 @@ print(unmatched_2020_2024, n = Inf)
 
 colSums(is.na(matched_data))
 
-nrow(matched_data)
-head(matched_data)
-str(matched_data)
+#nrow(matched_data)
+#head(matched_data)
+#str(matched_data)
 
 matched_data$Change_in_OD_Deaths<- 
   matched_data$Deaths_2020_2024 -matched_data$Deaths_2015_2019
@@ -142,7 +146,7 @@ head(matched_data)
 summary(matched_data$Change_in_OD_Deaths)
 summary(matched_data$Percent_Change_in_OD_Deaths)
 
-
+#install.packages("ggplot2")
 library(ggplot2)
 library(tidyr)
 plot<- pivot_longer(
@@ -150,6 +154,12 @@ plot<- pivot_longer(
   cols = c(Deaths_2015_2019, Deaths_2020_2024),
   names_to = "Period",
   values_to = "Deaths"
+)
+
+quantile(
+  plot$Deaths,
+  probs = c(0.50, 0.75, 0.90, 0.95, 0.99),
+  na.rm = TRUE
 )
 
 ggplot(plot, aes(x = Period, y = Deaths)) + 
@@ -164,7 +174,8 @@ ggplot(plot, aes(x = Period, y = Deaths)) +
       Deaths_2015_2019 = "Pre-Covid (2015-2019)",
       Deaths_2020_2024 = "2020 - 2024"
     )
-  ) +
+  ) + 
+  
   theme_minimal()
 
 sum(duplicated(matched_data$FIPS))
