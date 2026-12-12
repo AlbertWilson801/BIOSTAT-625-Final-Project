@@ -26,7 +26,6 @@ sum(data_2020_2024$Deaths)
 
 #Tables
 #2015-2019 (Pre-Covid/Pre-Pandemic)
-
 top10_2015_2019<- data_2015_2019 %>%
   filter(!is.na(`County Code`))%>%
   arrange(desc(Deaths))%>%
@@ -39,7 +38,6 @@ sd(data_2015_2019$Deaths, na.rm = TRUE)
 sum(!is.na(data_2015_2019$Deaths))
 
 #2020-2024 (Covid/Pandemic Era)
-
 top10_2020_2024<- data_2020_2024 %>%
   filter(!is.na(`County Code`))%>%
   arrange(desc(Deaths))%>%
@@ -54,7 +52,6 @@ sum(!is.na(data_2020_2024$Deaths))
 #Data Cleaning(Organizing by State, County, State code, County Code, and Deaths)
 #Deleting Duplicates and Missing Data
 #FIPS = Federal Information Processing Standards. This was used because some states had the same county names.
-
 data_2015_2019$FIPS <- paste(
   data_2015_2019$`State Code`,
   data_2015_2019$`County Code`,
