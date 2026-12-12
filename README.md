@@ -55,6 +55,6 @@ and paired t-test used to display the results.
 
 
 # Key Findings
-The analysis involved 585 matched Midwestern counties. After running the paired t.test() analysis function (t= 4.881, p = 1.326e^-6), 
+The analysis involved 585 matched Midwestern counties. After running the paired t.test() analysis function (t= 4.881, p = 1.362e^-6), 
 it is concluded that the average county-level number of drug overdose deaths differed significantly during the pandemic period than 
 the pre-pandemic period. 
