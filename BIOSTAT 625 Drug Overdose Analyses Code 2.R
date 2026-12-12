@@ -25,7 +25,8 @@ sum(data_2015_2019$Deaths)
 sum(data_2020_2024$Deaths)
 
 #Tables
-#2015-2019 (Pre-Covid)
+#2015-2019 (Pre-Covid/Pre-Pandemic)
+
 top10_2015_2019<- data_2015_2019 %>%
   filter(!is.na(`County Code`))%>%
   arrange(desc(Deaths))%>%
@@ -37,7 +38,8 @@ mean(data_2015_2019$Deaths, na.rm = TRUE)
 sd(data_2015_2019$Deaths, na.rm = TRUE)
 sum(!is.na(data_2015_2019$Deaths))
 
-#2020-2024 (Post-Covid)
+#2020-2024 (Covid/Pandemic Era)
+
 top10_2020_2024<- data_2020_2024 %>%
   filter(!is.na(`County Code`))%>%
   arrange(desc(Deaths))%>%
@@ -52,6 +54,7 @@ sum(!is.na(data_2020_2024$Deaths))
 #Data Cleaning(Organizing by State, County, State code, County Code, and Deaths)
 #Deleting Duplicates and Missing Data
 #FIPS = Federal Information Processing Standards. This was used because some states had the same county names.
+
 data_2015_2019$FIPS <- paste(
   data_2015_2019$`State Code`,
   data_2015_2019$`County Code`,
@@ -108,6 +111,7 @@ data1 <- data_2015_2019[!duplicated(data_2015_2019$FIPS), ]
 data2 <- data_2020_2024[!duplicated(data_2020_2024$FIPS), ]
 
 # Match counties
+
 matched_data <- merge(
   data1[, c("FIPS", "Deaths")],
   data2[, c("FIPS", "Deaths")],
@@ -136,8 +140,14 @@ colSums(is.na(matched_data))
 #head(matched_data)
 #str(matched_data)
 
+#Mean Differences
+
 matched_data$Change_in_OD_Deaths<- 
   matched_data$Deaths_2020_2024 -matched_data$Deaths_2015_2019
+
+mean(matched_data$Change_in_OD_Deaths)
+sd(matched_data$Change_in_OD_Deaths)
+length(matched_data$Change_in_OD_Deaths)
 
 matched_data$Percent_Change_in_OD_Deaths<- (
   matched_data$Change_in_OD_Deaths / matched_data$Deaths_2015_2019
@@ -146,7 +156,9 @@ head(matched_data)
 summary(matched_data$Change_in_OD_Deaths)
 summary(matched_data$Percent_Change_in_OD_Deaths)
 
+#Creating a box and whisker plot. The box and whisker plot will look compressed due to heavy outliers
 #install.packages("ggplot2")
+
 library(ggplot2)
 library(tidyr)
 plot<- pivot_longer(
@@ -182,6 +194,7 @@ sum(duplicated(matched_data$FIPS))
 length(unique(matched_data$FIPS))
 # Remove missing death counts
 
+#Hypothesis Testing. Paired t-test
 
 t.test(
   matched_data$Deaths_2020_2024,
