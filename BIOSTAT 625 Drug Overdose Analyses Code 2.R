@@ -9,6 +9,7 @@ data_2020_2024 <- read_csv("C:/Users/bertw/OneDrive/Desktop/BIOSTAT 625 Computin
 
 
 #Descriptive Statistics
+
 summary(data_2015_2019$Deaths)
 summary(data_2020_2024$Deaths)
 
