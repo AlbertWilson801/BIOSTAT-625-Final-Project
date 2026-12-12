@@ -108,8 +108,7 @@ nrow(data_2020_2024)
 data1 <- data_2015_2019[!duplicated(data_2015_2019$FIPS), ]
 data2 <- data_2020_2024[!duplicated(data_2020_2024$FIPS), ]
 
-# Match counties
-
+# Matching counties
 matched_data <- merge(
   data1[, c("FIPS", "Deaths")],
   data2[, c("FIPS", "Deaths")],
@@ -190,8 +189,10 @@ ggplot(plot, aes(x = Period, y = Deaths)) +
 
 sum(duplicated(matched_data$FIPS))
 length(unique(matched_data$FIPS))
+
 # Remove missing death counts
 matched_data <- na.omit(matched_data)
+
 #Hypothesis Testing. Paired t-test
 t.test(
   matched_data$Deaths_2020_2024,
