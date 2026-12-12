@@ -1,6 +1,5 @@
-# Drug Overdose Related Deaths Across the Midwest
+## Drug Overdose Related Deaths Across the Midwest
 
-\vspace{0.5cm}
 
 # Project Overview
 This Project focuses on Drug Overdose Related Deaths across the Midwest. 
