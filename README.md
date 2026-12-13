@@ -8,7 +8,7 @@ This Project focuses on Drug Overdose Related Deaths across the Midwest.
 Specifically, the goal of this project is to determine was to determine 
 whether the average county-level number of drug overdose deaths differed 
 significantly between the pre-pandemic period (2015-2019) and the 
-pandemic period (2020-2024).
+pandemic-to-post-pandemic period (2020-2024).
 
 <br><br>
 
@@ -16,7 +16,7 @@ pandemic period (2020-2024).
 # Research Question
 Did the average county-level number of drug overdose deaths across counties in the 
 Midwest differ significantly between the pre-pandemic period (2015-2019) and the 
-pandemic period (2020-2024)?
+pandemic-to-post-pandemic period (2020-2024)?
 
 <br><br>
 
@@ -43,6 +43,7 @@ The Repository contains the following files:
 1. Drug Overdose Related Deaths in Midwest 2015-2019
 2. Drug Overdose Related Deaths in Midwest 2020-2024
 3. BIOSTAT 625 Final Project Final Code.R
+4. Albert Wilson BIOSTAT 625 Final Project Report.Rmd
    
 
 <br><br>
@@ -56,5 +57,5 @@ and paired t-test used to display the results.
 
 # Key Findings
 The analysis involved 585 matched Midwestern counties. After running the paired t.test() analysis function (t= 4.881, p = 1.362e^-6), 
-it is concluded that the average county-level number of drug overdose deaths differed significantly during the pandemic period than 
-the pre-pandemic period. 
+it is concluded that the average county-level number of drug overdose deaths differed significantly during the pandemic-to-post-pandemic
+period than the pre-pandemic period. 
