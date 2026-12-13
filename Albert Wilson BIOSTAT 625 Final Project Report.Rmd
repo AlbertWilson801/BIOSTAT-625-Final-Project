@@ -1,0 +1,288 @@
+---
+title: "BIOSTAT 625 Drug Overdose Deaths Across Midwestern Counties Final Report"
+author: "Albert Wilson"
+date: "12-13-2026"
+output: pdf_document
+---
+```{r setup, include= FALSE}
+knitr::opts_chunk$set(
+  echo = FALSE,
+  message = FALSE,
+  warning = FALSE,
+  dev = "png"
+)
+library(dplyr)
+library(readr)
+library(tidyr)
+library(ggplot2)
+```
+# Abstract
+
+This project focuses on drug overdose-related deaths across counties in the twelve Midwestern states: Illinois, Indiana, Michigan, Ohio, Wisconsin, Iowa, Kansas, Minnesota, Missouri, Nebraska, North Dakota and South Dakota. The goal of this project was to determine whether the average county-level number of drug overdose deaths differed significantly between the pre-pandemic period (2015-2019) and the pandemic-to-post-pandemic period (2020-2024). Data were obtained from the Centers for Disease Control and Prevention (CDC) Wonder database. County-level observations from both the pre-pandemic and pandemic-to-post-pandemic eras were matched using Federal Information Processing Standards (FIPS) codes, resulting in 585 counties with complete observations for both eras. Descriptive statistics and hypothesis testing through the use of a paired t-test were used to examine the differences in overdose deaths. Results showed that the average county-level number of overdose deaths in the Midwest counties differed significantly between the two periods. These findings highlight the importance of public health surveillance, interventions, and prevention efforts.
+
+
+# Introduction
+
+A drug overdose occurs when an individual is exposed to toxic dosage amount of a drug, resulting in harmful effects and even death. Drug overdose deaths have become a significant public health issue in the United States. Since 1979, drug overdose has increased exponentially and has accelerated during the COVID-19 pandemic (Kiang, Humphreys, 2025). According to the Centers for Disease Control and Prevention (CDC), 91,799 drug overdose deaths occurred in 2020, which represents a 30% increase from 2019, which began accelerating since COVID-19 became a national emergency. Because of this, most states issued a lockdown in order to reduce the spread of the disease. While this may have been a safe protocol, it led to social and economic consequences such as depression and healthcare disruption, which can potentially increase drug overdose risk (Tanz, et. al, 2022). 
+
+
+# Research Question  
+
+Did the average county-level number of drug overdose deaths across counties in the Midwest differ significantly between the pre-pandemic period (2015-2019) and the pandemic-to-post-pandemic period (2020-2024)?
+
+
+# Methods
+
+Two county-level data sets were queried from CDC Wonder and exported into CSV format, representing drug overdose-related deaths during the pre-pandemic (2015-2019) and pandemic-to-post-pandemic (2020-2024) eras. The exported data sets were exported into R for data cleaning and statistical analysis. The data cleaning process involved removing duplicates, removing missing or unreliable data and matching counties, since some states contained counties with the same names. 
+
+# Computational Challenges
+
+Data Cleaning: Converting death counts to numeric values and identifying geographical identifiers
+
+County Identification: Using FIPS codes since some states share the same county names.
+
+County Matching: Identifying the 585 counties present in both studies
+
+Missing Data: Some counties and states contained missing or unreliable data. 
+
+# Statistical Analysis
+
+Descriptive Statistics were calculated to summarize county-level drug overdose deaths during both eras, including the mean, median, standard deviation, and sum of deaths. Box plots were created by the use of the ggplot2 function to visualize the distributions of county-level death counts and identify potential outliers.
+A paired t-test was conducted at a significance level of 0.05 to determine whether the average county-level number of drug overdose related deaths differed between the pre-pandemic and pandemic-to-post pandemic periods.
+
+\vspace{0.5cm}
+
+```{r import-data}
+
+data_2015_2019 <- read_csv("Drug Overdose Related Deaths in Midwest 2015-2019.csv")
+
+data_2020_2024 <- read_csv("Drug Overdose Related Deaths in Midwest 2020-2024.csv")
+
+data_2015_2019$Deaths <- as.numeric(data_2015_2019$Deaths)
+data_2020_2024$Deaths <- as.numeric(data_2020_2024$Deaths)
+
+data_2015_2019$FIPS <- paste(
+  data_2015_2019$`State Code`,
+  data_2015_2019$`County Code`,
+  sep = "-"
+)
+
+data_2020_2024$FIPS <- paste(
+  data_2020_2024$`State Code`,
+  data_2020_2024$`County Code`,
+  sep = "-"
+)
+
+data_2015_2019 <- data_2015_2019 %>%
+  filter(!is.na(County))
+
+data_2020_2024 <- data_2020_2024 %>%
+  filter(!is.na(County))
+
+data_2015_2019 <- data_2015_2019[
+  !duplicated(data_2015_2019$FIPS), ]
+
+data_2020_2024 <- data_2020_2024[
+  !duplicated(data_2020_2024$FIPS), ]
+
+matched_data <- merge(
+  data_2015_2019[, c("FIPS", "Deaths")],
+  data_2020_2024[, c("FIPS", "Deaths")],
+  by = "FIPS",
+  suffixes = c("_2015_2019", "_2020_2024")
+)
+
+matched_data <- matched_data[
+  complete.cases(matched_data), ]
+```
+
+
+```{r descriptive-statistics}
+# Descriptive Statistics (Pre-COVID Era)
+descriptive_table <- data.frame(
+  check.names = FALSE,
+  Statistic = c(
+    "Minimum",
+    "1st Quartile",
+    "Median",
+    "Mean",
+    "3rd Quartile",
+    "Maximum",
+    "Standard Deviation",
+    "Total Deaths"
+  ),
+  `2015-2019` = c(
+    min(data_2015_2019$Deaths, na.rm = TRUE),
+    quantile(data_2015_2019$Deaths, 0.25, na.rm = TRUE),
+    median(data_2015_2019$Deaths, na.rm = TRUE),
+    mean(data_2015_2019$Deaths, na.rm = TRUE),
+    quantile(data_2015_2019$Deaths, 0.75, na.rm = TRUE),
+    max(data_2015_2019$Deaths, na.rm = TRUE),
+    sd(data_2015_2019$Deaths, na.rm = TRUE),
+    sum(data_2015_2019$Deaths, na.rm = TRUE)
+  ),
+  `2020-2024` = c(
+    min(data_2020_2024$Deaths, na.rm = TRUE),
+    quantile(data_2020_2024$Deaths, 0.25, na.rm = TRUE),
+    median(data_2020_2024$Deaths, na.rm = TRUE),
+    mean(data_2020_2024$Deaths, na.rm = TRUE),
+    quantile(data_2020_2024$Deaths, 0.75, na.rm = TRUE),
+    max(data_2020_2024$Deaths, na.rm = TRUE),
+    sd(data_2020_2024$Deaths, na.rm = TRUE),
+    sum(data_2020_2024$Deaths, na.rm = TRUE)
+  )
+)
+
+knitr::kable(
+  descriptive_table,
+  digits = 2,
+  caption = "Descriptive Statistics of County-Level Drug Overdose Deaths",
+  booktabs = TRUE,
+  align = c("l", "r", "r")
+)
+```
+\vspace{0.5cm}
+
+```{r, echo = FALSE, out.width = "70%", fig.align = "center"}
+plot<- pivot_longer(
+  matched_data,
+  cols = c(Deaths_2015_2019, Deaths_2020_2024),
+  names_to = "Period",
+  values_to = "Deaths"
+)
+
+
+ggplot(plot, aes(x = Period, y = Deaths)) + 
+  geom_boxplot() + 
+  labs(
+    title = "County-Level Drug Overdose Deaths",
+    x = "Periods (Pre Pandemic Vs. Pandemic-to-Post-Pandemic)",
+    y = "Number of Drug Overdose Deaths"
+  ) +
+  scale_x_discrete(
+    labels = c(
+      Deaths_2015_2019 = "Pre-Pandemic (2015-2019)",
+      Deaths_2020_2024 = "Pandemic-to-Post-Pandemic (2020 - 2024)"
+    )
+  ) + 
+ 
+  
+  theme_minimal() +
+  theme(
+    plot.title = element_text(size = 10, hjust=0.5)
+  )
+
+
+
+
+```
+
+
+# Calculations
+
+\vspace{0.01cm}
+## Paired Sample t-test
+
+\vspace{0.5cm}
+$$
+t = \frac{\bar{d} -\mu_d}{s_d / \sqrt{n}}
+$$
+\vspace{0.5cm}
+
+t= statistic
+
+$\bar{d}$ = mean of the paired differences 
+
+$\mu_d$ = Popluation Mean Difference
+
+$s_d$ = Standard Deviation of the paired differences
+
+n = number of county pairs
+
+\vspace{0.5cm}
+
+$$
+t = \frac{38.6359}{191.4415/ \sqrt{585}} 
+$$
+\vspace{0.2cm}
+
+$$
+t \approx 4.881
+$$
+
+\vspace{0.5cm}
+
+# Confidence Interval
+
+Formula: 
+\vspace{0.5cm}
+$$
+\bar{d} \pm t_{\alpha/2, \,n-1}
+\left(\frac{s_d}{\sqrt{n}}\right)
+$$
+
+\vspace{0.5cm}
+$$
+38.6359 \pm 1.96
+\left(\frac{191.4415}{\sqrt{585}}\right)
+\approx (23.1, \ 54.2)
+$$
+\vspace{0.3cm}
+
+# Results
+
+t = 4.881
+
+Degrees of freedom = 584
+
+p-value = $1.362e^{-6}$
+
+95% Confidence Interval: (23.1, 54.2)
+
+After conducting the t-test, since the p-value is much less than 0.05, we can reject the null hypothesis. In other words, we can conclude that average county-level number of drug overdose deaths differed significantly between the pre-pandemic period (2015-2019) and the pandemic-to-post-pandemic period (2020-2024).
+
+
+\newpage
+
+# Limitations
+
+Some counties had missing, duplicated, or unreliable data and were excluded from the analysis. Additionally, the analysis focused on counties that could be matched across both periods, which may limit the generalization of the findings. The comparison also combines five years into each study period and does not examine annual fluctuations in overdose deaths.
+
+
+# Conclusion
+
+This study found a statistically significant increase in county-level drug overdose deaths between the pre-pandemic and pandemic-to-post-pandemic periods across the matched Midwestern counties. The matched counties experienced roughly 38.6359 more overdose deaths in the pandemic-to-post-pandemic period compared to the pre-pandemic period. However, these findings do not establish that the COVID-19 pandemic directly caused the increase in overdose deaths. Future research could examine differences among individual states, individual cities, annual changes in overdose mortality, and other factors that may have contributed to these increases.
+
+
+
+\newpage
+
+# References
+
+
+
+1. Kiang MV, Humphreys K. Recent Drug Overdose Mortality Decline Compared With Pre–COVID-19 Trend. JAMA Netw Open. 2025;8(2):e2458090. doi:10.1001/jamanetworkopen.2024.58090.
+
+2. Tanz, L. J., Dinwiddie, A.T., Snodgrass, S., O'Donnell, J., Mattson, C.L.& Davis, N. L. (2022). A qualitative assessment of circumstances surrounding drug overdose deaths during the early stages of the COVID-19 pandemic. Centers for Disease Control and Prevention. 
+https://www.cdc.gov/overdose-prevention/media/pdfs/SUDORS-Data-Brief-2.pdf
+
+
+3. Centers for Disease Control and Prevention. (n.d.). CDC WONDER. Wide-ranging online data for epidemiologic research. U.S. Department of Health and Human Services.
+https://wonder.cdc.gov/
+
+
+\vspace{0.5cm}
+
+# Contribution Statement
+I, Albert Wilson, independently queried the data from CDC Wonder, worked on the data cleaning, county matching, descriptive statistics, and the statistical analysis.
+
+\vspace{0.5cm}
+# AI Disclosure 
+
+ChatGPT was used to troubleshoot coding errors, explaining programming functions, and clarifying statistical calculations by making sure they were correct. 
+
+
+\vspace{0.5cm}
+# Link to GitHub Repository:
+https://github.com/AlbertWilson801/BIOSTAT-625-Final-Project/tree/main
+
