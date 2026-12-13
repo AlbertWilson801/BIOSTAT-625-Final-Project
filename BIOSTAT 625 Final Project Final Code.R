@@ -25,7 +25,7 @@ summary(data_2020_2024$Deaths)
 sum(data_2015_2019$Deaths)
 sum(data_2020_2024$Deaths)
 
-#Tables
+#Tables For Data
 #2015-2019 (Pre-Covid/Pre-Pandemic)
 top10_2015_2019<- data_2015_2019 %>%
   filter(!is.na(`County Code`))%>%
