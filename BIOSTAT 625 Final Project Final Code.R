@@ -38,7 +38,7 @@ mean(data_2015_2019$Deaths, na.rm = TRUE)
 sd(data_2015_2019$Deaths, na.rm = TRUE)
 sum(!is.na(data_2015_2019$Deaths))
 
-#2020-2024 (Covid/Pandemic Era)
+#2020-2024 (Pandemic-to-Post-Pandemic Era)
 top10_2020_2024<- data_2020_2024 %>%
   filter(!is.na(`County Code`))%>%
   arrange(desc(Deaths))%>%
@@ -174,14 +174,14 @@ quantile(
 ggplot(plot, aes(x = Period, y = Deaths)) + 
   geom_boxplot() + 
   labs(
-    title = "County-Level Drug Overdose Deaths Pre-Covid Vs. Post Covid",
-    x = "Time in Years",
+    title = "County-Level Drug Overdose Deaths",
+    x = "Periods (Pre Pandemic Vs. Pandemic-to-Post-Pandemic)",
     y = "Number of Drug Overdose Deaths"
   ) +
   scale_x_discrete(
     labels = c(
       Deaths_2015_2019 = "Pre-Covid (2015-2019)",
-      Deaths_2020_2024 = "2020 - 2024"
+      Deaths_2020_2024 = "Pandemic-to-Post-Pandemic (2020 - 2024)"
     )
   ) + 
   
