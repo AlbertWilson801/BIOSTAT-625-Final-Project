@@ -197,7 +197,7 @@ $\mu_d$ = Popluation Mean Difference
 
 $s_d$ = Standard Deviation of the paired differences
 
-n = number of county pairs
+n = number of county pairs (sample size)
 
 \vspace{0.5cm}
 
@@ -239,10 +239,9 @@ p-value = $1.362e^{-6}$
 
 95% Confidence Interval: (23.1, 54.2)
 
-After conducting the t-test, since the p-value is much less than 0.05, we can reject the null hypothesis. In other words, we can conclude that average county-level number of drug overdose deaths differed significantly between the pre-pandemic period (2015-2019) and the pandemic-to-post-pandemic period (2020-2024).
+The paired t-test was conducted to determine whether county-level overdose deaths differed between two periods. This test was selected since the same counties were matched across Aboth periods, allowing for comparisons of changes in drug overdose deaths within each country. After conducting the t-test, since the p-value is much less than 0.05, we can reject the null hypothesis. In other words, we can conclude that average county-level number of drug overdose deaths differed significantly between the pre-pandemic period (2015-2019) and the pandemic-to-post-pandemic period (2020-2024).
 
-
-\newpage
+\vspace{0.5cm}
 
 # Limitations
 
