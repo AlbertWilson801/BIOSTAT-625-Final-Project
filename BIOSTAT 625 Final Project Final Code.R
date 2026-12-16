@@ -3,10 +3,15 @@ library(dplyr)
 library(readr)
 install.packages("ggplot2")
 
-
+#File Path from my computer
 data_2015_2019<-read_csv("C:/Users/bertw/OneDrive/Desktop/BIOSTAT 625 Computing With Big Data/BIOSTAT 625 Final Project_Albert Wilson/BIOSTAT-625-Final-Project/Drug Overdose Related Deaths in Midwest 2015-2019.csv")
 data_2020_2024 <- read_csv("C:/Users/bertw/OneDrive/Desktop/BIOSTAT 625 Computing With Big Data/BIOSTAT 625 Final Project_Albert Wilson/BIOSTAT-625-Final-Project/Drug Overdose Related Deaths in Midwest 2020-2024.csv")
 
+#For anyone else to view 
+data_2015_2019<-read_csv("Drug Overdose Related Deaths in Midwest 2015-2019.csv") 
+data_2020_2024<-read_csv("Drug Overdose Related Deaths in Midwest 2020-2024.csv")
+View(data_2015_2019)
+View(data_2020_2024)
 
 #Descriptive Statistics
 
