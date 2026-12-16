@@ -1,7 +1,7 @@
 ---
-title: "BIOSTAT 625 Drug Overdose Deaths Across Midwestern Counties Final Report"
+title: "County-Level Drug Overdose Deaths Across the Midwest: A Comparison Of Pre-Pandemic and Pandemic-to-Post-Pandemic Periods"
 author: "Albert Wilson"
-date: "12-13-2026"
+date: "12-16-2026"
 output: pdf_document
 ---
 ```{r setup, include= FALSE}
@@ -48,7 +48,7 @@ Missing Data: Some counties and states contained missing or unreliable data.
 # Statistical Analysis
 
 Descriptive Statistics were calculated to summarize county-level drug overdose deaths during both eras, including the mean, median, standard deviation, and sum of deaths. Box plots were created by the use of the ggplot2 function to visualize the distributions of county-level death counts and identify potential outliers.
-A paired t-test was conducted at a significance level of 0.05 to determine whether the average county-level number of drug overdose related deaths differed between the pre-pandemic and pandemic-to-post pandemic periods.
+A paired t-test was conducted at a significance level of 0.05 to determine whether the average county-level number of drug overdose related deaths differed between the pre-pandemic and pandemic-to-post-pandemic periods.
 
 \vspace{0.5cm}
 
@@ -141,6 +141,8 @@ knitr::kable(
   align = c("l", "r", "r")
 )
 ```
+Note: The descriptive statistics summarize all available county-level observations for each period.
+
 \vspace{0.5cm}
 
 ```{r, echo = FALSE, out.width = "70%", fig.align = "center"}
@@ -177,11 +179,14 @@ ggplot(plot, aes(x = Period, y = Deaths)) +
 
 ```
 
+Note: The box plots appear compressed due to extreme outliers.  
 
+\vspace{0.5cm}
 # Calculations
 
 \vspace{0.01cm}
 ## Paired Sample t-test
+Note: The paired t-test was conducted using the 585 counties with complete observations in both periods.
 
 \vspace{0.5cm}
 $$
@@ -210,7 +215,7 @@ $$
 t \approx 4.881
 $$
 
-\vspace{0.5cm}
+\newpage
 
 # Confidence Interval
 
@@ -239,7 +244,7 @@ p-value = $1.362e^{-6}$
 
 95% Confidence Interval: (23.1, 54.2)
 
-The paired t-test was conducted to determine whether county-level overdose deaths differed between two periods. This test was selected since the same counties were matched across both periods, allowing for comparisons of changes in drug overdose deaths within each country. After conducting the t-test, since the p-value is much less than 0.05, we can reject the null hypothesis. In other words, we can conclude that average county-level number of drug overdose deaths differed significantly between the pre-pandemic period (2015-2019) and the pandemic-to-post-pandemic period (2020-2024).
+The paired t-test was conducted to determine whether county-level overdose deaths differed between two periods. This test was selected since the same counties were matched across both periods, allowing for comparisons of changes in drug overdose deaths within each county. After conducting the t-test, since the p-value is much less than 0.05, we can reject the null hypothesis. In other words, we can conclude that average county-level number of drug overdose deaths differed significantly between the pre-pandemic period (2015-2019) and the pandemic-to-post-pandemic period (2020-2024).
 
 \vspace{0.5cm}
 
@@ -278,7 +283,10 @@ I, Albert Wilson, independently queried the data from CDC Wonder, worked on the 
 \vspace{0.5cm}
 # AI Disclosure 
 
-ChatGPT was used to troubleshoot coding errors, explaining programming functions, and clarifying statistical calculations by making sure they were correct. 
+ChatGPT was used to troubleshoot coding errors, explaining programming functions, and clarifying statistical calculations. AI-assisted suggestions and calculations were 
+reviewed against the R output and the statistical methods to ensure accuracy. All 
+final analyses and interpretations were reviewed and confirmed by the author,
+Albert Wilson. 
 
 
 \vspace{0.5cm}
